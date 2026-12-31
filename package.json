@@ -1,0 +1,59 @@
+{
+  "name": "rootvape",
+  "version": "0.19.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build && node scripts/write-sw.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate": "node --import tsx scripts/generate.ts",
+    "render:patterns": "node --import tsx scripts/render-patterns.ts",
+    "review:presets": "node --import tsx scripts/review-presets.ts",
+    "audit:models": "node --import tsx scripts/audit-models.ts",
+    "review:layered": "node --import tsx scripts/review-layered.ts",
+    "review:retrofit": "node --import tsx scripts/review-retrofit.ts",
+    "review:hardware": "node --import tsx scripts/review-hardware.ts",
+    "review:hardware-expanded": "node --import tsx scripts/review-expanded-hardware.ts",
+    "review:patterns": "node --import tsx scripts/review-core-patterns.ts",
+    "review:goals": "node --import tsx scripts/review-goals.ts",
+    "render:goals": "node --import tsx scripts/render-goals-review.tsx",
+    "review:airflow": "node --import tsx scripts/review-airflow.ts",
+    "render:airflow": "node --import tsx scripts/render-airflow-review.tsx",
+    "sync:ui-assets": "node --import tsx scripts/sync-ui-assets.ts",
+    "check:ui-assets": "node --import tsx scripts/sync-ui-assets.ts --check",
+    "prebuild": "npm run check:ui-assets",
+    "render:ui": "node --import tsx scripts/render-ui-review.tsx",
+    "review:handles": "node --import tsx scripts/review-handle.ts",
+    "render:handles": "node --import tsx scripts/render-handle-review.tsx",
+    "render:brand": "node --import tsx scripts/render-brand-review.tsx",
+    "review:compact-handles": "node --import tsx scripts/review-compact-handles.ts",
+    "render:compact-handles": "node --import tsx scripts/render-compact-handles.tsx"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.0",
+    "@react-three/fiber": "^9.4.0",
+    "fflate": "0.8.3",
+    "manifold-3d": "3.5.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "fast-xml-parser": "^5.0.0",
+    "jsdom": "31.3.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.0",
+    "vitest": "4.1.12"
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  }
+}

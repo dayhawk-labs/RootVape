@@ -1,0 +1,14 @@
+RootVape hardware designs and presets
+Copyright 2026 dayhawk (EntExchange)
+Licensed under CERN-OHL-S-2.0. Provided without warranty.
+Original source: https://github.com/dayhawk-labs/RootVape
+
+If you distribute covered designs or products, preserve notices, identify and
+date modifications, and provide recipients the Complete Source or its location
+as required by the attached licence. Include the editable project and any
+additional source needed to make the product. The upstream link alone does not
+supply your changes. A mesh alone is not editable design source.
+
+Using RootVape does not by itself license an independent design under CERN OHL.
+This notice accompanies every export package and does not determine whether
+a particular design incorporates covered material.

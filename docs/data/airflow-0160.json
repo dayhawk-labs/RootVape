@@ -1,0 +1,1804 @@
+{
+  "version": "0.16.0",
+  "units": {
+    "length": "mm",
+    "area": "mm\u00b2",
+    "volume": "mm\u00b3"
+  },
+  "presetResults": [
+    {
+      "id": "screened-gyroid-core",
+      "scope": "insert",
+      "quality": "fine",
+      "pitch": 0.4,
+      "zPitch": 0.4,
+      "cells": 162450,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": true,
+      "clearanceStatus": "found",
+      "volume": {
+        "through": 3855.10399999682,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 3448.231087938225,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 663.9451163111045,
+        "exposed": 4112.176204249401,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 210,
+        "tested": 911,
+        "fraction": 0.2305159165751921
+      },
+      "refinement": {
+        "pitch": 0.30000000000000004,
+        "cells": 386992,
+        "hasRoute": true,
+        "hasClearanceRoute": true,
+        "connectedArea": 3533.9014255268557
+      }
+    },
+    {
+      "id": "helical-hex-core",
+      "scope": "insert",
+      "quality": "fine",
+      "pitch": 0.44944000000000006,
+      "zPitch": 0.4444444444444444,
+      "cells": 187272,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": true,
+      "clearanceStatus": "found",
+      "volume": {
+        "through": 5844.247121216191,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 5339.919143395084,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 878.5158863660142,
+        "exposed": 6218.4350297612655,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 104,
+        "tested": 550,
+        "fraction": 0.1890909090909091
+      },
+      "refinement": {
+        "pitch": 0.3370800000000001,
+        "cells": 439280,
+        "hasRoute": true,
+        "hasClearanceRoute": true,
+        "connectedArea": 5586.875222051141
+      }
+    },
+    {
+      "id": "head-16-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.4,
+      "zPitch": 0.4,
+      "cells": 107508,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 2723.775999999457,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1361.6764640156043,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 94.8242662963499,
+        "exposed": 1456.500730311937,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 8,
+        "tested": 255,
+        "fraction": 0.03137254901960784
+      }
+    },
+    {
+      "id": "head-16-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.4,
+      "zPitch": 0.4,
+      "cells": 127072,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 3176.6399999984014,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1363.572949370069,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 92.9277809723667,
+        "exposed": 1456.500730342402,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 8,
+        "tested": 414,
+        "fraction": 0.01932367149758454
+      }
+    },
+    {
+      "id": "head-16-diffuser-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.4,
+      "zPitch": 0.4,
+      "cells": 163172,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 4323.711999997346,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1103.9844654421686,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 21.991722419166774,
+        "exposed": 1125.9761878613388,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 8,
+        "tested": 540,
+        "fraction": 0.014814814814814815
+      }
+    },
+    {
+      "id": "head-16-injector-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.4,
+      "zPitch": 0.4,
+      "cells": 163172,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 4298.879999997227,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1101.7852932216244,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 24.190894661552527,
+        "exposed": 1125.976187883172,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 8,
+        "tested": 540,
+        "fraction": 0.014814814814814815
+      }
+    },
+    {
+      "id": "head-20-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.4,
+      "zPitch": 0.4,
+      "cells": 180048,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 4964.736000000406,
+        "inlet": 1.2160000000000006,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1971.388256783294,
+        "inlet": 1.3795579123745891,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 146.23313871170666,
+        "exposed": 2119.000953407369,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 20,
+        "tested": 526,
+        "fraction": 0.03802281368821293
+      }
+    },
+    {
+      "id": "head-20-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.44944000000000006,
+      "zPitch": 0.4455696202531646,
+      "cells": 213616,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 6308.969783847237,
+        "inlet": 1.080041048919494,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1953.4540039466394,
+        "inlet": 2.759115824783444,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 162.78783366222333,
+        "exposed": 2119.000953433685,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 20,
+        "tested": 517,
+        "fraction": 0.03868471953578337
+      }
+    },
+    {
+      "id": "head-20-diffuser-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5049907840000001,
+      "zPitch": 0.5022222222222222,
+      "cells": 198810,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 8554.483251157753,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1657.0583284309403,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 25.18991510503143,
+        "exposed": 1682.2482435360125,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 8,
+        "tested": 673,
+        "fraction": 0.01188707280832095
+      }
+    },
+    {
+      "id": "head-20-injector-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5049907840000001,
+      "zPitch": 0.5022222222222222,
+      "cells": 198810,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 8555.63592208525,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 1653.7726873543168,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 28.475556206101412,
+        "exposed": 1682.248243560453,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 8,
+        "tested": 673,
+        "fraction": 0.01188707280832095
+      }
+    },
+    {
+      "id": "head-25-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.44944000000000006,
+      "zPitch": 0.44819277108433736,
+      "cells": 215883,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 6906.512906648585,
+        "inlet": 12.946260118392338,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 3327.071546195201,
+        "inlet": 18.944179622464137,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 291.26676169538644,
+        "exposed": 3637.2824875131146,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 12,
+        "tested": 419,
+        "fraction": 0.028639618138424822
+      }
+    },
+    {
+      "id": "head-25-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.44944000000000006,
+      "zPitch": 0.4455696202531646,
+      "cells": 213616,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 8511.443492856108,
+        "inlet": 14.130537056696772,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 3367.327927797266,
+        "inlet": 21.312202074666715,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 248.64235753777834,
+        "exposed": 3637.282487409786,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 20,
+        "tested": 905,
+        "fraction": 0.022099447513812154
+      }
+    },
+    {
+      "id": "head-25-diffuser-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5049907840000001,
+      "zPitch": 0.5022222222222222,
+      "cells": 198810,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "resolution-sensitive",
+      "volume": {
+        "through": 11023.632452403246,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 2314.9297743772986,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 41.420214650885384,
+        "exposed": 2356.3499890281473,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 10,
+        "tested": 673,
+        "fraction": 0.014858841010401188
+      },
+      "refinement": {
+        "pitch": 0.4014676732800002,
+        "cells": 380132,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "connectedArea": 2337.9410047388797
+      }
+    },
+    {
+      "id": "head-25-injector-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5049907840000001,
+      "zPitch": 0.5022222222222222,
+      "cells": 198810,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "resolution-sensitive",
+      "volume": {
+        "through": 11026.06586880574,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 2313.3956923523356,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 42.9542966749781,
+        "exposed": 2356.3499890273697,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 10,
+        "tested": 673,
+        "fraction": 0.014858841010401188
+      },
+      "refinement": {
+        "pitch": 0.4014676732800002,
+        "cells": 380132,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "connectedArea": 2328.7365125934666
+      }
+    },
+    {
+      "id": "head-30-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5352902310400001,
+      "zPitch": 0.5314285714285715,
+      "cells": 189280,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "resolution-sensitive",
+      "volume": {
+        "through": 9637.37217502301,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 4278.342695053326,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 388.9402450048581,
+        "exposed": 4667.282940058292,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 4,
+        "tested": 308,
+        "fraction": 0.012987012987012988
+      },
+      "refinement": {
+        "pitch": 0.4255557336768003,
+        "cells": 371800,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "connectedArea": 4229.725164427818
+      }
+    },
+    {
+      "id": "head-30-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5049907840000001,
+      "zPitch": 0.5028571428571429,
+      "cells": 211750,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "resolution-sensitive",
+      "volume": {
+        "through": 11158.239287597342,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 4284.419886381526,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 382.8630536766572,
+        "exposed": 4667.282940058292,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 26,
+        "tested": 739,
+        "fraction": 0.035182679296346414
+      },
+      "refinement": {
+        "pitch": 0.4014676732800002,
+        "cells": 418968,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "connectedArea": 4238.840951420119
+      }
+    },
+    {
+      "id": "head-30-diffuser-injector",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5674076449024001,
+      "zPitch": 0.5650000000000001,
+      "cells": 192080,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "resolution-sensitive",
+      "volume": {
+        "through": 13764.021087293651,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 3085.691504316885,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 38.647421609770035,
+        "exposed": 3124.3389259266714,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 10,
+        "tested": 545,
+        "fraction": 0.01834862385321101
+      },
+      "refinement": {
+        "pitch": 0.4510890776974083,
+        "cells": 375821,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "connectedArea": 3081.6233546737935
+      }
+    },
+    {
+      "id": "head-30-injector-diffuser",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.5674076449024001,
+      "zPitch": 0.5650000000000001,
+      "cells": 192080,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": true,
+      "clearanceStatus": "found",
+      "volume": {
+        "through": 13757.108789973568,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 3083.6574293157305,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 40.68149642896723,
+        "exposed": 3124.3389257446825,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 10,
+        "tested": 545,
+        "fraction": 0.01834862385321101
+      },
+      "refinement": {
+        "pitch": 0.4510890776974083,
+        "cells": 375821,
+        "hasRoute": true,
+        "hasClearanceRoute": true,
+        "connectedArea": 3087.725578958585
+      }
+    },
+    {
+      "id": "pinecone-petals-25",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.44944000000000006,
+      "zPitch": 0.44819277108433736,
+      "cells": 215883,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 6629.481046773452,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 3874.5720572422606,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 307.67859625324604,
+        "exposed": 4182.250653495441,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 0,
+        "tested": 636,
+        "fraction": 0
+      }
+    },
+    {
+      "id": "vascular-25",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.44944000000000006,
+      "zPitch": 0.44819277108433736,
+      "cells": 215883,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 6651.118502495726,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0.9053328754120483
+      },
+      "area": {
+        "through": 4126.933858410305,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 2.869912279840266,
+        "unresolved": 278.3814911445057,
+        "exposed": 4408.185261834648,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 0,
+        "tested": 346,
+        "fraction": 0
+      }
+    },
+    {
+      "id": "diamond-25-screened",
+      "scope": "assembly",
+      "quality": "fine",
+      "pitch": 0.44944000000000006,
+      "zPitch": 0.44819277108433736,
+      "cells": 215883,
+      "ambiguousColumns": 0,
+      "clearanceTarget": 2,
+      "hasRoute": true,
+      "hasClearanceRoute": false,
+      "clearanceStatus": "not-found",
+      "volume": {
+        "through": 6813.173087193924,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0
+      },
+      "area": {
+        "through": 3921.2476230055763,
+        "inlet": 0,
+        "outlet": 0,
+        "isolated": 0,
+        "unresolved": 229.70782078254936,
+        "exposed": 4150.955443788193,
+        "samples": 1536
+      },
+      "sight": {
+        "open": 0,
+        "tested": 405,
+        "fraction": 0
+      }
+    }
+  ],
+  "exploration": [
+    {
+      "id": "head-16-injector",
+      "attempted": 14,
+      "rejected": 12,
+      "unchanged": 1,
+      "elapsedMs": 52518.492548,
+      "timedOut": false,
+      "baseline": {
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 11,
+          "density": 0.75,
+          "inset": 0,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.48928470989526623,
+          "exposedArea": 1456.500730311937,
+          "envelopeVolume": 2742.470873960283,
+          "metalVolume": 1341.8490659618742,
+          "connectedArea": 1361.6764640156043,
+          "airflowResolved": true
+        },
+        "sampledWall": 1.599691218604153,
+        "airflow": {
+          "scope": "assembly",
+          "quality": "fine",
+          "pitch": 0.4,
+          "zPitch": 0.4,
+          "cells": 107508,
+          "ambiguousColumns": 0,
+          "clearanceTarget": 2,
+          "hasRoute": true,
+          "hasClearanceRoute": false,
+          "clearanceStatus": "not-found",
+          "volume": {
+            "through": 2723.775999999457,
+            "inlet": 0,
+            "outlet": 0,
+            "isolated": 0
+          },
+          "area": {
+            "through": 1361.6764640156043,
+            "inlet": 0,
+            "outlet": 0,
+            "isolated": 0,
+            "unresolved": 94.8242662963499,
+            "exposed": 1456.500730311937,
+            "samples": 1536
+          },
+          "sight": {
+            "open": 8,
+            "tested": 255,
+            "fraction": 0.03137254901960784
+          }
+        }
+      },
+      "candidates": [
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 11,
+            "density": 0.8025,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5254653749674533,
+            "exposedArea": 1438.4633485073657,
+            "envelopeVolume": 2742.470873960283,
+            "metalVolume": 1441.0734861228593,
+            "connectedArea": 1345.7498904981335,
+            "airflowResolved": true
+          },
+          "sampledWall": 1.599691309264954,
+          "airflow": {
+            "scope": "assembly",
+            "quality": "fine",
+            "pitch": 0.4,
+            "zPitch": 0.4,
+            "cells": 107508,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "clearanceStatus": "not-found",
+            "volume": {
+              "through": 2627.199999999682,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 1345.7498904981335,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 92.71345800926372,
+              "exposed": 1438.4633485073657,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 4,
+              "tested": 238,
+              "fraction": 0.01680672268907563
+            }
+          }
+        }
+      ],
+      "reasons": [
+        "diamond 10.7 mm: Shortest sampled spot: 1.21 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 11.0 mm: Shortest sampled spot: 1.44 mm; the supplier guideline is 1.50 mm.",
+        "diamond 10.7 mm: Shortest sampled spot: 1.11 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 8.8 mm: Shortest sampled spot: 1.30 mm; the supplier guideline is 1.50 mm.",
+        "diamond 8.6 mm: Shortest sampled spot: 0.27 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 13.2 mm: Shortest sampled spot: 1.40 mm; the supplier guideline is 1.50 mm.",
+        "diamond 12.9 mm: Shortest sampled spot: 1.10 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 11.0 mm: Shortest sampled spot: 1.50 mm; the supplier guideline is 1.50 mm.",
+        "diamond 10.7 mm: Shortest sampled spot: 1.13 mm; the supplier guideline is 1.50 mm.",
+        "diamond 10.7 mm: Shortest sampled spot: 1.29 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 11.0 mm: Shortest sampled spot: 1.44 mm; the supplier guideline is 1.50 mm.",
+        "diamond 10.7 mm: Shortest sampled spot: 1.06 mm; the supplier guideline is 1.50 mm."
+      ]
+    },
+    {
+      "id": "head-20-injector",
+      "attempted": 14,
+      "rejected": 11,
+      "unchanged": 1,
+      "elapsedMs": 49659.513463,
+      "timedOut": false,
+      "baseline": {
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 13,
+          "density": 0.75,
+          "inset": 0,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.49087455499119215,
+          "exposedArea": 2119.000953407369,
+          "envelopeVolume": 4760.111325450337,
+          "metalVolume": 2336.617528588968,
+          "connectedArea": 1971.388256783294,
+          "airflowResolved": true
+        },
+        "sampledWall": 1.599691002382423,
+        "airflow": {
+          "scope": "assembly",
+          "quality": "fine",
+          "pitch": 0.4,
+          "zPitch": 0.4,
+          "cells": 180048,
+          "ambiguousColumns": 0,
+          "clearanceTarget": 2,
+          "hasRoute": true,
+          "hasClearanceRoute": false,
+          "clearanceStatus": "not-found",
+          "volume": {
+            "through": 4964.736000000406,
+            "inlet": 1.2160000000000006,
+            "outlet": 0,
+            "isolated": 0
+          },
+          "area": {
+            "through": 1971.388256783294,
+            "inlet": 1.3795579123745891,
+            "outlet": 0,
+            "isolated": 0,
+            "unresolved": 146.23313871170666,
+            "exposed": 2119.000953407369,
+            "samples": 1536
+          },
+          "sight": {
+            "open": 20,
+            "tested": 526,
+            "fraction": 0.03802281368821293
+          }
+        }
+      },
+      "candidates": [
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 13,
+            "density": 0.6975,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.4558667670871046,
+            "exposedArea": 2146.1720572544455,
+            "envelopeVolume": 4760.111325450337,
+            "metalVolume": 2169.9765609077576,
+            "connectedArea": 1999.4610767780468,
+            "airflowResolved": true
+          },
+          "sampledWall": 1.599691046539326,
+          "airflow": {
+            "scope": "assembly",
+            "quality": "fine",
+            "pitch": 0.4,
+            "zPitch": 0.4,
+            "cells": 180048,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "clearanceStatus": "not-found",
+            "volume": {
+              "through": 5125.696000001175,
+              "inlet": 1.8560000000000012,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 1999.4610767780468,
+              "inlet": 6.986237165541814,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 139.7247433108362,
+              "exposed": 2146.1720572544455,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 20,
+              "tested": 566,
+              "fraction": 0.0353356890459364
+            }
+          }
+        },
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 13,
+            "density": 0.8025,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5257766911975227,
+            "exposedArea": 2089.767163032552,
+            "envelopeVolume": 4760.111325450337,
+            "metalVolume": 2502.755582427132,
+            "connectedArea": 1940.1093583883312,
+            "airflowResolved": true
+          },
+          "sampledWall": 1.5996909993237234,
+          "airflow": {
+            "scope": "assembly",
+            "quality": "fine",
+            "pitch": 0.4,
+            "zPitch": 0.4,
+            "cells": 180048,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "clearanceStatus": "not-found",
+            "volume": {
+              "through": 4806.527999999651,
+              "inlet": 0.25600000000000006,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 1940.1093583883312,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 149.6578046442583,
+              "exposed": 2089.767163032552,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 16,
+              "tested": 485,
+              "fraction": 0.032989690721649485
+            }
+          }
+        }
+      ],
+      "reasons": [
+        "diamond 14.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 13.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 14.0 mm: Shortest sampled spot: 1.37 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 10.4 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 11.2 mm: Shortest sampled spot: 1.27 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 15.6 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 16.8 mm: Shortest sampled spot: 1.37 mm; the supplier guideline is 1.50 mm.",
+        "diamond 14.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 14.0 mm: Disconnected or invalid print geometry.",
+        "gyroid 13.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 14.0 mm: Shortest sampled spot: 1.46 mm; the supplier guideline is 1.50 mm."
+      ]
+    },
+    {
+      "id": "head-25-diffuser-injector",
+      "attempted": 14,
+      "rejected": 10,
+      "unchanged": 0,
+      "elapsedMs": 45987.597267000005,
+      "timedOut": false,
+      "baseline": {
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 16,
+          "density": 0.75,
+          "inset": 0,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.4779534130761088,
+          "exposedArea": 2356.3499890281473,
+          "envelopeVolume": 6154.532039225153,
+          "metalVolume": 2941.579594033926,
+          "connectedArea": 2314.9297743772986,
+          "airflowResolved": true
+        },
+        "sampledWall": 1.5996910926849355,
+        "airflow": {
+          "scope": "assembly",
+          "quality": "fine",
+          "pitch": 0.5049907840000001,
+          "zPitch": 0.5022222222222222,
+          "cells": 198810,
+          "ambiguousColumns": 0,
+          "clearanceTarget": 2,
+          "hasRoute": true,
+          "hasClearanceRoute": false,
+          "clearanceStatus": "resolution-sensitive",
+          "volume": {
+            "through": 11023.632452403246,
+            "inlet": 0,
+            "outlet": 0,
+            "isolated": 0
+          },
+          "area": {
+            "through": 2314.9297743772986,
+            "inlet": 0,
+            "outlet": 0,
+            "isolated": 0,
+            "unresolved": 41.420214650885384,
+            "exposed": 2356.3499890281473,
+            "samples": 1536
+          },
+          "sight": {
+            "open": 10,
+            "tested": 673,
+            "fraction": 0.014858841010401188
+          },
+          "refinement": {
+            "pitch": 0.4014676732800002,
+            "cells": 380132,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "connectedArea": 2337.9410047388797
+          }
+        }
+      },
+      "candidates": [
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "diamond",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 14.46,
+            "density": 0.6,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5004852497042089,
+            "exposedArea": 3046.4184727656984,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 3080.2525044641548,
+            "connectedArea": 2988.9014573293794,
+            "airflowResolved": true
+          },
+          "sampledWall": 1.599691027552668,
+          "airflow": {
+            "scope": "assembly",
+            "quality": "fine",
+            "pitch": 0.5049907840000001,
+            "zPitch": 0.5022222222222222,
+            "cells": 198810,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "clearanceStatus": "not-found",
+            "volume": {
+              "through": 10830.111811131295,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 2988.9014573293794,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 57.51701543633158,
+              "exposed": 3046.4184727656984,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 0,
+              "tested": 673,
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 12.8,
+            "density": 0.75,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.4973696255400005,
+            "exposedArea": 2889.513124443195,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 3061.0772957233503,
+            "connectedArea": 2833.077321231353,
+            "airflowResolved": true
+          },
+          "sampledWall": 1.599691038622593,
+          "airflow": {
+            "scope": "assembly",
+            "quality": "fine",
+            "pitch": 0.5049907840000001,
+            "zPitch": 0.5022222222222222,
+            "cells": 198810,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "clearanceStatus": "not-found",
+            "volume": {
+              "through": 10851.116036921236,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 2833.077321231353,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 56.43580321178119,
+              "exposed": 2889.513124443195,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 12,
+              "tested": 673,
+              "fraction": 0.017830609212481426
+            }
+          }
+        },
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 16,
+            "density": 0.7820194614771769,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5000530767492216,
+            "exposedArea": 2351.69844367121,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 3077.5926821661988,
+            "connectedArea": 2330.263692231523,
+            "airflowResolved": true
+          },
+          "sampledWall": 1.5996910549710082,
+          "airflow": {
+            "scope": "assembly",
+            "quality": "fine",
+            "pitch": 0.5049907840000001,
+            "zPitch": 0.5022222222222222,
+            "cells": 198810,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "clearanceStatus": "resolution-sensitive",
+            "volume": {
+              "through": 10894.789457618612,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 2330.263692231523,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 21.434751439711548,
+              "exposed": 2351.69844367121,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 4,
+              "tested": 673,
+              "fraction": 0.005943536404160475
+            },
+            "refinement": {
+              "pitch": 0.4014676732800002,
+              "cells": 380132,
+              "hasRoute": true,
+              "hasClearanceRoute": false,
+              "connectedArea": 2319.5463165116535
+            }
+          }
+        },
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 16,
+            "density": 0.7314679069092057,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.46519927463356436,
+            "exposedArea": 2358.3369333115943,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 2863.083840356573,
+            "connectedArea": 2326.0940455514365,
+            "airflowResolved": true
+          },
+          "sampledWall": 1.5996909552946033,
+          "airflow": {
+            "scope": "assembly",
+            "quality": "fine",
+            "pitch": 0.5049907840000001,
+            "zPitch": 0.5022222222222222,
+            "cells": 198810,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": false,
+            "clearanceStatus": "resolution-sensitive",
+            "volume": {
+              "through": 11115.846126602984,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 2326.0940455514365,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 32.24288776011946,
+              "exposed": 2358.3369333115943,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 10,
+              "tested": 673,
+              "fraction": 0.014858841010401188
+            },
+            "refinement": {
+              "pitch": 0.4014676732800002,
+              "cells": 380132,
+              "hasRoute": true,
+              "hasClearanceRoute": false,
+              "connectedArea": 2326.094045551447
+            }
+          }
+        }
+      ],
+      "reasons": [
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 16.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 19.2 mm: Disconnected or invalid print geometry.",
+        "diamond 21.7 mm: This model exceeds the detailed geometry budget. Increase cell size or reduce body diameter/length.",
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 16.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 16.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route."
+      ]
+    },
+    {
+      "id": "screened-gyroid-core",
+      "attempted": 14,
+      "rejected": 13,
+      "unchanged": 0,
+      "elapsedMs": 32433.99802899998,
+      "timedOut": false,
+      "baseline": {
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.6,
+          "variation": 0,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 19,
+          "density": 0.45,
+          "inset": 0,
+          "outletGap": 2,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.5016196768608336,
+          "exposedArea": 4112.176204249401,
+          "envelopeVolume": 7191.770090009223,
+          "metalVolume": 3607.533388607835,
+          "connectedArea": 3448.231087938225,
+          "airflowResolved": false
+        },
+        "sampledWall": 1.5996909846469518,
+        "airflow": {
+          "scope": "insert",
+          "quality": "fine",
+          "pitch": 0.4,
+          "zPitch": 0.4,
+          "cells": 162450,
+          "ambiguousColumns": 0,
+          "clearanceTarget": 2,
+          "hasRoute": true,
+          "hasClearanceRoute": true,
+          "clearanceStatus": "found",
+          "volume": {
+            "through": 3855.10399999682,
+            "inlet": 0,
+            "outlet": 0,
+            "isolated": 0
+          },
+          "area": {
+            "through": 3448.231087938225,
+            "inlet": 0,
+            "outlet": 0,
+            "isolated": 0,
+            "unresolved": 663.9451163111045,
+            "exposed": 4112.176204249401,
+            "samples": 1536
+          },
+          "sight": {
+            "open": 210,
+            "tested": 911,
+            "fraction": 0.2305159165751921
+          },
+          "refinement": {
+            "pitch": 0.30000000000000004,
+            "cells": 386992,
+            "hasRoute": true,
+            "hasClearanceRoute": true,
+            "connectedArea": 3533.9014255268557
+          }
+        }
+      },
+      "candidates": [
+        {
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.6,
+            "variation": 0,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 19,
+            "density": 0.5131123338412792,
+            "inset": 0,
+            "outletGap": 2,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5321740111167212,
+            "exposedArea": 4056.6376493072503,
+            "envelopeVolume": 7191.770090009223,
+            "metalVolume": 3827.273135829472,
+            "connectedArea": 3417.505936330465,
+            "airflowResolved": false
+          },
+          "sampledWall": 1.5996910887001912,
+          "airflow": {
+            "scope": "insert",
+            "quality": "fine",
+            "pitch": 0.4,
+            "zPitch": 0.4,
+            "cells": 162450,
+            "ambiguousColumns": 0,
+            "clearanceTarget": 2,
+            "hasRoute": true,
+            "hasClearanceRoute": true,
+            "clearanceStatus": "found",
+            "volume": {
+              "through": 3644.031999997312,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0
+            },
+            "area": {
+              "through": 3417.505936330465,
+              "inlet": 0,
+              "outlet": 0,
+              "isolated": 0,
+              "unresolved": 639.1317129767947,
+              "exposed": 4056.6376493072503,
+              "samples": 1536
+            },
+            "sight": {
+              "open": 198,
+              "tested": 839,
+              "fraction": 0.2359952324195471
+            },
+            "refinement": {
+              "pitch": 0.30000000000000004,
+              "cells": 386992,
+              "hasRoute": true,
+              "hasClearanceRoute": true,
+              "connectedArea": 3597.0966655966713
+            }
+          }
+        }
+      ],
+      "reasons": [
+        "diamond 17.4 mm: Shortest sampled spot: 1.41 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 19.0 mm: Shortest sampled spot: 1.48 mm; the supplier guideline is 1.50 mm.",
+        "diamond 17.4 mm: Shortest sampled spot: 1.16 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 15.2 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 13.9 mm: Shortest sampled spot: 1.10 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 22.8 mm: This model exceeds the detailed geometry budget. Increase cell size or reduce body diameter/length.",
+        "diamond 20.9 mm: This model exceeds the detailed geometry budget. Increase cell size or reduce body diameter/length.",
+        "gyroid 19.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 17.4 mm: Shortest sampled spot: 1.22 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 19.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 17.4 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 19.0 mm: Shortest sampled spot: 1.47 mm; the supplier guideline is 1.50 mm.",
+        "diamond 17.4 mm: Shortest sampled spot: 1.13 mm; the supplier guideline is 1.50 mm."
+      ]
+    }
+  ],
+  "resolutionComparison": [
+    {
+      "id": "head-16-injector",
+      "first": {
+        "pitch": 0.4,
+        "cells": 107508,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "area": {
+          "through": 1361.6764640156043,
+          "inlet": 0,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 94.8242662963499,
+          "exposed": 1456.500730311937,
+          "samples": 1536
+        }
+      },
+      "second": {
+        "pitch": 0.3,
+        "cells": 253125,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "area": {
+          "through": 1358.8317360267135,
+          "inlet": 0,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 97.66899428524039,
+          "exposed": 1456.500730311937,
+          "samples": 1536
+        }
+      }
+    },
+    {
+      "id": "head-20-injector",
+      "first": {
+        "pitch": 0.4,
+        "cells": 180048,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "area": {
+          "through": 1971.388256783294,
+          "inlet": 1.3795579123745891,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 146.23313871170666,
+          "exposed": 2119.000953407369,
+          "samples": 1536
+        }
+      },
+      "second": {
+        "pitch": 0.3,
+        "cells": 420500,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "area": {
+          "through": 1978.286046345167,
+          "inlet": 4.138673737123767,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 136.5762333250845,
+          "exposed": 2119.000953407369,
+          "samples": 1536
+        }
+      }
+    },
+    {
+      "id": "head-25-diffuser-injector",
+      "first": {
+        "pitch": 0.5049907840000001,
+        "cells": 198810,
+        "hasRoute": true,
+        "hasClearanceRoute": true,
+        "area": {
+          "through": 2314.9297743772986,
+          "inlet": 0,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 41.420214650885384,
+          "exposed": 2356.3499890281473,
+          "samples": 1536
+        }
+      },
+      "second": {
+        "pitch": 0.40146767328000016,
+        "cells": 380132,
+        "hasRoute": true,
+        "hasClearanceRoute": false,
+        "area": {
+          "through": 2325.6683485460458,
+          "inlet": 0,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 30.681640482137325,
+          "exposed": 2356.3499890281473,
+          "samples": 1536
+        }
+      }
+    },
+    {
+      "id": "screened-gyroid-core",
+      "first": {
+        "pitch": 0.4,
+        "cells": 162450,
+        "hasRoute": true,
+        "hasClearanceRoute": true,
+        "area": {
+          "through": 3448.231087938225,
+          "inlet": 0,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 663.9451163111045,
+          "exposed": 4112.176204249401,
+          "samples": 1536
+        }
+      },
+      "second": {
+        "pitch": 0.3,
+        "cells": 386992,
+        "hasRoute": true,
+        "hasClearanceRoute": true,
+        "area": {
+          "through": 3627.603357264202,
+          "inlet": 0,
+          "outlet": 0,
+          "isolated": 0,
+          "unresolved": 484.57284698511995,
+          "exposed": 4112.176204249401,
+          "samples": 1536
+        }
+      }
+    }
+  ]
+}

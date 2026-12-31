@@ -1,0 +1,5809 @@
+{
+  "sampleBudget": 1536,
+  "airDomain": "Main core cylindrical envelope; raw component lists include near-zero Float32 boundary artifacts. Connectivity does not prove usable width or airflow.",
+  "before": [
+    {
+      "id": "pinecone-20",
+      "mode": "fused",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 1.7,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 45,
+        "layerHeight": 4,
+        "cellSize": 6,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 2592.4958890719877,
+        "envelopeVolume": 5226.580752373286,
+        "solidFraction": 0.496021397525483,
+        "exposedArea": 4506.190021880178,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 213.71159225298285,
+            "wettedPerimeter": 75.89600156583181
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 204.63729367928755,
+            "wettedPerimeter": 98.56154637880981
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 195.7104495700763,
+            "wettedPerimeter": 111.91994661608211
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 185.1292026260263,
+            "wettedPerimeter": 141.06532710748724
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 175.84327615149093,
+            "wettedPerimeter": 150.3489609328814
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 157.942557784776,
+            "wettedPerimeter": 180.1665874488041
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 137.7303182949174,
+            "wettedPerimeter": 204.95328068428756
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 113.34564101208905,
+            "wettedPerimeter": 247.868311631768
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 90.33297273609095,
+            "wettedPerimeter": 269.47695340175875
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 72.9117513788844,
+            "wettedPerimeter": 234.11020959586799
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 84.77229050382383,
+            "wettedPerimeter": 249.23970186422792
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 102.34123516517437,
+            "wettedPerimeter": 264.71578925655064
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 96.6558021989835,
+            "wettedPerimeter": 263.599816583568
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 71.37608702607486,
+            "wettedPerimeter": 262.8144187404283
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 81.418713423855,
+            "wettedPerimeter": 246.73220888705416
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 98.1483687760456,
+            "wettedPerimeter": 263.29760304767643
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 102.81011348932869,
+            "wettedPerimeter": 257.8156008051768
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 79.10587672841368,
+            "wettedPerimeter": 279.8465419349557
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 78.18521773931451,
+            "wettedPerimeter": 238.34427618643807
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 92.53426769937015,
+            "wettedPerimeter": 264.8942650973268
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 105.98287108311042,
+            "wettedPerimeter": 273.19839452559444
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 85.54246820724876,
+            "wettedPerimeter": 273.8602749902472
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 81.89486280614378,
+            "wettedPerimeter": 217.48354605430058
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 102.28422459204586,
+            "wettedPerimeter": 221.08415693046504
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 43808,
+      "minSample": 0.2795075861330396,
+      "minLocation": [
+        -6.755515893300374,
+        0.43355568250020343,
+        26
+      ],
+      "airComponents": [
+        {
+          "volume": 2578.108952096258,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 55.9758599739858,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "pinecone-20",
+      "mode": "core",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 1.7,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 45,
+        "layerHeight": 4,
+        "cellSize": 6,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 2504.445317090158,
+        "envelopeVolume": 5045.8481905264125,
+        "solidFraction": 0.49633782518313924,
+        "exposedArea": 4751.816246726998,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 206.1595741440504,
+            "wettedPerimeter": 74.38813388260982
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 197.12364323433053,
+            "wettedPerimeter": 97.12579072901487
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 188.05015420187704,
+            "wettedPerimeter": 110.6012490155227
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 177.15927518322965,
+            "wettedPerimeter": 140.01601717476083
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 167.47295044591004,
+            "wettedPerimeter": 149.7380053605327
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 149.09470689284896,
+            "wettedPerimeter": 180.05287613293166
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 128.25034962284812,
+            "wettedPerimeter": 205.3780798910391
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 103.12190471502004,
+            "wettedPerimeter": 248.77901332121448
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 79.63982565590858,
+            "wettedPerimeter": 270.5759421437886
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 71.47395863854167,
+            "wettedPerimeter": 239.17294977269924
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 90.34156413012784,
+            "wettedPerimeter": 264.34932518113936
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 105.49133094919833,
+            "wettedPerimeter": 260.544164469558
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 86.0348819917221,
+            "wettedPerimeter": 264.69984723395254
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 69.48643895487746,
+            "wettedPerimeter": 252.77141167333792
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 83.71141742860075,
+            "wettedPerimeter": 257.8992949438582
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 103.97621490575759,
+            "wettedPerimeter": 256.9376174981552
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 92.3321578923501,
+            "wettedPerimeter": 258.86412357614455
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 69.15386234440544,
+            "wettedPerimeter": 258.95865213099836
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 78.15949617429243,
+            "wettedPerimeter": 252.64272542052976
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 100.47680874081665,
+            "wettedPerimeter": 262.77786235532653
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 98.55123471465119,
+            "wettedPerimeter": 253.05544053181117
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 74.82982681331417,
+            "wettedPerimeter": 274.99950124916666
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 80.65316326395923,
+            "wettedPerimeter": 226.66484888854777
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 109.97377918661894,
+            "wettedPerimeter": 229.02388708883706
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 39316,
+      "minSample": 0.22866314586752964,
+      "minLocation": [
+        -4.143511533737183,
+        -5.459736506144206,
+        25.864972432454426
+      ],
+      "airComponents": [
+        {
+          "volume": 2490.9444158507963,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 50.45848221623561,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 6.432183214874487e-10,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 2.8410888381485977e-09,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 3.057073304744973e-08,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": -3.469446951953614e-18,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 1.3221813565875151e-09,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": false
+        }
+      ]
+    },
+    {
+      "id": "pinecone-25",
+      "mode": "fused",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 2.6,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 72,
+        "layerHeight": 6,
+        "cellSize": 8,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 4247.389953473892,
+        "envelopeVolume": 8706.963419414717,
+        "solidFraction": 0.48781529781130084,
+        "exposedArea": 5224.319920342515,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 347.12586858658756,
+            "wettedPerimeter": 100.39884977062775
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 335.1580352259155,
+            "wettedPerimeter": 142.1875791992427
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 324.114774440563,
+            "wettedPerimeter": 138.3940904026765
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 310.11784401109145,
+            "wettedPerimeter": 152.15324340095984
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 292.1126393331416,
+            "wettedPerimeter": 166.48124738629474
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 275.6526032706353,
+            "wettedPerimeter": 203.3330686346929
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 259.4076505252495,
+            "wettedPerimeter": 213.88013516906187
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 238.56435438838116,
+            "wettedPerimeter": 252.03803137132206
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 203.15626695589134,
+            "wettedPerimeter": 270.7044935688333
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 169.29889595525202,
+            "wettedPerimeter": 297.0113486499606
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 130.67516361378185,
+            "wettedPerimeter": 324.1466434085305
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 105.11592038944771,
+            "wettedPerimeter": 296.005573264062
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 123.5465628757652,
+            "wettedPerimeter": 292.85873739979763
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 147.4674261072964,
+            "wettedPerimeter": 299.3015770763478
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 173.49180354872723,
+            "wettedPerimeter": 334.1437762171936
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 183.42292497230565,
+            "wettedPerimeter": 286.2300506871672
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 146.6867293881484,
+            "wettedPerimeter": 313.25170499918977
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 105.35501303135659,
+            "wettedPerimeter": 340.6804361034001
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 115.56087410476015,
+            "wettedPerimeter": 299.13983383825297
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 137.04559942245604,
+            "wettedPerimeter": 292.1160317589571
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 162.7084569218096,
+            "wettedPerimeter": 343.22911426617753
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 186.18147339650815,
+            "wettedPerimeter": 323.799416095436
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 161.94767609694284,
+            "wettedPerimeter": 302.4122564551156
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 122.43019094086466,
+            "wettedPerimeter": 329.61577427974265
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 32136,
+      "minSample": 0.1402338073262569,
+      "minLocation": [
+        -9.223175366719564,
+        -6.061819712320964,
+        25.912221272786457
+      ],
+      "airComponents": [
+        {
+          "volume": 4367.733706402368,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 91.8397023567748,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "pinecone-25",
+      "mode": "core",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 2.6,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 72,
+        "layerHeight": 6,
+        "cellSize": 8,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 4146.209348394479,
+        "envelopeVolume": 8473.230106293102,
+        "solidFraction": 0.4893304320055079,
+        "exposedArea": 5464.214242707518,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 337.4726650976048,
+            "wettedPerimeter": 98.89098218129374
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 325.59718849339947,
+            "wettedPerimeter": 140.51867523706292
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 314.4605240928875,
+            "wettedPerimeter": 136.99492695548508
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 300.2154594139127,
+            "wettedPerimeter": 150.91285646399353
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 281.79608477637845,
+            "wettedPerimeter": 165.43561335336764
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 264.800465587811,
+            "wettedPerimeter": 202.62485803639925
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 247.9289415667859,
+            "wettedPerimeter": 213.65218594261495
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 226.4086981326623,
+            "wettedPerimeter": 251.9557461115364
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 190.26960582761754,
+            "wettedPerimeter": 271.31469792046585
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 155.65335422151352,
+            "wettedPerimeter": 297.9288720201751
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 116.43596333568841,
+            "wettedPerimeter": 325.15291432987647
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 102.43292988264655,
+            "wettedPerimeter": 289.6917018435227
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 122.26299762331102,
+            "wettedPerimeter": 296.346705650194
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 159.49239501125473,
+            "wettedPerimeter": 306.88646855793723
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 192.46489896450004,
+            "wettedPerimeter": 322.4240276261147
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 170.05855590468775,
+            "wettedPerimeter": 287.07246573793736
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 132.62441113924922,
+            "wettedPerimeter": 314.211763896081
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 96.62692538263701,
+            "wettedPerimeter": 268.40192939759567
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 113.65517402851366,
+            "wettedPerimeter": 291.7851970273775
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 141.4383340957915,
+            "wettedPerimeter": 298.89584668996304
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 181.2056106205131,
+            "wettedPerimeter": 338.240226008343
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 183.7220028650452,
+            "wettedPerimeter": 276.5048782317817
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 148.1581025916841,
+            "wettedPerimeter": 303.3609335956035
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 108.10470548519453,
+            "wettedPerimeter": 330.6477479563307
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 27884,
+      "minSample": 0.24599572576739964,
+      "minLocation": [
+        4.811595916748047,
+        9.828052202860514,
+        25.84529685974121
+      ],
+      "airComponents": [
+        {
+          "volume": 4242.288478966328,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 84.73230079237423,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.7755575615628914e-17,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 5.551115123125783e-17,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 1.3877787807814457e-17,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 2.06688991616355e-09,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 2.42861286636753e-17,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 4.336808689942018e-17,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 4.5102810375396984e-17,
+          "inlet": true,
+          "outlet": false
+        }
+      ]
+    },
+    {
+      "id": "stacked-20",
+      "mode": "fused",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.4,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 0,
+        "layerHeight": 4.5,
+        "cellSize": 5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 2599.017586640985,
+        "envelopeVolume": 5226.580752373286,
+        "solidFraction": 0.4972691918059093,
+        "exposedArea": 3470.1716759847254,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 121.24922305214231,
+            "wettedPerimeter": 167.75839129106947
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 121.72569411601589,
+            "wettedPerimeter": 174.3184778873564
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 117.83076811331118,
+            "wettedPerimeter": 177.7727158192287
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 111.45771505624427,
+            "wettedPerimeter": 171.22998452866253
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 107.9001508603462,
+            "wettedPerimeter": 175.15275118805678
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 108.83858460769883,
+            "wettedPerimeter": 175.65586426382654
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 113.80993379574923,
+            "wettedPerimeter": 178.69058332866408
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 120.28227569968523,
+            "wettedPerimeter": 179.23046071233517
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 121.55945351128447,
+            "wettedPerimeter": 177.060746337939
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 121.06995682639281,
+            "wettedPerimeter": 173.78318772646196
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 121.43083152614248,
+            "wettedPerimeter": 170.45229442085483
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 121.24980128083244,
+            "wettedPerimeter": 179.40465960221667
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 115.10547657513798,
+            "wettedPerimeter": 177.0106318680063
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 109.56218107554872,
+            "wettedPerimeter": 178.6627572284861
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 107.70791498599455,
+            "wettedPerimeter": 173.3649364219873
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 110.44607742989706,
+            "wettedPerimeter": 174.27928754575123
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 116.44199336892521,
+            "wettedPerimeter": 175.89112910110745
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 121.72804007495381,
+            "wettedPerimeter": 176.95790459457191
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 121.30271460260231,
+            "wettedPerimeter": 175.70717840939318
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 121.11183980285557,
+            "wettedPerimeter": 176.13432188329338
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 121.66348385635686,
+            "wettedPerimeter": 176.10886429809037
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 119.49690012002193,
+            "wettedPerimeter": 183.15163207149882
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 115.42004535881254,
+            "wettedPerimeter": 180.7206683207236
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 114.45487865269563,
+            "wettedPerimeter": 187.5997290802603
+          }
+        ]
+      },
+      "inspectionValid": false,
+      "triangles": 48842,
+      "minSample": 1.010117930003286,
+      "minLocation": [
+        -7.225117842356364,
+        -4.486703872680664,
+        26
+      ],
+      "airComponents": [
+        {
+          "volume": 162.73101775507348,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 11.564378332212593,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.21056120231404,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 107.18084182441974,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.2105648762572,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 54.925153564717164,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 240.19650834839658,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.2105616242858,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0.032049137958301305,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 204.499334785947,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0.032036553422811635,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 252.2105614348356,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 107.18055528799663,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 162.7309170925698,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 240.19635035974622,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.21056024131502,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 54.92568124834142,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0.6047252886561433,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 7.54160187403483,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 0.6047458700168513,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 11.564396361783837,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "stacked-20",
+      "mode": "core",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.4,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 0,
+        "layerHeight": 4.5,
+        "cellSize": 5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 3028.8822229295533,
+        "envelopeVolume": 5045.8481905264125,
+        "solidFraction": 0.6002721660584803,
+        "exposedArea": 4279.268145314724,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 99.06998849317357,
+            "wettedPerimeter": 131.0058048157106
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 97.76139518484068,
+            "wettedPerimeter": 129.62040233127573
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 93.49027464831875,
+            "wettedPerimeter": 124.15743897989395
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 87.08931439569982,
+            "wettedPerimeter": 110.22741265238395
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 83.96664390262558,
+            "wettedPerimeter": 107.03684638337181
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 84.75947128511234,
+            "wettedPerimeter": 108.28729254078826
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 89.17588333737552,
+            "wettedPerimeter": 111.50803630575811
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 91.15337980407044,
+            "wettedPerimeter": 113.01037532138945
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 90.09208210874647,
+            "wettedPerimeter": 112.95089109241387
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 88.48377139218611,
+            "wettedPerimeter": 111.96876034716323
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 89.66436643135316,
+            "wettedPerimeter": 112.65366508401847
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 91.12998642785973,
+            "wettedPerimeter": 113.19588644802533
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 90.13201552822706,
+            "wettedPerimeter": 112.03166987856963
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 85.39670400948353,
+            "wettedPerimeter": 108.98533042573668
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 83.81044769755489,
+            "wettedPerimeter": 106.7667713097597
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 86.18585992890168,
+            "wettedPerimeter": 109.61843123393538
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 90.54005183406909,
+            "wettedPerimeter": 112.32361067146425
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 90.99937361296065,
+            "wettedPerimeter": 113.35834575011879
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 89.2477004800677,
+            "wettedPerimeter": 112.3889736464466
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 88.62324735449887,
+            "wettedPerimeter": 112.04139312845811
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 90.47356796744138,
+            "wettedPerimeter": 113.23208345541765
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 91.17901161200301,
+            "wettedPerimeter": 115.61745229890961
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 90.06976151579201,
+            "wettedPerimeter": 123.39532664619576
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 89.0249710480431,
+            "wettedPerimeter": 126.87360045615365
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 30098,
+      "minSample": 0.7998452010881473,
+      "minLocation": [
+        7.603373686472575,
+        0.8341825405756632,
+        24.28580093383789
+      ],
+      "airComponents": [
+        {
+          "volume": 1.9753721325344037e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 84.0274978820602,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.3778907138071164e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.9025489761799923e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.01939130887476,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822292469892533e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1102230246251565e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 9.270918505827062,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 252.2105640436768,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.479425166145935e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.6249233398055547e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1564868749681628e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.745656618465966e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 205.6450888281822,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.2105617179855,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.378039589600409,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 2.6790845852886497e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193241380989e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.28682897740229e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.6017506293665205e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293136026172e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 151.97595905918283,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.209413715166098e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.975372137498679e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642293216229482e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.329878200292586e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.8279796887863437e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.117420471349687e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.377890702006743e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.1245682295412933e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642292380680374e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.2094137008821235e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.97537212448784e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.21055975813272,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 9.27101959273559,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293537433313e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.291715134172753e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193124696121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.2868291164950313e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845808477565e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1564868748298664e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.3897984746668044e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.135455107403077e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.952865736769042e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.2868291078311846e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.2836530205754745e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293580115038e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 205.64531112857404,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.975372114770831e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.9243709764934927e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 252.019569305678,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -4.509196835367213e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.50110661192975e-18,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.675973998666494,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 84.02738918221827,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.952865737555484e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.679084580847757e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193063745305e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.286828977402274e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2917151437363825e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.782229418156663e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.3897984746668044e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845808477576e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.5063717917485062e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.286829093606433e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193124696121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822292316829524e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.377890713807121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.827979693227234e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.329878231221448e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.209413715166098e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.97537213749868e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642293216229482e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.1245678993864203e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.1174204490346256e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642292380680374e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.2094137008821235e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.9753721306374284e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.3781143835252947,
+          "inlet": true,
+          "outlet": false
+        }
+      ]
+    },
+    {
+      "id": "stacked-25",
+      "mode": "fused",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.6,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 30,
+        "layerHeight": 5,
+        "cellSize": 5.5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 4429.228940341821,
+        "envelopeVolume": 8706.963419414717,
+        "solidFraction": 0.5086996151224848,
+        "exposedArea": 5150.659748592114,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 189.310650100941,
+            "wettedPerimeter": 257.2679465443572
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 189.87857444857335,
+            "wettedPerimeter": 266.5659926904761
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 191.6262084598796,
+            "wettedPerimeter": 254.01699548394487
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 194.32542511169288,
+            "wettedPerimeter": 252.43566214015462
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 193.70520137005477,
+            "wettedPerimeter": 243.87656059249258
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 192.45952151381456,
+            "wettedPerimeter": 252.98527888102942
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 194.11250384882868,
+            "wettedPerimeter": 246.8393855906688
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 193.65976862251784,
+            "wettedPerimeter": 259.935867814381
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 189.25071729551678,
+            "wettedPerimeter": 255.80473944410303
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 181.65643641498667,
+            "wettedPerimeter": 260.46302418953155
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 178.08631852819175,
+            "wettedPerimeter": 257.2563033695988
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 180.0288410943926,
+            "wettedPerimeter": 253.11150633990644
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 186.90644444677682,
+            "wettedPerimeter": 252.85407355601768
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 192.32760797809138,
+            "wettedPerimeter": 254.24476001589943
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 194.3520774202735,
+            "wettedPerimeter": 252.67195642736678
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 193.02881700582452,
+            "wettedPerimeter": 252.37928212394027
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 193.02883905373017,
+            "wettedPerimeter": 255.98577566603444
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 194.35206641013056,
+            "wettedPerimeter": 249.10351429336725
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 192.41411672693124,
+            "wettedPerimeter": 253.69563989940437
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 190.77722513143237,
+            "wettedPerimeter": 259.7923174979431
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 188.37970764872014,
+            "wettedPerimeter": 260.4147923235902
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 187.75194996282178,
+            "wettedPerimeter": 262.7284421385219
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 188.6872217795516,
+            "wettedPerimeter": 268.60756593903926
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 192.4008706832915,
+            "wettedPerimeter": 255.4282415920863
+          }
+        ]
+      },
+      "inspectionValid": false,
+      "triangles": 58460,
+      "minSample": 0.1937063168311748,
+      "minLocation": [
+        0.8056970735390981,
+        8.973201433817545,
+        25.861111323038738
+      ],
+      "airComponents": [
+        {
+          "volume": 291.70829999298235,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 133.8755391771295,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0.7448004830913414,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 249.16459706326063,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.60185378360586,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 193.04892793931913,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.60185332846675,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.6018538391625,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 14.597577003732884,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 293.01245512709517,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.307164403722319,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 7.308740736429842,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 249.1660685640718,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.6018543179245,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 291.70831513625717,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 14.597451495626578,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 295.6018565963481,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.60185676850546,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.601854246044,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 133.5051669493193,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 193.05560106802852,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0.544699435337806,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 0.7462386831711068,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 133.88418493820834,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0.5456171904354511,
+          "inlet": true,
+          "outlet": false
+        }
+      ]
+    },
+    {
+      "id": "stacked-25",
+      "mode": "core",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.6,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 30,
+        "layerHeight": 5,
+        "cellSize": 5.5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 4920.96214030141,
+        "envelopeVolume": 8473.230106293102,
+        "solidFraction": 0.5807657857239816,
+        "exposedArea": 6609.219039612078,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 163.86885586310208,
+            "wettedPerimeter": 198.0612284209457
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 162.30467156843184,
+            "wettedPerimeter": 193.42278042984873
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 160.78582925627825,
+            "wettedPerimeter": 189.78207700296014
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 155.73189128393759,
+            "wettedPerimeter": 187.84344765631437
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 149.62738869030105,
+            "wettedPerimeter": 183.62132143220046
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 147.78718313456184,
+            "wettedPerimeter": 182.31584924222207
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 151.15857606902517,
+            "wettedPerimeter": 184.85987760258323
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 157.99105161330542,
+            "wettedPerimeter": 189.13669461457891
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 161.6245934919092,
+            "wettedPerimeter": 189.57274698527098
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 161.87269577266355,
+            "wettedPerimeter": 187.06450275272755
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 160.76973207742446,
+            "wettedPerimeter": 185.22041789126266
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 161.7316652227263,
+            "wettedPerimeter": 186.18566466218303
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 161.95189805079815,
+            "wettedPerimeter": 188.78743300778385
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 159.64050321517055,
+            "wettedPerimeter": 189.7199368309693
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 153.2333904715217,
+            "wettedPerimeter": 186.37436591846824
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 148.47783006594696,
+            "wettedPerimeter": 182.75359652264223
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 148.47783332139952,
+            "wettedPerimeter": 182.75345014952686
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 153.2333710955295,
+            "wettedPerimeter": 186.37474355515647
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 159.64050781494484,
+            "wettedPerimeter": 189.720100069528
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 161.95189770346914,
+            "wettedPerimeter": 188.7874427665901
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 161.7316616512875,
+            "wettedPerimeter": 186.18563892595415
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 160.76973197008684,
+            "wettedPerimeter": 185.22048219149102
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 161.87844762503667,
+            "wettedPerimeter": 187.55378079256863
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 162.72300750373387,
+            "wettedPerimeter": 195.11338322649044
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 45750,
+      "minSample": 0.20529393002310822,
+      "minLocation": [
+        -5.651785532633464,
+        1.9697006543477376,
+        25.861111323038738
+      ],
+      "airComponents": [
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.5203394370267437e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.2688660716123,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -3.552713678800501e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 53.62867412521271,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499949744215e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.220446049250313e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798682991302e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.727702046456672e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 189.01603912111008,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.60185378360586,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.234655026940504e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871274291351e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 110.94100352450776,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.60185332846675,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6494235161322887e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.018152183378677e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.6018538391625,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 272.13357706440945,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.203102041382523e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4200745228867508,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 1.4374194033477107e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196813450475e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798621347159e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 6.368114497945498e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.0277204549354906e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499745449601e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.44349994974411e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4205488842395453,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 4.2756310403291256e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.564829782808973e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196865102385e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798607100107e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 189.02037673729276,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.6018543179245,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871274291367e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.2750001346436,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.917923183076709e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 9.112768459829113e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1240450693540035e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 295.601854246044,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -9.55945925919916e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.18618358953756,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -8.881784197001252e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4608904296237006e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798682991387e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.18630999056916,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -3.552713678800501e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0067731967110943e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499860926344e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -8.881784197001252e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2120406200498597e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -4.440892098500626e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 110.94667586997465,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.5616230023127506e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1800793886073486,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 9.112768437624652e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6494235181868624e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 53.63529104690618,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871317420946e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196813450475e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.564829752557896e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798619153513e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.01590513171368e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.727700460387767e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196865102385e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798609549768e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.3571164103609558e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499936464496e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443500038561907e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.275631084738047e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.027720494903516e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 6.368114533472636e-07,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "id": "pinecone-20",
+      "mode": "fused",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 1.8,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 45,
+        "layerHeight": 4,
+        "cellSize": 6,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 2365.7399135481724,
+        "envelopeVolume": 5226.580752373286,
+        "solidFraction": 0.4526362502815894,
+        "exposedArea": 3514.236490464065,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 209.55490115191805,
+            "wettedPerimeter": 77.42900027456704
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 207.40472740306276,
+            "wettedPerimeter": 83.26484742357235
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 200.48990608106354,
+            "wettedPerimeter": 97.23465292713368
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 190.77373056410337,
+            "wettedPerimeter": 111.2811346498018
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 177.81054269120486,
+            "wettedPerimeter": 125.6632519780141
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 167.77704089631754,
+            "wettedPerimeter": 156.91306310832772
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 151.24083402264424,
+            "wettedPerimeter": 180.43380746749867
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 130.5384487431543,
+            "wettedPerimeter": 205.00521617317312
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 105.52921530290473,
+            "wettedPerimeter": 230.75419684768806
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 79.24919753671354,
+            "wettedPerimeter": 275.2749986441615
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 70.37734224359963,
+            "wettedPerimeter": 232.395643551626
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 89.1820633471186,
+            "wettedPerimeter": 245.14706765749497
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 110.80198332143253,
+            "wettedPerimeter": 226.654029735344
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 85.1380522334504,
+            "wettedPerimeter": 270.25930241510616
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 63.440739915563825,
+            "wettedPerimeter": 234.56755625021026
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 71.00539632329156,
+            "wettedPerimeter": 258.68741137859365
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 103.27001650295341,
+            "wettedPerimeter": 223.5577225616877
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 77.65136680478005,
+            "wettedPerimeter": 234.81091961932452
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 69.17404224590399,
+            "wettedPerimeter": 178.2969499653311
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 70.47092266345166,
+            "wettedPerimeter": 171.83255327938477
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 83.11441237191218,
+            "wettedPerimeter": 181.52396965731674
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 131.6005485528789,
+            "wettedPerimeter": 142.7263633438263
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 209.55490115679603,
+            "wettedPerimeter": 77.42900027456302
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 209.55490115289052,
+            "wettedPerimeter": 77.42900027456616
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 37884,
+      "minSample": 0.7234568961500066,
+      "minLocation": [
+        -0.3551034828027089,
+        2.967045307159424,
+        21.2373841603597
+      ],
+      "airComponents": [
+        {
+          "volume": 2804.865007142576,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 55.9758599739858,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "pinecone-20",
+      "mode": "core",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 1.8,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 45,
+        "layerHeight": 4,
+        "cellSize": 6,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 2815.883660516699,
+        "envelopeVolume": 5045.8481905264125,
+        "solidFraction": 0.5580595281886452,
+        "exposedArea": 4866.538430551834,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 161.6185408035871,
+            "wettedPerimeter": 70.89490625954464
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 159.45087141679733,
+            "wettedPerimeter": 76.77623111399515
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 152.27464833875703,
+            "wettedPerimeter": 90.81783840205516
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 141.82717687199633,
+            "wettedPerimeter": 105.13583683573076
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 127.57121963645538,
+            "wettedPerimeter": 120.06526159541264
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 115.84472746019873,
+            "wettedPerimeter": 154.21462282981122
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 97.04535156252531,
+            "wettedPerimeter": 179.6418148167953
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 67.18184521809192,
+            "wettedPerimeter": 213.05976123145794
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 45.718237580320604,
+            "wettedPerimeter": 139.55842116196436
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 75.39668452440965,
+            "wettedPerimeter": 156.7971076678709
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 102.44496860089053,
+            "wettedPerimeter": 172.89402248649733
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 77.41451458514686,
+            "wettedPerimeter": 202.60610649722358
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 42.8035777230027,
+            "wettedPerimeter": 138.8615219985921
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 61.81986690941471,
+            "wettedPerimeter": 160.41828510196584
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 105.1175068006227,
+            "wettedPerimeter": 172.51734328432164
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 78.7551229496119,
+            "wettedPerimeter": 183.4309600112208
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 35.9690297901904,
+            "wettedPerimeter": 134.64185222100687
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 50.14589796875079,
+            "wettedPerimeter": 117.86617173866077
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 71.48366014340641,
+            "wettedPerimeter": 131.01273867373786
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 71.96963057820696,
+            "wettedPerimeter": 157.7074816859462
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 88.34335313830958,
+            "wettedPerimeter": 125.45018503998195
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 114.18063432724419,
+            "wettedPerimeter": 98.1842044161634
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 161.61853879450084,
+            "wettedPerimeter": 70.89490690315618
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 161.6185399835234,
+            "wettedPerimeter": 70.89490725266232
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 37472,
+      "minSample": 0.5937572110733385,
+      "minLocation": [
+        -2.892671823501587,
+        0.11962890625,
+        20.585376739501953
+      ],
+      "airComponents": [
+        {
+          "volume": 1.9753721325344037e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2179.5060599783533,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.3778907138071164e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.9025489761799923e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822292469892533e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1102230246251565e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.479425166145935e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.6249233398055547e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1564868749681628e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.745656618465966e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 50.45848221623561,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845852886497e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193241380989e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.28682897740229e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.6017506293665205e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293136026172e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.209413715166098e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.975372137498679e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642293216229482e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.329878200292586e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.8279796887863437e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.117420471349687e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.377890702006743e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.1245682295412933e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642292380680374e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.2094137008821235e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.97537212448784e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293537433313e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.291715134172753e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193124696121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.2868291164950313e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845808477565e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1564868748298664e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.3897984746668044e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.135455107403077e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.952865736769042e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.2868291078311846e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.2836530205754745e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293580115038e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.975372114770831e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.9243709764934927e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -4.509196835367213e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.50110661192975e-18,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.952865737555484e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.679084580847757e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193063745305e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.286828977402274e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2917151437363825e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.782229418156663e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.3897984746668044e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845808477576e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.5063717917485062e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.286829093606433e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193124696121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822292316829524e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.377890713807121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.827979693227234e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.329878231221448e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.209413715166098e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.97537213749868e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642293216229482e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.1245678993864203e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.1174204490346256e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642292380680374e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.2094137008821235e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.9753721306374284e-07,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "pinecone-25",
+      "mode": "fused",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 2.7,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 72,
+        "layerHeight": 6,
+        "cellSize": 8,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 3987.738027233985,
+        "envelopeVolume": 8706.963419414717,
+        "solidFraction": 0.4579941174832731,
+        "exposedArea": 4152.176422791438,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 339.3884310321199,
+            "wettedPerimeter": 102.38420875140066
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 339.388431054873,
+            "wettedPerimeter": 102.38420875139684
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 332.2406474173074,
+            "wettedPerimeter": 115.20433144752407
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 321.81758740783965,
+            "wettedPerimeter": 129.2464763890074
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 308.42175744691525,
+            "wettedPerimeter": 143.36269329670077
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 291.6654579180472,
+            "wettedPerimeter": 157.67844747093386
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 271.25458046282995,
+            "wettedPerimeter": 172.4319143272228
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 254.33772439849147,
+            "wettedPerimeter": 213.98628692077006
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 233.43015279472257,
+            "wettedPerimeter": 233.84890527452916
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 204.4180554727221,
+            "wettedPerimeter": 261.8552733049566
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 169.53088000107334,
+            "wettedPerimeter": 290.9488630893774
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 124.73148728605861,
+            "wettedPerimeter": 323.3569155521092
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 81.21478242412246,
+            "wettedPerimeter": 301.2587904571873
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 94.22868464787766,
+            "wettedPerimeter": 301.7186471957701
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 119.24174220352289,
+            "wettedPerimeter": 323.5535857552001
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 169.69722509265108,
+            "wettedPerimeter": 292.94457188808815
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 107.9092340009543,
+            "wettedPerimeter": 237.1964648724823
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 110.60110857707072,
+            "wettedPerimeter": 221.78150061089036
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 135.48746035880595,
+            "wettedPerimeter": 233.19325947122283
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 185.0186775611778,
+            "wettedPerimeter": 198.61526598953895
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 163.51560717315394,
+            "wettedPerimeter": 223.705698009146
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 189.96292152847178,
+            "wettedPerimeter": 222.42837883939671
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 189.19719991109463,
+            "wettedPerimeter": 225.29479128604183
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 339.3884310295761,
+            "wettedPerimeter": 102.38420875140392
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 29576,
+      "minSample": 0.8941144672374716,
+      "minLocation": [
+        -4.302432060241699,
+        -0.37642815709114075,
+        23.21859359741211
+      ],
+      "airComponents": [
+        {
+          "volume": 4627.385648630444,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 91.8397023567748,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "pinecone-25",
+      "mode": "core",
+      "parameters": {
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 2.7,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 72,
+        "layerHeight": 6,
+        "cellSize": 8,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 4528.769480395968,
+        "envelopeVolume": 8473.230106293102,
+        "solidFraction": 0.5344796994280177,
+        "exposedArea": 6400.796621685791,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 276.80809673653516,
+            "wettedPerimeter": 95.85011474997314
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 276.8080997301299,
+            "wettedPerimeter": 95.85011247509325
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 269.5428393635568,
+            "wettedPerimeter": 108.84705912042624
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 258.60620040072985,
+            "wettedPerimeter": 122.89740360614607
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 244.17379373768492,
+            "wettedPerimeter": 137.29169775569736
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 225.85030055151498,
+            "wettedPerimeter": 152.2197068085303
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 203.03652505966124,
+            "wettedPerimeter": 167.57457519996666
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 183.13438383988552,
+            "wettedPerimeter": 213.00896815422874
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 155.8857124988564,
+            "wettedPerimeter": 237.34738511878243
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 95.57414308086227,
+            "wettedPerimeter": 287.0072154391339
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 68.3841098552061,
+            "wettedPerimeter": 177.81784199254986
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 85.84955191350022,
+            "wettedPerimeter": 183.33899739875739
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 159.42185532013812,
+            "wettedPerimeter": 176.3011269806605
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 174.1889675938226,
+            "wettedPerimeter": 219.96884265090458
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 112.57133346226057,
+            "wettedPerimeter": 268.52411648672086
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 89.7912678678558,
+            "wettedPerimeter": 181.01123205268735
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 96.6148386194248,
+            "wettedPerimeter": 199.34987542383357
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 130.89883497361365,
+            "wettedPerimeter": 211.85974192797778
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 137.54145800894645,
+            "wettedPerimeter": 159.98510419302056
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 166.2150118224621,
+            "wettedPerimeter": 139.4970652003094
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 204.5573561278754,
+            "wettedPerimeter": 214.57172327389497
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 180.02936533700182,
+            "wettedPerimeter": 175.0716987815327
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 179.48393222764528,
+            "wettedPerimeter": 174.9307665535314
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 276.80809533264977,
+            "wettedPerimeter": 95.85011538779622
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 30372,
+      "minSample": 0.7510471305418787,
+      "minLocation": [
+        -3.004896879196167,
+        -3.1262733141581216,
+        24.135626475016277
+      ],
+      "airComponents": [
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.5203394370267437e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3859.728318922522,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -3.552713678800501e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499949744215e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.220446049250313e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798682991302e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.727702046456672e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.234655026940504e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871274291351e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6494235161322887e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.018152183378677e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 84.73230079237423,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.203102041382523e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4374194033477107e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196813450475e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798621347159e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 6.368114497945498e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.0277204549354906e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499745449601e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.44349994974411e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.2756310403291256e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.564829782808973e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196865102385e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798607100107e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871274291367e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.917923183076709e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 9.112768459829113e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1240450693540035e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -9.55945925919916e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -8.881784197001252e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4608904296237006e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798682991387e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -3.552713678800501e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0067731967110943e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499860926344e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -8.881784197001252e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2120406200498597e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -4.440892098500626e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.5616230023127506e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 9.112768437624652e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6494235181868624e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871317420946e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196813450475e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.564829752557896e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798619153513e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.01590513171368e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.727700460387767e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196865102385e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798609549768e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.3571164103609558e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499936464496e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443500038561907e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.275631084738047e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.027720494903516e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 6.368114533472636e-07,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "stacked-20",
+      "mode": "fused",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.4,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 0,
+        "layerHeight": 4.5,
+        "cellSize": 5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 2604.716716695492,
+        "envelopeVolume": 5226.580752373286,
+        "solidFraction": 0.4983596045106052,
+        "exposedArea": 3404.057828112256,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 120.59608544242421,
+            "wettedPerimeter": 163.8949489489873
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 120.73487266228733,
+            "wettedPerimeter": 167.46627891154313
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 121.21806428102713,
+            "wettedPerimeter": 174.27451379725687
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 116.35234159303005,
+            "wettedPerimeter": 173.99893698186622
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 110.21600860384402,
+            "wettedPerimeter": 174.0614348834183
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 107.20779029090438,
+            "wettedPerimeter": 168.008931508211
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 108.77129440616551,
+            "wettedPerimeter": 172.6212475406954
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 114.14644687262579,
+            "wettedPerimeter": 171.29630861867847
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 120.44007095479715,
+            "wettedPerimeter": 180.36886937623646
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 120.93907298507244,
+            "wettedPerimeter": 171.3503726573461
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 120.53236200595873,
+            "wettedPerimeter": 170.18674044341125
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 120.98597509601167,
+            "wettedPerimeter": 168.74455161003172
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 120.08382011854151,
+            "wettedPerimeter": 179.10187423545975
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 113.67488501842365,
+            "wettedPerimeter": 173.74224217012815
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 108.51269214137037,
+            "wettedPerimeter": 170.8667796327441
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 107.27755076519982,
+            "wettedPerimeter": 171.1166147772198
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 110.57758783785215,
+            "wettedPerimeter": 170.13099481938627
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 116.85428108389893,
+            "wettedPerimeter": 178.05840037581166
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 121.2160905396624,
+            "wettedPerimeter": 173.73836438558556
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 120.69074161278743,
+            "wettedPerimeter": 168.11070884359162
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 120.62887800694389,
+            "wettedPerimeter": 167.73496888236025
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 121.18809539430428,
+            "wettedPerimeter": 174.0092917087987
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 118.31154377502551,
+            "wettedPerimeter": 179.5799498704123
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 115.60851519129568,
+            "wettedPerimeter": 177.02577656357022
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 57026,
+      "minSample": 1.062769386967728,
+      "minLocation": [
+        0.5289026498794556,
+        -5.396447499593099,
+        10.75
+      ],
+      "airComponents": [
+        {
+          "volume": 165.45847455160344,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 10.644748342679785,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072472578607,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 113.75304476860113,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072334202024,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 50.024912948127756,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 237.3543598620349,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072284004072,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0.091915826147457,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 209.3020704967242,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072107969195,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 113.75415832444672,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 165.45510940031343,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 237.35391610575695,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072237933305,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 50.02620755817967,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.5976466656376562,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 10.64381105776577,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "stacked-20",
+      "mode": "core",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.4,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 0,
+        "layerHeight": 4.5,
+        "cellSize": 5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 3057.456938912225,
+        "envelopeVolume": 5045.8481905264125,
+        "solidFraction": 0.6059351814532599,
+        "exposedArea": 4170.260479255469,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 88.03693591237001,
+            "wettedPerimeter": 110.83755064064638
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 88.74685132537239,
+            "wettedPerimeter": 111.23510735383792
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 90.54419298046493,
+            "wettedPerimeter": 112.25305984380783
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 90.26142051618513,
+            "wettedPerimeter": 111.2465606678558
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 86.0557408389667,
+            "wettedPerimeter": 108.5182590001974
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 83.4643951439872,
+            "wettedPerimeter": 105.7485739150571
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 84.78292128910266,
+            "wettedPerimeter": 107.44426261175796
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 89.47899764122104,
+            "wettedPerimeter": 110.65416683323093
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 90.75740020853112,
+            "wettedPerimeter": 112.00818846397476
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 89.42024942246181,
+            "wettedPerimeter": 111.64707638444905
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 88.09232726671333,
+            "wettedPerimeter": 110.86814805492521
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 89.56946199097644,
+            "wettedPerimeter": 111.73904446326617
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 90.76592315760176,
+            "wettedPerimeter": 111.94061287976058
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 89.11527225318984,
+            "wettedPerimeter": 110.44753217603007
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 84.55899873429833,
+            "wettedPerimeter": 107.20946167050406
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 83.52098119494639,
+            "wettedPerimeter": 105.84384009483809
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 86.3767435696711,
+            "wettedPerimeter": 108.74305068924984
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 90.37568215115876,
+            "wettedPerimeter": 111.33883119570318
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 90.46379879160857,
+            "wettedPerimeter": 112.26073366981197
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 88.61501869491426,
+            "wettedPerimeter": 111.1599033656007
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 88.41240097557007,
+            "wettedPerimeter": 111.0460105014583
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 90.29607034826809,
+            "wettedPerimeter": 112.21115961491832
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 90.54267319684048,
+            "wettedPerimeter": 111.50128190809906
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 88.92889737794322,
+            "wettedPerimeter": 110.33653963430986
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 37376,
+      "minSample": 0.7998451538225594,
+      "minLocation": [
+        0.8800713022549947,
+        7.598854064941406,
+        25.22803560892741
+      ],
+      "airComponents": [
+        {
+          "volume": 1.9753721325344037e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 86.78532115932836,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.3778907138071164e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.9025489761799923e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 250.8739518594681,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822292469892533e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1102230246251565e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072341659218,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.479425166145935e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.6249233398055547e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1564868749681628e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.745656618465966e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 200.06135452591755,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072325899033,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845852886497e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193241380989e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.28682897740229e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.6017506293665205e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293136026172e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 159.70346172624667,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.209413715166098e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.975372137498679e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642293216229482e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.329878200292586e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.8279796887863437e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.117420471349687e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.377890702006743e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.1245682295412933e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642292380680374e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.2094137008821235e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.97537212448784e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.08072191248917,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293537433313e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.291715134172753e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193124696121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.2868291164950313e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845808477565e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1564868748298664e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.3897984746668044e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.135455107403077e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.952865736769042e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.2868291078311846e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.2836530205754745e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822293580115038e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 200.0614443910688,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.975372114770831e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.9243709764934927e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 250.8740366857486,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -4.509196835367213e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.50110661192975e-18,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 86.78951315422604,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.952865737555484e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.679084580847757e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193063745305e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.286828977402274e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2917151437363825e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.782229418156663e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.3897984746668044e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6790845808477576e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.5063717917485062e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.286829093606433e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1154193124696121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.7822292316829524e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.377890713807121e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.827979693227234e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.329878231221448e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.209413715166098e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.97537213749868e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642293216229482e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.1245678993864203e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.1174204490346256e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0642292380680374e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.2094137008821235e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.9753721306374284e-07,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "stacked-25",
+      "mode": "fused",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.6,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 30,
+        "layerHeight": 5,
+        "cellSize": 5.5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 4461.898974102789,
+        "envelopeVolume": 8706.963419414717,
+        "solidFraction": 0.5124517882036443,
+        "exposedArea": 5042.161330473045,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 183.00117061123888,
+            "wettedPerimeter": 246.43003241555283
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 183.13552920001362,
+            "wettedPerimeter": 250.5798001237581
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 186.31755610476816,
+            "wettedPerimeter": 252.45197770891957
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 190.76330080819685,
+            "wettedPerimeter": 250.33531851980683
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 193.59375166039794,
+            "wettedPerimeter": 242.81998406854092
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 192.68734245216027,
+            "wettedPerimeter": 250.13204215231255
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 191.74620498985792,
+            "wettedPerimeter": 241.71731016270422
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 193.56414745109794,
+            "wettedPerimeter": 253.0469426703766
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 192.77592968671425,
+            "wettedPerimeter": 253.3469524861227
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 188.0575910540184,
+            "wettedPerimeter": 254.24191998194567
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 180.6302563425969,
+            "wettedPerimeter": 258.2870100720504
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 177.38775366522916,
+            "wettedPerimeter": 257.1326057213909
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 179.39644626863532,
+            "wettedPerimeter": 255.2996486979999
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 186.2699681294288,
+            "wettedPerimeter": 257.66965377019875
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 191.7308703426469,
+            "wettedPerimeter": 254.5231653342249
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 193.77078209057132,
+            "wettedPerimeter": 253.05806677211686
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 192.18059750703085,
+            "wettedPerimeter": 255.50797192873645
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 192.19310709786308,
+            "wettedPerimeter": 243.2727337416388
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 193.59993009699562,
+            "wettedPerimeter": 249.9328641913897
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 191.69846292845838,
+            "wettedPerimeter": 253.64675663058446
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 189.86024678830856,
+            "wettedPerimeter": 266.12659592847507
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 187.8116571171251,
+            "wettedPerimeter": 260.618248487684
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 187.58754959304014,
+            "wettedPerimeter": 260.2853156150788
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 188.09374391015504,
+            "wettedPerimeter": 253.9694421092396
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 67400,
+      "minSample": 1.0715516165854968,
+      "minLocation": [
+        0.5149782299995422,
+        -10.655614535013834,
+        22.172141393025715
+      ],
+      "airComponents": [
+        {
+          "volume": 290.55074422567327,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 132.17452901738423,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.3363205490186016,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 248.6411873376598,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.3590968180327,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 188.8877407456595,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.35909559357054,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.35909574897414,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.643746120361632,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 14.445289241478656,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 291.82412393292094,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 11.663853213568407,
+          "inlet": false,
+          "outlet": true
+        },
+        {
+          "volume": 248.64091246159063,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.3590968503341,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 290.5504949978369,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 14.444718325986061,
+          "inlet": true,
+          "outlet": false
+        },
+        {
+          "volume": 294.3590987630941,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.35909559035025,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.35909989926614,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 128.68681432150098,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 188.89048475343301,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 132.1697821116431,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    },
+    {
+      "id": "stacked-25",
+      "mode": "core",
+      "parameters": {
+        "profile": "stacked-honeycomb",
+        "seed": 1,
+        "featureSize": 1.6,
+        "variation": 1,
+        "closePockets": true,
+        "twist": 30,
+        "layerHeight": 5,
+        "cellSize": 5.5,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "metrics": {
+        "metalVolume": 4940.3164201467625,
+        "envelopeVolume": 8473.230106293102,
+        "solidFraction": 0.5830499535799895,
+        "exposedArea": 6496.67985455402,
+        "slices": [
+          {
+            "z": 3.96875,
+            "length": 0.9375,
+            "openArea": 160.27872734992624,
+            "wettedPerimeter": 183.044105754427
+          },
+          {
+            "z": 4.90625,
+            "length": 0.9375,
+            "openArea": 160.51023565969885,
+            "wettedPerimeter": 183.63851087436348
+          },
+          {
+            "z": 5.84375,
+            "length": 0.9375,
+            "openArea": 161.21852913447896,
+            "wettedPerimeter": 186.03486586598441
+          },
+          {
+            "z": 6.78125,
+            "length": 0.9375,
+            "openArea": 160.14483549301227,
+            "wettedPerimeter": 187.80951950872915
+          },
+          {
+            "z": 7.71875,
+            "length": 0.9375,
+            "openArea": 154.80773681516854,
+            "wettedPerimeter": 185.8482432848406
+          },
+          {
+            "z": 8.65625,
+            "length": 0.9375,
+            "openArea": 148.74815311901847,
+            "wettedPerimeter": 181.75267990764505
+          },
+          {
+            "z": 9.59375,
+            "length": 0.9375,
+            "openArea": 147.22825645949348,
+            "wettedPerimeter": 180.58671580897885
+          },
+          {
+            "z": 10.53125,
+            "length": 0.9375,
+            "openArea": 150.8845081263795,
+            "wettedPerimeter": 183.26613591699183
+          },
+          {
+            "z": 11.46875,
+            "length": 0.9375,
+            "openArea": 157.56309771288159,
+            "wettedPerimeter": 187.26405366007967
+          },
+          {
+            "z": 12.40625,
+            "length": 0.9375,
+            "openArea": 160.82731466494155,
+            "wettedPerimeter": 187.42406596634885
+          },
+          {
+            "z": 13.34375,
+            "length": 0.9375,
+            "openArea": 161.19776622880246,
+            "wettedPerimeter": 184.99767352540877
+          },
+          {
+            "z": 14.28125,
+            "length": 0.9375,
+            "openArea": 160.21778263462397,
+            "wettedPerimeter": 183.1080857050481
+          },
+          {
+            "z": 15.21875,
+            "length": 0.9375,
+            "openArea": 161.10286960766672,
+            "wettedPerimeter": 184.34776342573969
+          },
+          {
+            "z": 16.15625,
+            "length": 0.9375,
+            "openArea": 161.07943010129821,
+            "wettedPerimeter": 186.92056768043045
+          },
+          {
+            "z": 17.09375,
+            "length": 0.9375,
+            "openArea": 158.79640989058768,
+            "wettedPerimeter": 187.68143002530928
+          },
+          {
+            "z": 18.03125,
+            "length": 0.9375,
+            "openArea": 152.46551038481635,
+            "wettedPerimeter": 184.3925866589148
+          },
+          {
+            "z": 18.96875,
+            "length": 0.9375,
+            "openArea": 147.75266513179176,
+            "wettedPerimeter": 180.91401260533283
+          },
+          {
+            "z": 19.90625,
+            "length": 0.9375,
+            "openArea": 147.87902310938853,
+            "wettedPerimeter": 181.09041443359695
+          },
+          {
+            "z": 20.84375,
+            "length": 0.9375,
+            "openArea": 152.90754769304053,
+            "wettedPerimeter": 184.75439979343457
+          },
+          {
+            "z": 21.78125,
+            "length": 0.9375,
+            "openArea": 159.29676759370875,
+            "wettedPerimeter": 187.77242272175536
+          },
+          {
+            "z": 22.71875,
+            "length": 0.9375,
+            "openArea": 161.2814848750313,
+            "wettedPerimeter": 186.70914836985213
+          },
+          {
+            "z": 23.65625,
+            "length": 0.9375,
+            "openArea": 160.86553685994951,
+            "wettedPerimeter": 184.1559577091905
+          },
+          {
+            "z": 24.59375,
+            "length": 0.9375,
+            "openArea": 160.1491794492059,
+            "wettedPerimeter": 183.19393963102326
+          },
+          {
+            "z": 25.53125,
+            "length": 0.9375,
+            "openArea": 161.02843169749465,
+            "wettedPerimeter": 184.00489121809892
+          }
+        ]
+      },
+      "inspectionValid": true,
+      "triangles": 52966,
+      "minSample": 0.7998453363918528,
+      "minLocation": [
+        -10.92468229929606,
+        0.7160497307777405,
+        11
+      ],
+      "airComponents": [
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -1.5203394370267437e-17,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.3416688099343,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -3.552713678800501e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 52.254003157999875,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499949744215e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.220446049250313e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798682991302e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.727702046456672e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 191.54727271990035,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.3590968180327,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -2.234655026940504e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871274291351e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 107.45009700575842,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.35909559357054,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6494235161322887e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.018152183378677e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.35909574897414,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 271.094843418697,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 3.203102041382523e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4374194033477107e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196813450475e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798621347159e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 6.368114497945498e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.0277204549354906e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499745449601e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.44349994974411e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.2756310403291256e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.564829782808973e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196865102385e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798607100107e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 191.54537377877193,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.3590968503341,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871274291367e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 251.345725721361,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.917923183076709e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 9.112768459829113e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.1240450693540035e-06,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 294.3590987630941,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -9.55945925919916e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 292.41560522857316,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -8.881784197001252e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4608904296237006e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798682991387e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 292.41592813554786,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -3.552713678800501e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.0067731967110943e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499860926344e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -8.881784197001252e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2120406200498597e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": -4.440892098500626e-16,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 107.44872010647265,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 0,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.5616230023127506e-15,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 9.112768437624652e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.6494235181868624e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 52.25897323741799,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.4681871317420946e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196813450475e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 5.564829752557896e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798619153513e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.01590513171368e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 2.727700460387767e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.2349196865102385e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.8647798609549768e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 1.3571164103609558e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443499936464496e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 7.443500038561907e-08,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.275631084738047e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 4.027720494903516e-07,
+          "inlet": true,
+          "outlet": true
+        },
+        {
+          "volume": 6.368114533472636e-07,
+          "inlet": true,
+          "outlet": true
+        }
+      ]
+    }
+  ]
+}

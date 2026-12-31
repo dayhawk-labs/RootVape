@@ -1,0 +1,218 @@
+[
+  {
+    "id": "25-diffuser",
+    "design": {
+      "schemaVersion": 14,
+      "evaluation": {
+        "flow": 8,
+        "inlet": 22,
+        "coreTemperature": 300,
+        "h": 40,
+        "lengthFactor": 1
+      },
+      "manufacturing": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "name": "25 / Diffuser study",
+      "units": "mm",
+      "heating": {
+        "mode": "wireless",
+        "coilDiameter": 25.5,
+        "coilHeight": 20,
+        "clearance": 0.2,
+        "installation": "bottom",
+        "form": "barrel",
+        "baseOpening": 0,
+        "baseThickness": 3
+      },
+      "body": {
+        "outerDiameter": 25,
+        "length": 21.6,
+        "wall": 1.6,
+        "baseThickness": 1.6
+      },
+      "outlet": {
+        "kind": "diffuser",
+        "diameter": 22,
+        "tipDiameter": 16.6,
+        "length": 8,
+        "boreDiameter": 12,
+        "clearance": 0,
+        "socketStyle": "body-width"
+      },
+      "topOutlet": {
+        "enabled": false,
+        "kind": "injector",
+        "diameter": 14.5,
+        "tipDiameter": 13.5,
+        "length": 10,
+        "boreDiameter": 10.3,
+        "seatThickness": 1.6,
+        "plenum": 3.6,
+        "clearance": 0,
+        "socketStyle": "body-width"
+      },
+      "core": {
+        "patternVersion": "revised",
+        "profile": "diamond",
+        "seed": 1,
+        "featureSize": 1.8,
+        "variation": 0.5,
+        "closePockets": true,
+        "twist": 0,
+        "layerHeight": 5,
+        "layerThickness": 3,
+        "layerMode": "joined",
+        "minPassage": 2,
+        "hubDiameter": 5.2,
+        "boreDiameter": 0,
+        "cellSize": 14,
+        "density": 0.6,
+        "inset": 0,
+        "outletGap": 3.6,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "assembly": {
+        "mode": "fused",
+        "clearance": 0.3,
+        "sleeveWall": 1.5,
+        "housingDiameter": 21.8,
+        "coreLength": 23.6
+      },
+      "handle": {
+        "enabled": true,
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "retention": {
+        "kind": "none",
+        "position": "above-coil",
+        "height": 1.2,
+        "width": 0.7
+      }
+    },
+    "solidFraction": 0.5012383327233145,
+    "exposedAreaMm2": 4386.909414905902
+  },
+  {
+    "id": "pinecone-petals-25",
+    "design": {
+      "schemaVersion": 14,
+      "evaluation": {
+        "flow": 8,
+        "inlet": 22,
+        "coreTemperature": 300,
+        "h": 40,
+        "lengthFactor": 1
+      },
+      "manufacturing": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "name": "25 / Pinecone petals study",
+      "units": "mm",
+      "heating": {
+        "mode": "wireless",
+        "coilDiameter": 25.5,
+        "coilHeight": 20,
+        "clearance": 0.2,
+        "installation": "bottom",
+        "form": "barrel",
+        "baseOpening": 0,
+        "baseThickness": 3
+      },
+      "body": {
+        "outerDiameter": 25,
+        "length": 20,
+        "wall": 1.6,
+        "baseThickness": 1.6
+      },
+      "outlet": {
+        "kind": "injector",
+        "diameter": 18,
+        "tipDiameter": 16.6,
+        "length": 10,
+        "boreDiameter": 12,
+        "clearance": 0,
+        "socketStyle": "body-width"
+      },
+      "topOutlet": {
+        "enabled": false,
+        "kind": "injector",
+        "diameter": 14.5,
+        "tipDiameter": 13.5,
+        "length": 10,
+        "boreDiameter": 10.3,
+        "seatThickness": 1.6,
+        "plenum": 3.6,
+        "clearance": 0,
+        "socketStyle": "body-width"
+      },
+      "core": {
+        "patternVersion": "revised",
+        "profile": "pinecone",
+        "seed": 1,
+        "featureSize": 3,
+        "variation": 0.3,
+        "closePockets": true,
+        "twist": 120,
+        "layerHeight": 5.5,
+        "layerThickness": 3,
+        "layerMode": "joined",
+        "minPassage": 2.4,
+        "hubDiameter": 8.5,
+        "boreDiameter": 0,
+        "cellSize": 12,
+        "density": 0.75,
+        "inset": 0,
+        "outletGap": 3.6,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "assembly": {
+        "mode": "fused",
+        "clearance": 0.3,
+        "sleeveWall": 1.5,
+        "housingDiameter": 21.8,
+        "coreLength": 22
+      },
+      "handle": {
+        "enabled": true,
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "retention": {
+        "kind": "none",
+        "position": "above-coil",
+        "height": 1.2,
+        "width": 0.7
+      }
+    },
+    "solidFraction": 0.48055409094773305,
+    "exposedAreaMm2": 3225.8067750009377
+  }
+]

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.sites-runtime/
+*.tsbuildinfo
+.DS_Store
+.local-exports/
+
+
+.local-renders/
+
+# Local configuration and preview output
+.env
+.env.*
+!.env.example
+*.log
+*.pid

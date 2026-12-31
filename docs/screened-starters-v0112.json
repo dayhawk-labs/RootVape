@@ -1,0 +1,806 @@
+[
+  {
+    "id": "screened-hex-core",
+    "design": {
+      "schemaVersion": 10,
+      "evaluation": {
+        "flow": 8,
+        "inlet": 22,
+        "coreTemperature": 300,
+        "h": 40,
+        "lengthFactor": 1
+      },
+      "manufacturing": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "name": "Hex insert",
+      "units": "mm",
+      "heating": {
+        "mode": "wireless",
+        "coilDiameter": 20.5,
+        "coilHeight": 20,
+        "clearance": 0.2,
+        "installation": "bottom"
+      },
+      "body": {
+        "outerDiameter": 20,
+        "length": 20,
+        "wall": 1.6,
+        "baseThickness": 1.6
+      },
+      "outlet": {
+        "kind": "injector",
+        "diameter": 18,
+        "tipDiameter": 16.6,
+        "length": 10,
+        "boreDiameter": 12
+      },
+      "core": {
+        "profile": "honeycomb",
+        "seed": 1,
+        "featureSize": 1.6,
+        "variation": 0,
+        "closePockets": true,
+        "twist": 0,
+        "layerHeight": 5,
+        "layerThickness": 3,
+        "minPassage": 2,
+        "hubDiameter": 5.2,
+        "boreDiameter": 0,
+        "cellSize": 8.5,
+        "density": 0.65,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "assembly": {
+        "mode": "core",
+        "clearance": 0.6,
+        "sleeveWall": 1.6,
+        "housingDiameter": 22,
+        "coreLength": 20
+      },
+      "handle": {
+        "enabled": true,
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "retention": {
+        "kind": "none",
+        "position": "above-coil",
+        "height": 1.2,
+        "width": 0.7
+      }
+    },
+    "metrics": {
+      "metalVolume": 3877.130855528157,
+      "envelopeVolume": 7191.770090009223,
+      "solidFraction": 0.5391066186771253,
+      "exposedArea": 4108.936182282258,
+      "slices": [
+        {
+          "z": 0.4166666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196172827818,
+          "wettedPerimeter": 118.83539165403177
+        },
+        {
+          "z": 1.25,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196176905765,
+          "wettedPerimeter": 118.8353916540318
+        },
+        {
+          "z": 2.0833333333333335,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196171565735,
+          "wettedPerimeter": 118.83539165403175
+        },
+        {
+          "z": 2.916666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319616871164,
+          "wettedPerimeter": 118.83539165403201
+        },
+        {
+          "z": 3.75,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319617445661,
+          "wettedPerimeter": 118.83539165403182
+        },
+        {
+          "z": 4.583333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319617135336,
+          "wettedPerimeter": 118.83539165403185
+        },
+        {
+          "z": 5.416666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319616903264,
+          "wettedPerimeter": 118.83539165403172
+        },
+        {
+          "z": 6.25,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196169672232,
+          "wettedPerimeter": 118.83539165403177
+        },
+        {
+          "z": 7.083333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196170567158,
+          "wettedPerimeter": 118.83539165403181
+        },
+        {
+          "z": 7.916666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196171924798,
+          "wettedPerimeter": 118.83539165403165
+        },
+        {
+          "z": 8.75,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196169882874,
+          "wettedPerimeter": 118.83539165403175
+        },
+        {
+          "z": 9.583333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319616642107,
+          "wettedPerimeter": 118.83539165403182
+        },
+        {
+          "z": 10.416666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196178955655,
+          "wettedPerimeter": 118.83539165403181
+        },
+        {
+          "z": 11.25,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319617710794,
+          "wettedPerimeter": 118.83539165403177
+        },
+        {
+          "z": 12.083333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196174058768,
+          "wettedPerimeter": 118.83539165403164
+        },
+        {
+          "z": 12.916666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196174809573,
+          "wettedPerimeter": 118.83539165403178
+        },
+        {
+          "z": 13.75,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319617731858,
+          "wettedPerimeter": 118.83539165403175
+        },
+        {
+          "z": 14.583333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196176950935,
+          "wettedPerimeter": 118.8353916540317
+        },
+        {
+          "z": 15.416666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196174916418,
+          "wettedPerimeter": 118.83539165403184
+        },
+        {
+          "z": 16.25,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196172820406,
+          "wettedPerimeter": 118.83539165403178
+        },
+        {
+          "z": 17.083333333333336,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319617795546,
+          "wettedPerimeter": 118.83539165403198
+        },
+        {
+          "z": 17.916666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 165.73196174417825,
+          "wettedPerimeter": 118.83539165403178
+        },
+        {
+          "z": 18.75,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319617037126,
+          "wettedPerimeter": 118.83539165403172
+        },
+        {
+          "z": 19.583333333333336,
+          "length": 0.8333333333333334,
+          "openArea": 165.7319617297265,
+          "wettedPerimeter": 118.8353916540318
+        }
+      ]
+    },
+    "counts": {
+      "pass": 8,
+      "warning": 1,
+      "unverified": 7
+    },
+    "checks": [
+      {
+        "id": "review",
+        "title": "Supplier approval",
+        "status": "unverified",
+        "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+        "summary": "A printing service has not approved this exact part.",
+        "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+        "method": "manual"
+      },
+      {
+        "id": "material",
+        "title": "Material and finished airpath",
+        "status": "unverified",
+        "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+        "summary": "A material name does not qualify the finished part for heated-air use.",
+        "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+        "method": "manual"
+      },
+      {
+        "id": "pocket-repair",
+        "title": "Fill fully sealed powder pockets",
+        "status": "pass",
+        "detail": "0 exact closed cavity boundary shells filled; 0.000 mm³ metal added. Open passages are preserved. Narrow open routes and sub-resolution raster findings still require review.",
+        "summary": "Sealed cavity filling is enabled; the model records how much metal it added.",
+        "action": "Run the powder scan for narrow open routes. Filling sealed cavities does not widen or clean an open passage.",
+        "method": "geometry"
+      },
+      {
+        "id": "open-sections",
+        "title": "Is there air space through the core?",
+        "status": "pass",
+        "detail": "Smallest sampled open section 165.732 mm². Nonzero area at sampled heights does not prove that passages join, or that a finite-width route can be cleaned.",
+        "summary": "Every sampled height has some open area; connections between them remain unproven.",
+        "action": "Review full inlet-to-outlet paths with the supplier; open sections alone do not prove usable flow.",
+        "method": "sampled",
+        "reviewSection": "core"
+      },
+      {
+        "id": "airpath",
+        "title": "Air route to the bowl",
+        "status": "unverified",
+        "detail": "A standalone part cannot establish an assembled inlet-to-bowl path. Verify the receiving housing, core position and outlet geometry.",
+        "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+        "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "retention",
+        "title": "Will a separate core stay in place?",
+        "status": "warning",
+        "detail": "No core capture is generated. Provide and verify retention at both ends in the receiving housing, including retrofit and shell-only assemblies.",
+        "summary": "The app does not add a retainer for a separate or retrofit core.",
+        "action": "Provide and verify retention at both ends of the receiving housing, or choose a fused piece. A connecting sleeve, handle ring or coil stop is not a core retainer.",
+        "method": "manual"
+      },
+      {
+        "id": "fit",
+        "title": "Room-temperature core clearance",
+        "status": "pass",
+        "detail": "Clearance 0.600 mm minus worst-case diameter allowances (0.300 mm core + 0.100 mm user-specified existing housing) = 0.200 mm. Assumes unmachined parts at room temperature; hot fit, roughness and ovality remain unverified. Sideways screening uses the larger XY/Z allowance.",
+        "summary": "The entered clearance exceeds this room-temperature tolerance stack.",
+        "action": "Measure both mating parts and check hot/cold fit. This calculation does not cover roughness, ovality or thermal expansion.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "topology",
+        "title": "Closed mesh with no loose pieces",
+        "status": "pass",
+        "detail": "1 connected surface component(s); 0 invalid edges; 0 zero-area triangles. Native CAD reports 1 solid(s). Geometry validity does not establish printability.",
+        "summary": "The selected print body is one closed, consistently oriented piece.",
+        "action": "This geometry check does not prove the part can be manufactured or cleaned. Review the remaining checks.",
+        "method": "geometry"
+      },
+      {
+        "id": "sleeve-wall",
+        "title": "Core connecting sleeve",
+        "status": "pass",
+        "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+        "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+        "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "honeycomb-wall",
+        "title": "Honeycomb wall (entered size)",
+        "status": "pass",
+        "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+        "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+        "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "honeycomb-windows",
+        "title": "Staggered lateral windows",
+        "status": "unverified",
+        "detail": "0 nominal window cutters, 0.00 mm diameter; cell twist 0°. Windows connect neighboring cells where they intersect walls. Clipping, finite clearance, powder removal and pressure drop need evaluation.",
+        "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+        "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "build-box",
+        "title": "Part fits the printer size limit",
+        "status": "pass",
+        "detail": "Screening dimensions 21.40 × 21.40 × 20.00 mm; supplier envelope 390 × 390 × 290 mm. Supports and spacing are excluded. Export arrangement is not a validated build layout.",
+        "summary": "This part fits the advertised size limit before supports.",
+        "action": "Confirm space for supports and all parts with the supplier. Separate parts are checked individually, not as a finished build layout.",
+        "method": "dimensions"
+      },
+      {
+        "id": "chord",
+        "title": "Thin spots (sampled)",
+        "status": "unverified",
+        "detail": "Shortest sampled chord 1.600 mm at [10.70, 0.14, 6.67] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+        "summary": "The samples did not prove a minimum wall thickness everywhere.",
+        "action": "Use Fine detail and ask the supplier to inspect small junctions and tips. A limited scan can miss thin spots.",
+        "method": "sampled",
+        "reviewSection": "core"
+      },
+      {
+        "id": "overhang",
+        "title": "Surfaces that may need supports",
+        "status": "pass",
+        "detail": "0.00 mm² (0.0% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+        "summary": "No shallow downward surfaces were found by this angle test.",
+        "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+        "method": "sampled"
+      },
+      {
+        "id": "bridges",
+        "title": "Can internal supports be removed?",
+        "status": "unverified",
+        "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+        "summary": "The app does not calculate unsupported spans or support-removal access.",
+        "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+        "method": "manual"
+      },
+      {
+        "id": "powder",
+        "title": "Can leftover printing powder escape?",
+        "status": "unverified",
+        "detail": "0 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 54756 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+        "summary": "The coarse scan found no flagged spaces; physical powder removal remains unproven.",
+        "action": "Agree a powder-removal and inspection method with the supplier. No findings in a coarse scan is not a cleaning certificate.",
+        "method": "sampled"
+      }
+    ]
+  },
+  {
+    "id": "screened-gill-core",
+    "design": {
+      "schemaVersion": 10,
+      "evaluation": {
+        "flow": 8,
+        "inlet": 22,
+        "coreTemperature": 300,
+        "h": 40,
+        "lengthFactor": 1
+      },
+      "manufacturing": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "name": "Gill insert",
+      "units": "mm",
+      "heating": {
+        "mode": "wireless",
+        "coilDiameter": 20.5,
+        "coilHeight": 20,
+        "clearance": 0.2,
+        "installation": "bottom"
+      },
+      "body": {
+        "outerDiameter": 20,
+        "length": 20,
+        "wall": 1.6,
+        "baseThickness": 1.6
+      },
+      "outlet": {
+        "kind": "injector",
+        "diameter": 18,
+        "tipDiameter": 16.6,
+        "length": 10,
+        "boreDiameter": 12
+      },
+      "core": {
+        "profile": "lamella",
+        "seed": 1,
+        "featureSize": 1.8,
+        "variation": 0,
+        "closePockets": true,
+        "twist": 0,
+        "layerHeight": 5,
+        "layerThickness": 3,
+        "minPassage": 2,
+        "hubDiameter": 5.2,
+        "boreDiameter": 0,
+        "cellSize": 12,
+        "density": 0.65,
+        "inset": 0,
+        "outletGap": 2,
+        "extensionDepth": 0,
+        "extensionDiameter": 8
+      },
+      "assembly": {
+        "mode": "core",
+        "clearance": 0.6,
+        "sleeveWall": 1.6,
+        "housingDiameter": 22,
+        "coreLength": 20
+      },
+      "handle": {
+        "enabled": true,
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "retention": {
+        "kind": "none",
+        "position": "above-coil",
+        "height": 1.2,
+        "width": 0.7
+      }
+    },
+    "metrics": {
+      "metalVolume": 3591.3341073622655,
+      "envelopeVolume": 7191.770090009223,
+      "solidFraction": 0.4993672020121071,
+      "exposedArea": 4132.815080685811,
+      "slices": [
+        {
+          "z": 0.4166666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179914067602,
+          "wettedPerimeter": 121.45832233761872
+        },
+        {
+          "z": 1.25,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179914959368,
+          "wettedPerimeter": 121.45832233761847
+        },
+        {
+          "z": 2.0833333333333335,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217991487013,
+          "wettedPerimeter": 121.45832233761836
+        },
+        {
+          "z": 2.916666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217991553388,
+          "wettedPerimeter": 121.45832233761821
+        },
+        {
+          "z": 3.75,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217991322634,
+          "wettedPerimeter": 121.45832233761833
+        },
+        {
+          "z": 4.583333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217991495454,
+          "wettedPerimeter": 121.45832233761837
+        },
+        {
+          "z": 5.416666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179919006514,
+          "wettedPerimeter": 121.45832233761845
+        },
+        {
+          "z": 6.25,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217991525417,
+          "wettedPerimeter": 121.45832233761857
+        },
+        {
+          "z": 7.083333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179910065271,
+          "wettedPerimeter": 121.4583223376184
+        },
+        {
+          "z": 7.916666666666667,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217990952565,
+          "wettedPerimeter": 121.45832233761844
+        },
+        {
+          "z": 8.75,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217991145177,
+          "wettedPerimeter": 121.45832233761843
+        },
+        {
+          "z": 9.583333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179915164285,
+          "wettedPerimeter": 121.45832233761854
+        },
+        {
+          "z": 10.416666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179912634992,
+          "wettedPerimeter": 121.45832233761851
+        },
+        {
+          "z": 11.25,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179909427255,
+          "wettedPerimeter": 121.4583223376184
+        },
+        {
+          "z": 12.083333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179912370585,
+          "wettedPerimeter": 121.45832233761843
+        },
+        {
+          "z": 12.916666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179911873947,
+          "wettedPerimeter": 121.45832233761841
+        },
+        {
+          "z": 13.75,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217991659063,
+          "wettedPerimeter": 121.45832233761853
+        },
+        {
+          "z": 14.583333333333334,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179908910736,
+          "wettedPerimeter": 121.45832233761843
+        },
+        {
+          "z": 15.416666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179914622184,
+          "wettedPerimeter": 121.4583223376184
+        },
+        {
+          "z": 16.25,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179912788725,
+          "wettedPerimeter": 121.45832233761838
+        },
+        {
+          "z": 17.083333333333336,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179913978986,
+          "wettedPerimeter": 121.45832233761827
+        },
+        {
+          "z": 17.916666666666668,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179911272628,
+          "wettedPerimeter": 121.45832233761834
+        },
+        {
+          "z": 18.75,
+          "length": 0.8333333333333334,
+          "openArea": 180.02179909695332,
+          "wettedPerimeter": 121.45832233761848
+        },
+        {
+          "z": 19.583333333333336,
+          "length": 0.8333333333333334,
+          "openArea": 180.0217990969268,
+          "wettedPerimeter": 121.45832233761871
+        }
+      ]
+    },
+    "counts": {
+      "pass": 9,
+      "warning": 1,
+      "unverified": 7
+    },
+    "checks": [
+      {
+        "id": "review",
+        "title": "Supplier approval",
+        "status": "unverified",
+        "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+        "summary": "A printing service has not approved this exact part.",
+        "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+        "method": "manual"
+      },
+      {
+        "id": "material",
+        "title": "Material and finished airpath",
+        "status": "unverified",
+        "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+        "summary": "A material name does not qualify the finished part for heated-air use.",
+        "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+        "method": "manual"
+      },
+      {
+        "id": "pocket-repair",
+        "title": "Fill fully sealed powder pockets",
+        "status": "pass",
+        "detail": "0 exact closed cavity boundary shells filled; 0.000 mm³ metal added. Open passages are preserved. Narrow open routes and sub-resolution raster findings still require review.",
+        "summary": "Sealed cavity filling is enabled; the model records how much metal it added.",
+        "action": "Run the powder scan for narrow open routes. Filling sealed cavities does not widen or clean an open passage.",
+        "method": "geometry"
+      },
+      {
+        "id": "open-sections",
+        "title": "Is there air space through the core?",
+        "status": "pass",
+        "detail": "Smallest sampled open section 180.022 mm². Nonzero area at sampled heights does not prove that passages join, or that a finite-width route can be cleaned.",
+        "summary": "Every sampled height has some open area; connections between them remain unproven.",
+        "action": "Review full inlet-to-outlet paths with the supplier; open sections alone do not prove usable flow.",
+        "method": "sampled",
+        "reviewSection": "core"
+      },
+      {
+        "id": "airpath",
+        "title": "Air route to the bowl",
+        "status": "unverified",
+        "detail": "A standalone part cannot establish an assembled inlet-to-bowl path. Verify the receiving housing, core position and outlet geometry.",
+        "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+        "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "retention",
+        "title": "Will a separate core stay in place?",
+        "status": "warning",
+        "detail": "No core capture is generated. Provide and verify retention at both ends in the receiving housing, including retrofit and shell-only assemblies.",
+        "summary": "The app does not add a retainer for a separate or retrofit core.",
+        "action": "Provide and verify retention at both ends of the receiving housing, or choose a fused piece. A connecting sleeve, handle ring or coil stop is not a core retainer.",
+        "method": "manual"
+      },
+      {
+        "id": "fit",
+        "title": "Room-temperature core clearance",
+        "status": "pass",
+        "detail": "Clearance 0.600 mm minus worst-case diameter allowances (0.300 mm core + 0.100 mm user-specified existing housing) = 0.200 mm. Assumes unmachined parts at room temperature; hot fit, roughness and ovality remain unverified. Sideways screening uses the larger XY/Z allowance.",
+        "summary": "The entered clearance exceeds this room-temperature tolerance stack.",
+        "action": "Measure both mating parts and check hot/cold fit. This calculation does not cover roughness, ovality or thermal expansion.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "topology",
+        "title": "Closed mesh with no loose pieces",
+        "status": "pass",
+        "detail": "1 connected surface component(s); 0 invalid edges; 0 zero-area triangles. Native CAD reports 1 solid(s). Geometry validity does not establish printability.",
+        "summary": "The selected print body is one closed, consistently oriented piece.",
+        "action": "This geometry check does not prove the part can be manufactured or cleaned. Review the remaining checks.",
+        "method": "geometry"
+      },
+      {
+        "id": "hub-wall",
+        "title": "Metal around the center bore",
+        "status": "pass",
+        "detail": "Nominal 2.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+        "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+        "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "sleeve-wall",
+        "title": "Core connecting sleeve",
+        "status": "pass",
+        "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+        "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+        "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "profile-feature",
+        "title": "Fin tips and branches",
+        "status": "pass",
+        "detail": "Nominal 1.800 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+        "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+        "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "fin-flow",
+        "title": "Open fin passages",
+        "status": "unverified",
+        "detail": "Fin outlines leave open gaps. The hub and bore are independently adjustable. Total axial twist 0°. Finite-width route clearance, deposits and pressure drop are not qualified.",
+        "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+        "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "build-box",
+        "title": "Part fits the printer size limit",
+        "status": "pass",
+        "detail": "Screening dimensions 21.40 × 21.40 × 20.00 mm; supplier envelope 390 × 390 × 290 mm. Supports and spacing are excluded. Export arrangement is not a validated build layout.",
+        "summary": "This part fits the advertised size limit before supports.",
+        "action": "Confirm space for supports and all parts with the supplier. Separate parts are checked individually, not as a finished build layout.",
+        "method": "dimensions"
+      },
+      {
+        "id": "chord",
+        "title": "Thin spots (sampled)",
+        "status": "unverified",
+        "detail": "Shortest sampled chord 1.600 mm at [-10.65, -0.98, 6.67] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+        "summary": "The samples did not prove a minimum wall thickness everywhere.",
+        "action": "Use Fine detail and ask the supplier to inspect small junctions and tips. A limited scan can miss thin spots.",
+        "method": "sampled",
+        "reviewSection": "core"
+      },
+      {
+        "id": "overhang",
+        "title": "Surfaces that may need supports",
+        "status": "pass",
+        "detail": "0.00 mm² (0.0% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+        "summary": "No shallow downward surfaces were found by this angle test.",
+        "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+        "method": "sampled"
+      },
+      {
+        "id": "bridges",
+        "title": "Can internal supports be removed?",
+        "status": "unverified",
+        "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+        "summary": "The app does not calculate unsupported spans or support-removal access.",
+        "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+        "method": "manual"
+      },
+      {
+        "id": "powder",
+        "title": "Can leftover printing powder escape?",
+        "status": "unverified",
+        "detail": "0 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 54756 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+        "summary": "The coarse scan found no flagged spaces; physical powder removal remains unproven.",
+        "action": "Agree a powder-removal and inspection method with the supplier. No findings in a coarse scan is not a cleaning certificate.",
+        "method": "sampled"
+      }
+    ]
+  }
+]

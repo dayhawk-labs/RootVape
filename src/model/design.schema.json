@@ -1,0 +1,797 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:rootvape:design:19",
+  "title": "RootVape design recipe v19",
+  "$comment": "Canonical v19 adds compact supplier-finished blind handle mounts. Versions 1\u201318 retain their physical geometry and preparation mode.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "name",
+    "units",
+    "body",
+    "outlet",
+    "core",
+    "handle",
+    "retention",
+    "assembly",
+    "manufacturing",
+    "heating",
+    "evaluation",
+    "topOutlet",
+    "goals"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 19
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "units": {
+      "const": "mm"
+    },
+    "body": {
+      "type": "object",
+      "required": [
+        "outerDiameter",
+        "length",
+        "wall",
+        "baseThickness"
+      ],
+      "properties": {
+        "outerDiameter": {
+          "type": "number",
+          "minimum": 12,
+          "maximum": 40
+        },
+        "length": {
+          "type": "number",
+          "minimum": 16,
+          "maximum": 60
+        },
+        "wall": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 3
+        },
+        "baseThickness": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 4,
+          "description": "Axial thickness of the ledge at the body base. It raises the core start while preserving the entered clear outlet plenum. Enlarged outlet flanges reduce usable coil contact length by this amount."
+        }
+      },
+      "additionalProperties": true
+    },
+    "outlet": {
+      "type": "object",
+      "required": [
+        "kind",
+        "diameter",
+        "tipDiameter",
+        "length",
+        "boreDiameter",
+        "clearance",
+        "socketStyle"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "injector",
+            "diffuser"
+          ]
+        },
+        "diameter": {
+          "type": "number",
+          "minimum": 8,
+          "maximum": 30
+        },
+        "tipDiameter": {
+          "type": "number",
+          "minimum": 10,
+          "maximum": 30
+        },
+        "length": {
+          "type": "number",
+          "minimum": 6,
+          "maximum": 18
+        },
+        "boreDiameter": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 24
+        },
+        "clearance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "socketStyle": {
+          "enum": [
+            "body-width",
+            "thin-wall"
+          ]
+        }
+      },
+      "additionalProperties": true,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "injector"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "diameter": {
+                "minimum": 12
+              }
+            }
+          }
+        }
+      ]
+    },
+    "core": {
+      "type": "object",
+      "required": [
+        "profile",
+        "cellSize",
+        "density",
+        "inset",
+        "outletGap",
+        "extensionDepth",
+        "extensionDiameter",
+        "seed",
+        "featureSize",
+        "variation",
+        "closePockets",
+        "twist",
+        "layerHeight",
+        "layerThickness",
+        "minPassage",
+        "hubDiameter",
+        "boreDiameter",
+        "layerMode",
+        "patternVersion",
+        "pineconeDetail"
+      ],
+      "properties": {
+        "profile": {
+          "enum": [
+            "pinecone",
+            "stacked-honeycomb",
+            "honeycomb",
+            "diamond",
+            "coral",
+            "vascular",
+            "lamella",
+            "gyroid",
+            "channels"
+          ]
+        },
+        "cellSize": {
+          "type": "number",
+          "minimum": 4,
+          "maximum": 24
+        },
+        "density": {
+          "type": "number",
+          "minimum": 0.35,
+          "maximum": 1.1
+        },
+        "inset": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Axial setback below the inlet top, including the mounting collar where present."
+        },
+        "outletGap": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 6,
+          "description": "Clear axial height above body.baseThickness and below the core underside."
+        },
+        "extensionDepth": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 18,
+          "default": 0,
+          "description": "0 disables extension. Positive values set depth below the body base into the outlet; must not exceed outlet.length. The core never protrudes below the outlet tip."
+        },
+        "extensionDiameter": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 14,
+          "default": 8
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9999
+        },
+        "featureSize": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 3
+        },
+        "variation": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "closePockets": {
+          "type": "boolean",
+          "description": "Fill fully enclosed negative-volume cavity boundaries with metal during generation."
+        },
+        "twist": {
+          "type": "number",
+          "minimum": -720,
+          "maximum": 720,
+          "default": 0,
+          "description": "Total axial rotation of a fin or honeycomb section, in degrees."
+        },
+        "layerHeight": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 12,
+          "description": "Axial pitch between scale rows or alternating honeycomb layer planes, in mm."
+        },
+        "layerThickness": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 5
+        },
+        "minPassage": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 5
+        },
+        "hubDiameter": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 24
+        },
+        "boreDiameter": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20
+        },
+        "layerMode": {
+          "type": "string",
+          "enum": [
+            "joined",
+            "spaced"
+          ]
+        },
+        "patternVersion": {
+          "enum": [
+            "legacy",
+            "revised"
+          ]
+        },
+        "pineconeDetail": {
+          "enum": [
+            "broad",
+            "fine"
+          ],
+          "description": "Preserves earlier broad petals; new studies use finer louvers."
+        }
+      },
+      "additionalProperties": true
+    },
+    "handle": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "diameter",
+        "projection",
+        "axialPosition",
+        "azimuth",
+        "holeDiameter",
+        "holeDepth",
+        "threadMajor",
+        "threadPitch",
+        "end",
+        "prep",
+        "tapDrill",
+        "threadDepth",
+        "tapRunout",
+        "pointAngle",
+        "wallTarget",
+        "collarWidth"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "diameter": {
+          "type": "number",
+          "minimum": 6,
+          "maximum": 20
+        },
+        "projection": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 16
+        },
+        "axialPosition": {
+          "type": "number",
+          "minimum": 4,
+          "maximum": 56
+        },
+        "azimuth": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 360
+        },
+        "holeDiameter": {
+          "type": "number",
+          "minimum": 1.5,
+          "maximum": 7
+        },
+        "holeDepth": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "threadMajor": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 8
+        },
+        "threadPitch": {
+          "type": "number",
+          "minimum": 0.25,
+          "maximum": 1.5
+        },
+        "mount": {
+          "enum": [
+            "collar",
+            "ear",
+            "rim",
+            "body"
+          ],
+          "default": "body"
+        },
+        "rimHeight": {
+          "type": "number",
+          "minimum": 6,
+          "maximum": 22,
+          "default": 10
+        },
+        "end": {
+          "enum": [
+            "auto",
+            "top",
+            "bottom"
+          ],
+          "description": "Collar end. Auto places the ring at the wider connection."
+        },
+        "prep": {
+          "enum": [
+            "legacy",
+            "tap-ready",
+            "supplier-tap"
+          ]
+        },
+        "tapDrill": {
+          "type": "number",
+          "minimum": 1.5,
+          "maximum": 7
+        },
+        "threadDepth": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 12
+        },
+        "tapRunout": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 6
+        },
+        "pointAngle": {
+          "type": "number",
+          "minimum": 90,
+          "maximum": 180
+        },
+        "wallTarget": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 4
+        },
+        "collarWidth": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 5
+        }
+      },
+      "additionalProperties": true
+    },
+    "retention": {
+      "type": "object",
+      "required": [
+        "kind",
+        "height",
+        "width",
+        "position"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "shoulder",
+            "none"
+          ]
+        },
+        "height": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 3
+        },
+        "width": {
+          "type": "number",
+          "minimum": 0.4,
+          "maximum": 2
+        },
+        "position": {
+          "enum": [
+            "above-coil",
+            "body-end"
+          ],
+          "default": "body-end"
+        }
+      },
+      "additionalProperties": true
+    },
+    "assembly": {
+      "type": "object",
+      "required": [
+        "mode",
+        "clearance",
+        "housingDiameter",
+        "coreLength",
+        "sleeveWall"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "fused",
+            "separate",
+            "core",
+            "shell"
+          ]
+        },
+        "clearance": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 1
+        },
+        "sleeveWall": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "housingDiameter": {
+          "type": "number",
+          "minimum": 6,
+          "maximum": 40
+        },
+        "coreLength": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 60
+        }
+      },
+      "additionalProperties": true
+    },
+    "manufacturing": {
+      "type": "object",
+      "required": [
+        "profile",
+        "buildAxis",
+        "powderTarget",
+        "matingTolerance",
+        "supportAngle"
+      ],
+      "properties": {
+        "profile": {
+          "enum": [
+            "generic",
+            "jlc-316l",
+            "jlc-ti64",
+            "protolabs-316l-nr",
+            "protolabs-174-nr",
+            "protolabs-ti64-nr",
+            "pcbway-316l",
+            "in3dtec-316l"
+          ]
+        },
+        "buildAxis": {
+          "enum": [
+            "+Z",
+            "-Z",
+            "+X",
+            "-X",
+            "+Y",
+            "-Y"
+          ]
+        },
+        "powderTarget": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 5
+        },
+        "matingTolerance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "supportAngle": {
+          "type": "number",
+          "minimum": 15,
+          "maximum": 75
+        }
+      },
+      "additionalProperties": true
+    },
+    "heating": {
+      "type": "object",
+      "required": [
+        "mode",
+        "coilDiameter",
+        "coilHeight",
+        "clearance",
+        "installation",
+        "form",
+        "baseOpening",
+        "baseThickness"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "wireless",
+            "wired"
+          ]
+        },
+        "coilDiameter": {
+          "type": "number",
+          "minimum": 12,
+          "maximum": 60
+        },
+        "coilHeight": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 60
+        },
+        "clearance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "installation": {
+          "enum": [
+            "bottom",
+            "top",
+            "custom"
+          ]
+        },
+        "form": {
+          "enum": [
+            "barrel",
+            "axial",
+            "custom"
+          ]
+        },
+        "baseOpening": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "baseThickness": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 10
+        }
+      },
+      "additionalProperties": true
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "flow",
+        "inlet",
+        "coreTemperature",
+        "h",
+        "lengthFactor"
+      ],
+      "properties": {
+        "flow": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 30
+        },
+        "inlet": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "coreTemperature": {
+          "type": "number",
+          "minimum": 100,
+          "maximum": 500
+        },
+        "h": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 200
+        },
+        "lengthFactor": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        }
+      }
+    },
+    "topOutlet": {
+      "type": "object",
+      "required": [
+        "kind",
+        "diameter",
+        "tipDiameter",
+        "length",
+        "boreDiameter",
+        "enabled",
+        "seatThickness",
+        "plenum",
+        "clearance",
+        "socketStyle"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "injector",
+            "diffuser"
+          ]
+        },
+        "diameter": {
+          "type": "number",
+          "minimum": 8,
+          "maximum": 30
+        },
+        "tipDiameter": {
+          "type": "number",
+          "minimum": 10,
+          "maximum": 30
+        },
+        "length": {
+          "type": "number",
+          "minimum": 6,
+          "maximum": 18
+        },
+        "boreDiameter": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 24
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "seatThickness": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 4
+        },
+        "plenum": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 6
+        },
+        "clearance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "socketStyle": {
+          "enum": [
+            "body-width",
+            "thin-wall"
+          ]
+        }
+      },
+      "additionalProperties": true,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "injector"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "diameter": {
+                "minimum": 12
+              }
+            }
+          }
+        }
+      ]
+    },
+    "goals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "densityMin",
+        "densityMax",
+        "areaMode",
+        "areaTarget",
+        "minWall",
+        "minPassage",
+        "patterns",
+        "areaBasis",
+        "exploreTwist"
+      ],
+      "properties": {
+        "densityMin": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 0.9
+        },
+        "densityMax": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 0.9
+        },
+        "areaMode": {
+          "enum": [
+            "maximize",
+            "target"
+          ]
+        },
+        "areaTarget": {
+          "type": "number",
+          "minimum": 10,
+          "maximum": 1000000,
+          "description": "Exposed geometric core area target in mm\u00b2."
+        },
+        "minWall": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5
+        },
+        "minPassage": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 5
+        },
+        "patterns": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "gyroid",
+              "diamond"
+            ]
+          }
+        },
+        "areaBasis": {
+          "enum": [
+            "exposed",
+            "connected"
+          ]
+        },
+        "exploreTwist": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

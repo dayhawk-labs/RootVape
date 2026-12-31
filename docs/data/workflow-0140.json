@@ -1,0 +1,537 @@
+{
+  "appVersion": "0.14.0",
+  "schemaVersion": 15,
+  "method": "npm run review:presets -- .local-renders/presets-0140-final --no-renders",
+  "gate": "Fine closed connected meshes, dimension checks, sampled wall/powder scans, 45\u201355% metal density and <10% straight axial sight",
+  "presets": [
+    {
+      "id": "screened-gyroid-core",
+      "solidFraction": 0.5016196768608336,
+      "exposedAreaMm2": 4112.176204249401,
+      "axialSight": {
+        "openFraction": 0.030707610146862484,
+        "open": 23,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "airpath",
+        "retention",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "helical-hex-core",
+      "solidFraction": 0.5317883133943211,
+      "exposedAreaMm2": 6218.4350297612655,
+      "axialSight": {
+        "openFraction": 0,
+        "open": 0,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "airpath",
+        "retention",
+        "chord",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-16-injector",
+      "solidFraction": 0.48928470989526623,
+      "exposedAreaMm2": 1456.500730311937,
+      "axialSight": {
+        "openFraction": 0.021361815754339118,
+        "open": 16,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-16-diffuser",
+      "solidFraction": 0.48928470989526623,
+      "exposedAreaMm2": 1456.500730342402,
+      "axialSight": {
+        "openFraction": 0.021361815754339118,
+        "open": 16,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-16-diffuser-injector",
+      "solidFraction": 0.4926060261117142,
+      "exposedAreaMm2": 1125.9761878613388,
+      "axialSight": {
+        "openFraction": 0.021361815754339118,
+        "open": 16,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-16-injector-diffuser",
+      "solidFraction": 0.4926060261117142,
+      "exposedAreaMm2": 1125.976187883172,
+      "axialSight": {
+        "openFraction": 0.021361815754339118,
+        "open": 16,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-20-injector",
+      "solidFraction": 0.49087455499119215,
+      "exposedAreaMm2": 2119.000953407369,
+      "axialSight": {
+        "openFraction": 0.00801068090787717,
+        "open": 6,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-20-diffuser",
+      "solidFraction": 0.49087455499119215,
+      "exposedAreaMm2": 2119.000953433685,
+      "axialSight": {
+        "openFraction": 0.00801068090787717,
+        "open": 6,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-20-diffuser-injector",
+      "solidFraction": 0.4874295269976682,
+      "exposedAreaMm2": 1682.2482435360125,
+      "axialSight": {
+        "openFraction": 0.00801068090787717,
+        "open": 6,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-20-injector-diffuser",
+      "solidFraction": 0.4874295269976682,
+      "exposedAreaMm2": 1682.248243560453,
+      "axialSight": {
+        "openFraction": 0.00801068090787717,
+        "open": 6,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-25-injector",
+      "solidFraction": 0.49878275772789843,
+      "exposedAreaMm2": 3637.2824875131146,
+      "axialSight": {
+        "openFraction": 0.01335113484646195,
+        "open": 10,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-25-diffuser",
+      "solidFraction": 0.49878275772789843,
+      "exposedAreaMm2": 3637.282487409786,
+      "axialSight": {
+        "openFraction": 0.01335113484646195,
+        "open": 10,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-25-diffuser-injector",
+      "solidFraction": 0.4779534130761088,
+      "exposedAreaMm2": 2356.3499890281473,
+      "axialSight": {
+        "openFraction": 0.018691588785046728,
+        "open": 14,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-25-injector-diffuser",
+      "solidFraction": 0.4779534130761088,
+      "exposedAreaMm2": 2356.3499890273697,
+      "axialSight": {
+        "openFraction": 0.018691588785046728,
+        "open": 14,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-30-injector",
+      "solidFraction": 0.49404546006152433,
+      "exposedAreaMm2": 4667.282940058292,
+      "axialSight": {
+        "openFraction": 0.01335113484646195,
+        "open": 10,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-30-diffuser",
+      "solidFraction": 0.49404546006152433,
+      "exposedAreaMm2": 4667.282940058292,
+      "axialSight": {
+        "openFraction": 0.01335113484646195,
+        "open": 10,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-30-diffuser-injector",
+      "solidFraction": 0.4959003582507389,
+      "exposedAreaMm2": 3124.3389259266714,
+      "axialSight": {
+        "openFraction": 0.01602136181575434,
+        "open": 12,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "head-30-injector-diffuser",
+      "solidFraction": 0.4959003582507389,
+      "exposedAreaMm2": 3124.3389257446825,
+      "axialSight": {
+        "openFraction": 0.01602136181575434,
+        "open": 12,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "top-plenum",
+        "plenum",
+        "airpath",
+        "gyroid-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "pinecone-petals-25",
+      "solidFraction": 0.5037794867047352,
+      "exposedAreaMm2": 4182.250653495441,
+      "axialSight": {
+        "openFraction": 0,
+        "open": 0,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "pinecone-flow",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "vascular-25",
+      "solidFraction": 0.5021240796770415,
+      "exposedAreaMm2": 4408.185261834648,
+      "axialSight": {
+        "openFraction": 0,
+        "open": 0,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "fin-flow",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    },
+    {
+      "id": "diamond-25-screened",
+      "solidFraction": 0.48859383944516915,
+      "exposedAreaMm2": 4150.955443788193,
+      "axialSight": {
+        "openFraction": 0,
+        "open": 0,
+        "rays": 749,
+        "grid": 31
+      },
+      "automaticState": "clear",
+      "automaticIssues": [],
+      "requiredReviews": [
+        "review",
+        "material",
+        "handle-strength",
+        "plenum",
+        "airpath",
+        "diamond-wall",
+        "chord",
+        "overhang",
+        "bridges",
+        "powder"
+      ]
+    }
+  ]
+}

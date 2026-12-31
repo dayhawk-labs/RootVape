@@ -1,0 +1,193 @@
+{
+  "inventoryVersion": "0.1.0-research",
+  "purpose": "Research candidates only; not a production preset schema or complete fit geometry.",
+  "units": "mm unless an individual nominal field explicitly states otherwise",
+  "candidates": [
+    {
+      "id": "coil.ch.20",
+      "kind": "coil-family",
+      "label": "Cannabis Hardware 20 mm coil",
+      "status": "published-nominal",
+      "nominal": {
+        "diameterMm": 20
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Published family size only; actual coil envelope, lead exit and contact geometry unmeasured."
+    },
+    {
+      "id": "coil.qaroma.20",
+      "kind": "coil-family",
+      "label": "QaromaShop Taroma 3.0 20 mm coil",
+      "status": "published-nominal",
+      "nominal": {
+        "diameterMm": 20
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Do not assume complete compatibility with other coils labeled 20 mm."
+    },
+    {
+      "id": "heater.vapvana.25",
+      "kind": "heater-family",
+      "label": "Vapvana 25 mm heating family",
+      "status": "published-nominal",
+      "nominal": {
+        "heaterFamilyMm": 25
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Screwball heater description and 25 mm dock establish research family. Wired barrel coil and dock require separate geometry records."
+    },
+    {
+      "id": "interface.ch.injector.18",
+      "kind": "head-to-bowl",
+      "label": "CH 18 mm injector family",
+      "status": "published-nominal",
+      "nominal": {
+        "familySizeMm": 18
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Nominal injector family; taper, stop and engagement dimensions unknown."
+    },
+    {
+      "id": "interface.ch.diffuser.22",
+      "kind": "head-to-bowl",
+      "label": "CH 22 mm diffuser family",
+      "status": "published-nominal",
+      "nominal": {
+        "familySizeMm": 22
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Published family label, not a measured female/male diameter."
+    },
+    {
+      "id": "screen.qaroma.17",
+      "kind": "screen",
+      "label": "QaromaShop 17 mm screen",
+      "status": "published-nominal",
+      "nominal": {
+        "diameterMm": 17
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Screen seat and wire geometry unknown."
+    },
+    {
+      "id": "screen.ch.injector.5-eighths",
+      "kind": "screen",
+      "label": "CH injector 5/8 inch retention screen",
+      "status": "published-nominal",
+      "nominal": {
+        "diameterInch": 0.625,
+        "diameterMm": 15.875
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Exact unit conversion of nominal size only; not a measurement."
+    },
+    {
+      "id": "screen.vapvana.bowl.20",
+      "kind": "screen",
+      "label": "Vapvana bowl 20 mm screen",
+      "status": "published-nominal",
+      "nominal": {
+        "diameterMm": 20
+      },
+      "sourceUrls": [],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "Bowl screen; do not automatically use as core retention screen."
+    },
+    {
+      "id": "fastener.generic.m3-0p5",
+      "kind": "thread-reference",
+      "label": "Metric M3 coarse",
+      "status": "published-nominal",
+      "nominal": {
+        "majorDiameterMm": 3,
+        "pitchMm": 0.5
+      },
+      "sourceUrls": [
+        "https://i.accu.co.uk/documents/marketing/Thread-Size-Sheet-V2.pdf"
+      ],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "General hardware option, not a branded handle preset. Complete thread form/class and manufacturing allowance still required."
+    },
+    {
+      "id": "fastener.generic.m4-0p7",
+      "kind": "thread-reference",
+      "label": "Metric M4 coarse",
+      "status": "published-nominal",
+      "nominal": {
+        "majorDiameterMm": 4,
+        "pitchMm": 0.7
+      },
+      "sourceUrls": [
+        "https://i.accu.co.uk/documents/marketing/Thread-Size-Sheet-V2.pdf"
+      ],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "General hardware option, not a branded handle preset."
+    },
+    {
+      "id": "fastener.generic.m5-0p8",
+      "kind": "thread-reference",
+      "label": "Metric M5 coarse",
+      "status": "published-nominal",
+      "nominal": {
+        "majorDiameterMm": 5,
+        "pitchMm": 0.8
+      },
+      "sourceUrls": [
+        "https://i.accu.co.uk/documents/marketing/Thread-Size-Sheet-V2.pdf"
+      ],
+      "accessedOn": "2026-10-19",
+      "hardwareRevision": null,
+      "measuredGeometry": null,
+      "fitValidated": false,
+      "generationEnabled": false,
+      "notes": "General hardware option, not a branded handle preset."
+    }
+  ]
+}

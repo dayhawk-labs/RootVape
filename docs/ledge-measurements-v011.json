@@ -1,0 +1,23 @@
+[
+  {
+    "baseThickness": 1.2,
+    "coreStart": 3.2,
+    "plenum": 2,
+    "valid": true,
+    "volume": 8906.293314843204
+  },
+  {
+    "baseThickness": 1.5,
+    "coreStart": 3.5,
+    "plenum": 2,
+    "valid": true,
+    "volume": 8887.544658961408
+  },
+  {
+    "baseThickness": 2.5,
+    "coreStart": 4.5,
+    "plenum": 2,
+    "valid": true,
+    "volume": 8825.049139355422
+  }
+]

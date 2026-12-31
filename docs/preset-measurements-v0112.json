@@ -1,0 +1,110 @@
+[
+  {
+    "id": "20-injector",
+    "name": "20 / Injector",
+    "profile": "gyroid",
+    "solidFraction": 0.4976844066315493,
+    "exposedAreaMm2": 4301.856544224294,
+    "metalVolumeMm3": 2602.932182208082,
+    "triangles": 198878
+  },
+  {
+    "id": "20-diffuser",
+    "name": "20 / Diffuser · wired",
+    "profile": "gyroid",
+    "solidFraction": 0.49773053109935417,
+    "exposedAreaMm2": 3340.2321354796954,
+    "metalVolumeMm3": 1985.471250357471,
+    "triangles": 153262
+  },
+  {
+    "id": "25-injector",
+    "name": "25 / Injector",
+    "profile": "gyroid",
+    "solidFraction": 0.497731888554702,
+    "exposedAreaMm2": 7262.953361933685,
+    "metalVolumeMm3": 4383.274903547071,
+    "triangles": 259824
+  },
+  {
+    "id": "25-diffuser",
+    "name": "25 / Diffuser",
+    "profile": "gyroid",
+    "solidFraction": 0.4974554905972697,
+    "exposedAreaMm2": 7739.833341479251,
+    "metalVolumeMm3": 4677.846961778679,
+    "triangles": 277704
+  },
+  {
+    "id": "pinecone-20",
+    "name": "20 / Pinecone · flared rows",
+    "profile": "pinecone",
+    "solidFraction": 0.48837259172801295,
+    "exposedAreaMm2": 3769.3286583267595,
+    "metalVolumeMm3": 2554.2305906689207,
+    "triangles": 44086
+  },
+  {
+    "id": "pinecone-25",
+    "name": "25 / Pinecone · diffuser",
+    "profile": "pinecone",
+    "solidFraction": 0.4621072798695881,
+    "exposedAreaMm2": 4230.308217305434,
+    "metalVolumeMm3": 4345.448338620924,
+    "triangles": 30038
+  },
+  {
+    "id": "stacked-20",
+    "name": "20 / Stacked honeycomb",
+    "profile": "stacked-honeycomb",
+    "solidFraction": 0.46087941132449384,
+    "exposedAreaMm2": 2690.6717213944708,
+    "metalVolumeMm3": 2410.4388963541887,
+    "triangles": 13024
+  },
+  {
+    "id": "stacked-25",
+    "name": "25 / Stacked honeycomb · offset layers",
+    "profile": "stacked-honeycomb",
+    "solidFraction": 0.45934699040031274,
+    "exposedAreaMm2": 4474.554156949638,
+    "metalVolumeMm3": 4319.491822004781,
+    "triangles": 15504
+  },
+  {
+    "id": "crossflow-wired",
+    "name": "20 / Crossflow honeycomb · wired",
+    "profile": "honeycomb",
+    "solidFraction": 0.5134487602420661,
+    "exposedAreaMm2": 2468.9000731584706,
+    "metalVolumeMm3": 1866.1122934829955,
+    "triangles": 25322
+  },
+  {
+    "id": "diamond-25",
+    "name": "25 / Schwarz diamond",
+    "profile": "diamond",
+    "solidFraction": 0.46495227254429805,
+    "exposedAreaMm2": 10477.25820056378,
+    "metalVolumeMm3": 4094.601279231914,
+    "triangles": 373618
+  },
+  {
+    "id": "coral-20",
+    "name": "20 / Coral fins · twisted",
+    "profile": "coral",
+    "solidFraction": 0.5090022340216193,
+    "exposedAreaMm2": 4420.952618034257,
+    "metalVolumeMm3": 2662.1253913055475,
+    "triangles": 117146
+  },
+  {
+    "id": "gill-25",
+    "name": "25 / Gill fins · twisted",
+    "profile": "lamella",
+    "solidFraction": 0.4596179719815137,
+    "exposedAreaMm2": 4338.176264893802,
+    "metalVolumeMm3": 4047.6247717537117,
+    "triangles": 37140
+  }
+]

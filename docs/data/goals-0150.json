@@ -1,0 +1,532 @@
+{
+  "appVersion": "0.15.0",
+  "method": "Actual Fine meshes, full sampled manufacturing scans; hardware fixed. Identical baseline candidates are omitted.",
+  "cases": [
+    {
+      "id": "head-16-injector",
+      "goals": {
+        "densityMin": 0.45,
+        "densityMax": 0.55,
+        "areaMode": "maximize",
+        "areaTarget": 3000,
+        "minWall": 1.5,
+        "minPassage": 2,
+        "patterns": [
+          "gyroid",
+          "diamond"
+        ]
+      },
+      "baseline": {
+        "profile": "gyroid",
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 11,
+          "density": 0.75,
+          "inset": 0,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.48928470989526623,
+          "exposedArea": 1456.500730311937,
+          "envelopeVolume": 2742.470873960283,
+          "metalVolume": 1341.8490659618742
+        },
+        "sampledWallMm": 1.599691218604153,
+        "sampledPassageTargetMm": 2,
+        "issues": []
+      },
+      "candidates": [
+        {
+          "profile": "gyroid",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 11,
+            "density": 0.8025,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5254653749674533,
+            "exposedArea": 1438.4633485073657,
+            "envelopeVolume": 2742.470873960283,
+            "metalVolume": 1441.0734861228593
+          },
+          "sampledWallMm": 1.599691309264954,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        }
+      ],
+      "attempted": 10,
+      "rejected": 8,
+      "elapsedMs": 34893.597312000005,
+      "reasons": [
+        "diamond 10.7 mm: Shortest sampled spot: 1.21 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 8.8 mm: Shortest sampled spot: 1.30 mm; the supplier guideline is 1.50 mm.",
+        "diamond 8.6 mm: Shortest sampled spot: 0.27 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 13.2 mm: Shortest sampled spot: 0.96 mm; the supplier guideline is 1.50 mm.",
+        "diamond 12.9 mm: Shortest sampled spot: 1.48 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 11.0 mm: Shortest sampled spot: 1.50 mm; the supplier guideline is 1.50 mm.",
+        "diamond 10.7 mm: Shortest sampled spot: 1.13 mm; the supplier guideline is 1.50 mm.",
+        "diamond 10.7 mm: Shortest sampled spot: 1.29 mm; the supplier guideline is 1.50 mm."
+      ]
+    },
+    {
+      "id": "head-20-injector",
+      "goals": {
+        "densityMin": 0.45,
+        "densityMax": 0.55,
+        "areaMode": "maximize",
+        "areaTarget": 3000,
+        "minWall": 1.5,
+        "minPassage": 2,
+        "patterns": [
+          "gyroid",
+          "diamond"
+        ]
+      },
+      "baseline": {
+        "profile": "gyroid",
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 13,
+          "density": 0.75,
+          "inset": 0,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.49087455499119215,
+          "exposedArea": 2119.000953407369,
+          "envelopeVolume": 4760.111325450337,
+          "metalVolume": 2336.617528588968
+        },
+        "sampledWallMm": 1.599691002382423,
+        "sampledPassageTargetMm": 2,
+        "issues": []
+      },
+      "candidates": [
+        {
+          "profile": "gyroid",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 13,
+            "density": 0.6975,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.4558667670871046,
+            "exposedArea": 2146.1720572544455,
+            "envelopeVolume": 4760.111325450337,
+            "metalVolume": 2169.9765609077576
+          },
+          "sampledWallMm": 1.599691046539326,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        },
+        {
+          "profile": "gyroid",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 13,
+            "density": 0.8025,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5257766911975227,
+            "exposedArea": 2089.767163032552,
+            "envelopeVolume": 4760.111325450337,
+            "metalVolume": 2502.755582427132
+          },
+          "sampledWallMm": 1.5996909993237234,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        }
+      ],
+      "attempted": 10,
+      "rejected": 7,
+      "elapsedMs": 30540.397136,
+      "reasons": [
+        "diamond 14.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 10.4 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 11.2 mm: Shortest sampled spot: 1.27 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 15.6 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 16.8 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 14.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 14.0 mm: Disconnected or invalid print geometry."
+      ]
+    },
+    {
+      "id": "head-25-diffuser-injector",
+      "goals": {
+        "densityMin": 0.45,
+        "densityMax": 0.55,
+        "areaMode": "maximize",
+        "areaTarget": 3000,
+        "minWall": 1.5,
+        "minPassage": 2,
+        "patterns": [
+          "gyroid",
+          "diamond"
+        ]
+      },
+      "baseline": {
+        "profile": "gyroid",
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 16,
+          "density": 0.75,
+          "inset": 0,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.4779534130761088,
+          "exposedArea": 2356.3499890281473,
+          "envelopeVolume": 6154.532039225153,
+          "metalVolume": 2941.579594033926
+        },
+        "sampledWallMm": 1.5996910926849355,
+        "sampledPassageTargetMm": 2,
+        "issues": []
+      },
+      "candidates": [
+        {
+          "profile": "diamond",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "diamond",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 14.46,
+            "density": 0.6,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5004852497042089,
+            "exposedArea": 3046.4184727656984,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 3080.2525044641548
+          },
+          "sampledWallMm": 1.599691027552668,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        },
+        {
+          "profile": "gyroid",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 12.8,
+            "density": 0.75,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.4973696255400005,
+            "exposedArea": 2889.513124443195,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 3061.0772957233503
+          },
+          "sampledWallMm": 1.599691038622593,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        },
+        {
+          "profile": "gyroid",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 16,
+            "density": 0.7314679069092057,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.46519927463356436,
+            "exposedArea": 2358.3369333115943,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 2863.083840356573
+          },
+          "sampledWallMm": 1.5996909552946033,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        },
+        {
+          "profile": "gyroid",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.8,
+            "variation": 0.5,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 16,
+            "density": 0.7820194614771769,
+            "inset": 0,
+            "outletGap": 3.6,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5000530767492216,
+            "exposedArea": 2351.69844367121,
+            "envelopeVolume": 6154.532039225153,
+            "metalVolume": 3077.5926821661988
+          },
+          "sampledWallMm": 1.5996910549710082,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        }
+      ],
+      "attempted": 10,
+      "rejected": 6,
+      "elapsedMs": 24645.00468099999,
+      "reasons": [
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 19.2 mm: Disconnected or invalid print geometry.",
+        "diamond 21.7 mm: This model exceeds the detailed geometry budget. Increase cell size or reduce body diameter/length.",
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "gyroid 16.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 18.1 mm: The coarse scan found possible sealed space or a restricted escape route."
+      ]
+    },
+    {
+      "id": "screened-gyroid-core",
+      "goals": {
+        "densityMin": 0.45,
+        "densityMax": 0.55,
+        "areaMode": "maximize",
+        "areaTarget": 3000,
+        "minWall": 1.5,
+        "minPassage": 2,
+        "patterns": [
+          "gyroid",
+          "diamond"
+        ]
+      },
+      "baseline": {
+        "profile": "gyroid",
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.6,
+          "variation": 0,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 19,
+          "density": 0.45,
+          "inset": 0,
+          "outletGap": 2,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "metrics": {
+          "solidFraction": 0.5016196768608336,
+          "exposedArea": 4112.176204249401,
+          "envelopeVolume": 7191.770090009223,
+          "metalVolume": 3607.533388607835
+        },
+        "sampledWallMm": 1.5996909846469518,
+        "sampledPassageTargetMm": 2,
+        "issues": []
+      },
+      "candidates": [
+        {
+          "profile": "gyroid",
+          "core": {
+            "pineconeDetail": "fine",
+            "patternVersion": "revised",
+            "profile": "gyroid",
+            "seed": 1,
+            "featureSize": 1.6,
+            "variation": 0,
+            "closePockets": true,
+            "twist": 0,
+            "layerHeight": 5,
+            "layerThickness": 3,
+            "layerMode": "joined",
+            "minPassage": 2,
+            "hubDiameter": 5.2,
+            "boreDiameter": 0,
+            "cellSize": 19,
+            "density": 0.5131123338412792,
+            "inset": 0,
+            "outletGap": 2,
+            "extensionDepth": 0,
+            "extensionDiameter": 8
+          },
+          "metrics": {
+            "solidFraction": 0.5321740111167212,
+            "exposedArea": 4056.6376493072503,
+            "envelopeVolume": 7191.770090009223,
+            "metalVolume": 3827.273135829472
+          },
+          "sampledWallMm": 1.5996910887001912,
+          "sampledPassageTargetMm": 2,
+          "issues": []
+        }
+      ],
+      "attempted": 10,
+      "rejected": 9,
+      "elapsedMs": 18812.303681000005,
+      "reasons": [
+        "diamond 17.4 mm: Shortest sampled spot: 1.41 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 15.2 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 13.9 mm: Shortest sampled spot: 1.10 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 22.8 mm: This model exceeds the detailed geometry budget. Increase cell size or reduce body diameter/length.",
+        "diamond 20.9 mm: This model exceeds the detailed geometry budget. Increase cell size or reduce body diameter/length.",
+        "gyroid 19.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 17.4 mm: Shortest sampled spot: 1.22 mm; the supplier guideline is 1.50 mm.",
+        "gyroid 19.0 mm: The coarse scan found possible sealed space or a restricted escape route.",
+        "diamond 17.4 mm: The coarse scan found possible sealed space or a restricted escape route."
+      ]
+    }
+  ]
+}

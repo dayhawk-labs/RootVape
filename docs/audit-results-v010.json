@@ -1,0 +1,560 @@
+{
+  "version": "0.10.0",
+  "node": "v24.19.0",
+  "fullSweep": true,
+  "note": "Single-run timings vary by machine and load; timings are not phone benchmarks. No thermal or manufacturing qualification.",
+  "cases": [
+    {
+      "id": "20-injector",
+      "mode": "fused",
+      "buildMs": 17416.301701,
+      "contextMs": 419.2718620000014,
+      "reportRefreshMs": 29.562966000001325,
+      "screenMs": 5195.23516,
+      "legacySTLMs": 546.5486210000017,
+      "stlMs": 51.84157899999991,
+      "oldCheckBytes": 9357312,
+      "checkBytes": 3727164,
+      "triangles": 207222,
+      "solidFraction": 0.4974169879059169,
+      "checks": {
+        "pass": 3,
+        "warning": 1,
+        "unverified": 15
+      },
+      "exportBytes": {
+        "stl": 4544362,
+        "3mf": 3593010
+      }
+    },
+    {
+      "id": "20-injector",
+      "mode": "separate",
+      "buildMs": 16819.39385,
+      "contextMs": 1551.465145999995,
+      "reportRefreshMs": 121.26435599999968,
+      "screenMs": 5122.518212000003,
+      "legacySTLMs": 481.02512299999944,
+      "stlMs": 45.81990699999733,
+      "oldCheckBytes": 7353840,
+      "checkBytes": 5851728,
+      "triangles": 162660,
+      "solidFraction": 0.5842688630415429,
+      "checks": {
+        "pass": 4,
+        "warning": 4,
+        "unverified": 20
+      },
+      "exportBytes": {
+        "stl": 3516670,
+        "3mf": 2825054
+      }
+    },
+    {
+      "id": "20-diffuser",
+      "mode": "fused",
+      "buildMs": 10223.439513999998,
+      "contextMs": 359.625039999999,
+      "reportRefreshMs": 35.21031299998867,
+      "screenMs": 3641.7525809999934,
+      "legacySTLMs": 455.12461800000165,
+      "stlMs": 28.581266000008327,
+      "oldCheckBytes": 7577940,
+      "checkBytes": 3016968,
+      "triangles": 167736,
+      "solidFraction": 0.49633369906611224,
+      "checks": {
+        "pass": 3,
+        "warning": 1,
+        "unverified": 11
+      },
+      "exportBytes": {
+        "stl": 3657897,
+        "3mf": 2908713
+      }
+    },
+    {
+      "id": "20-diffuser",
+      "mode": "separate",
+      "buildMs": 7758.0068309999915,
+      "contextMs": 613.0806580000062,
+      "reportRefreshMs": 33.60182799999893,
+      "screenMs": 3701.769312999997,
+      "legacySTLMs": 262.01352100000076,
+      "stlMs": 17.502512999999453,
+      "oldCheckBytes": 6130104,
+      "checkBytes": 4869120,
+      "triangles": 135344,
+      "solidFraction": 0.5832946812629651,
+      "checks": {
+        "pass": 4,
+        "warning": 4,
+        "unverified": 16
+      },
+      "exportBytes": {
+        "stl": 2906857,
+        "3mf": 2342660
+      }
+    },
+    {
+      "id": "25-injector",
+      "mode": "fused",
+      "buildMs": 10260.699212000007,
+      "contextMs": 1171.3984380000038,
+      "reportRefreshMs": 69.0664289999986,
+      "screenMs": 9767.204068000006,
+      "legacySTLMs": 525.1459119999927,
+      "stlMs": 55.38121800000954,
+      "oldCheckBytes": 11757516,
+      "checkBytes": 4681488,
+      "triangles": 260364,
+      "solidFraction": 0.49672917925644217,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 14
+      },
+      "exportBytes": {
+        "stl": 5712814,
+        "3mf": 4482834
+      }
+    },
+    {
+      "id": "25-injector",
+      "mode": "separate",
+      "buildMs": 26573.150125999993,
+      "contextMs": 1215.6263619999809,
+      "reportRefreshMs": 68.43193000002066,
+      "screenMs": 11674.697541000001,
+      "legacySTLMs": 1044.0393610000028,
+      "stlMs": 116.44983999998658,
+      "oldCheckBytes": 10807068,
+      "checkBytes": 8604192,
+      "triangles": 239204,
+      "solidFraction": 0.5666048701143169,
+      "checks": {
+        "pass": 4,
+        "warning": 4,
+        "unverified": 20
+      },
+      "exportBytes": {
+        "stl": 5175127,
+        "3mf": 4144625
+      }
+    },
+    {
+      "id": "25-diffuser",
+      "mode": "fused",
+      "buildMs": 22940.075824,
+      "contextMs": 1331.7976490000146,
+      "reportRefreshMs": 54.06871999998111,
+      "screenMs": 12352.749007000006,
+      "legacySTLMs": 1133.1926209999947,
+      "stlMs": 140.65643100001034,
+      "oldCheckBytes": 11755464,
+      "checkBytes": 4680444,
+      "triangles": 260306,
+      "solidFraction": 0.49672917925644217,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 13
+      },
+      "exportBytes": {
+        "stl": 5705413,
+        "3mf": 4484359
+      }
+    },
+    {
+      "id": "25-diffuser",
+      "mode": "separate",
+      "buildMs": 12055.786831000005,
+      "contextMs": 613.2742050000234,
+      "reportRefreshMs": 28.203887999989092,
+      "screenMs": 4804.782795000006,
+      "legacySTLMs": 415.0722229999956,
+      "stlMs": 28.075960999995004,
+      "oldCheckBytes": 10804980,
+      "checkBytes": 8602104,
+      "triangles": 239146,
+      "solidFraction": 0.5666048701143169,
+      "checks": {
+        "pass": 4,
+        "warning": 4,
+        "unverified": 19
+      },
+      "exportBytes": {
+        "stl": 5172265,
+        "3mf": 4140976
+      }
+    },
+    {
+      "id": "pinecone-20",
+      "mode": "fused",
+      "buildMs": 2076.855632999999,
+      "contextMs": 82.90770699997665,
+      "reportRefreshMs": 8.824904000008246,
+      "screenMs": 931.1898569999903,
+      "legacySTLMs": 69.8321649999998,
+      "stlMs": 6.097993999981554,
+      "oldCheckBytes": 2049408,
+      "checkBytes": 816300,
+      "triangles": 45398,
+      "solidFraction": 0.5008275188495799,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 15
+      },
+      "exportBytes": {
+        "stl": 967408,
+        "3mf": 824265
+      }
+    },
+    {
+      "id": "pinecone-20",
+      "mode": "separate",
+      "buildMs": 2904.7040519999864,
+      "contextMs": 121.06719599998905,
+      "reportRefreshMs": 15.112163999991026,
+      "screenMs": 4788.05775300003,
+      "legacySTLMs": 218.2254880000255,
+      "stlMs": 13.953593000012916,
+      "oldCheckBytes": 2088528,
+      "checkBytes": 1665360,
+      "triangles": 46260,
+      "solidFraction": 0.5008044341016564,
+      "checks": {
+        "pass": 4,
+        "warning": 4,
+        "unverified": 20
+      },
+      "exportBytes": {
+        "stl": 967596,
+        "3mf": 833062
+      }
+    },
+    {
+      "id": "pinecone-25",
+      "mode": "fused",
+      "buildMs": 2828.090637999994,
+      "contextMs": 139.64610099996207,
+      "reportRefreshMs": 8.88248199998634,
+      "screenMs": 1144.1859120000154,
+      "legacySTLMs": 87.60902399994666,
+      "stlMs": 4.8640529999975115,
+      "oldCheckBytes": 1472376,
+      "checkBytes": 589716,
+      "triangles": 32798,
+      "solidFraction": 0.49104941803251256,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 14
+      },
+      "exportBytes": {
+        "stl": 674673,
+        "3mf": 587475
+      }
+    },
+    {
+      "id": "pinecone-25",
+      "mode": "separate",
+      "buildMs": 2482.288054000004,
+      "contextMs": 91.15812799998093,
+      "reportRefreshMs": 9.69871399999829,
+      "screenMs": 1219.0451699999976,
+      "legacySTLMs": 165.46345999999903,
+      "stlMs": 10.67985299997963,
+      "oldCheckBytes": 1498056,
+      "checkBytes": 1201824,
+      "triangles": 33384,
+      "solidFraction": 0.49255250391842353,
+      "checks": {
+        "pass": 4,
+        "warning": 3,
+        "unverified": 20
+      },
+      "exportBytes": {
+        "stl": 672534,
+        "3mf": 590520
+      }
+    },
+    {
+      "id": "stacked-20",
+      "mode": "fused",
+      "buildMs": 10691.226202999998,
+      "contextMs": 161.03413099999307,
+      "reportRefreshMs": 22.022521999955643,
+      "screenMs": 2154.4882830000133,
+      "legacySTLMs": 115.13473600003636,
+      "stlMs": 8.775250000006054,
+      "oldCheckBytes": 2272668,
+      "checkBytes": 894096,
+      "triangles": 49692,
+      "solidFraction": 0.49740175932668185,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 15
+      },
+      "exportBytes": {
+        "stl": 927857,
+        "3mf": 852939
+      }
+    },
+    {
+      "id": "stacked-20",
+      "mode": "separate",
+      "buildMs": 5594.662823999999,
+      "contextMs": 110.1967500000028,
+      "reportRefreshMs": 9.820729000028223,
+      "screenMs": 1365.2849359999527,
+      "legacySTLMs": 139.35722800000804,
+      "stlMs": 12.098170000012033,
+      "oldCheckBytes": 1715736,
+      "checkBytes": 1370880,
+      "triangles": 38092,
+      "solidFraction": 0.6003104256292964,
+      "checks": {
+        "pass": 5,
+        "warning": 3,
+        "unverified": 21
+      },
+      "exportBytes": {
+        "stl": 693189,
+        "3mf": 638238
+      }
+    },
+    {
+      "id": "stacked-25",
+      "mode": "fused",
+      "buildMs": 10796.33463399997,
+      "contextMs": 137.90416299999924,
+      "reportRefreshMs": 16.590892000007443,
+      "screenMs": 1360.0619450000231,
+      "legacySTLMs": 198.81279299996095,
+      "stlMs": 12.471554999996442,
+      "oldCheckBytes": 2707728,
+      "checkBytes": 1051392,
+      "triangles": 58432,
+      "solidFraction": 0.5117834502522488,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 14
+      },
+      "exportBytes": {
+        "stl": 1253438,
+        "3mf": 1009151
+      }
+    },
+    {
+      "id": "stacked-25",
+      "mode": "separate",
+      "buildMs": 3742.010477999982,
+      "contextMs": 117.10472500004107,
+      "reportRefreshMs": 9.703204999968875,
+      "screenMs": 1330.1043550000177,
+      "legacySTLMs": 119.65716499998234,
+      "stlMs": 6.05654499999946,
+      "oldCheckBytes": 2363388,
+      "checkBytes": 1858752,
+      "triangles": 51652,
+      "solidFraction": 0.5805805378713885,
+      "checks": {
+        "pass": 4,
+        "warning": 4,
+        "unverified": 20
+      },
+      "exportBytes": {
+        "stl": 1077386,
+        "3mf": 877064
+      }
+    },
+    {
+      "id": "crossflow-wired",
+      "mode": "fused",
+      "buildMs": 1348.533385000017,
+      "contextMs": 58.65958199999295,
+      "reportRefreshMs": 9.75715100002708,
+      "screenMs": 472.22536500002025,
+      "legacySTLMs": 58.75987599999644,
+      "stlMs": 2.8178750000079162,
+      "oldCheckBytes": 1219236,
+      "checkBytes": 485808,
+      "triangles": 27040,
+      "solidFraction": 0.5019296617370156,
+      "checks": {
+        "pass": 3,
+        "warning": 1,
+        "unverified": 13
+      },
+      "exportBytes": {
+        "stl": 530780,
+        "3mf": 474727
+      }
+    },
+    {
+      "id": "crossflow-wired",
+      "mode": "separate",
+      "buildMs": 1267.7196179999737,
+      "contextMs": 51.879335000005085,
+      "reportRefreshMs": 82.2167560000089,
+      "screenMs": 1302.7787239999743,
+      "legacySTLMs": 1194.3824380000005,
+      "stlMs": 8.955768000043463,
+      "oldCheckBytes": 1222272,
+      "checkBytes": 970608,
+      "triangles": 27012,
+      "solidFraction": 0.5943604037258264,
+      "checks": {
+        "pass": 4,
+        "warning": 3,
+        "unverified": 19
+      },
+      "exportBytes": {
+        "stl": 534367,
+        "3mf": 463679
+      }
+    },
+    {
+      "id": "diamond-25",
+      "mode": "fused",
+      "buildMs": 40229.00234800001,
+      "contextMs": 3296.6845079999766,
+      "reportRefreshMs": 87.85328700003447,
+      "screenMs": 21142.401553999982,
+      "legacySTLMs": 1075.1394140000339,
+      "stlMs": 150.3888750000042,
+      "oldCheckBytes": 16997448,
+      "checkBytes": 6753432,
+      "triangles": 376072,
+      "solidFraction": 0.46487271794705026,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 14
+      },
+      "exportBytes": {
+        "stl": 8144395,
+        "3mf": 6249341
+      }
+    },
+    {
+      "id": "diamond-25",
+      "mode": "separate",
+      "buildMs": 18033.546850000042,
+      "contextMs": 1833.7183589999913,
+      "reportRefreshMs": 53.237016000028234,
+      "screenMs": 12103.746733000036,
+      "legacySTLMs": 1829.9357600000221,
+      "stlMs": 45.785236999974586,
+      "oldCheckBytes": 15583152,
+      "checkBytes": 12381024,
+      "triangles": 344584,
+      "solidFraction": 0.5407736965756635,
+      "checks": {
+        "pass": 4,
+        "warning": 3,
+        "unverified": 21
+      },
+      "exportBytes": {
+        "stl": 7369815,
+        "3mf": 5837419
+      }
+    },
+    {
+      "id": "coral-20",
+      "mode": "fused",
+      "buildMs": 7399.036635999975,
+      "contextMs": 284.4575049999985,
+      "reportRefreshMs": 18.014674000034574,
+      "screenMs": 2340.558206000016,
+      "legacySTLMs": 270.4248900000239,
+      "stlMs": 15.975471000012476,
+      "oldCheckBytes": 5665728,
+      "checkBytes": 2255256,
+      "triangles": 125368,
+      "solidFraction": 0.49183662448132776,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 15
+      },
+      "exportBytes": {
+        "stl": 2668149,
+        "3mf": 2143776
+      }
+    },
+    {
+      "id": "coral-20",
+      "mode": "separate",
+      "buildMs": 11190.715642000025,
+      "contextMs": 569.8349339999841,
+      "reportRefreshMs": 29.9631759999902,
+      "screenMs": 5587.443996999995,
+      "legacySTLMs": 432.1887070000521,
+      "stlMs": 12.658053999999538,
+      "oldCheckBytes": 5678880,
+      "checkBytes": 4508208,
+      "triangles": 125248,
+      "solidFraction": 0.49197785406893596,
+      "checks": {
+        "pass": 5,
+        "warning": 3,
+        "unverified": 20
+      },
+      "exportBytes": {
+        "stl": 2640947,
+        "3mf": 2099352
+      }
+    },
+    {
+      "id": "gill-25",
+      "mode": "fused",
+      "buildMs": 2138.104833999998,
+      "contextMs": 103.87452699994901,
+      "reportRefreshMs": 8.634284999978263,
+      "screenMs": 1088.9641679999768,
+      "legacySTLMs": 93.36707500001648,
+      "stlMs": 5.114646000030916,
+      "oldCheckBytes": 1738260,
+      "checkBytes": 689808,
+      "triangles": 38336,
+      "solidFraction": 0.4910884194868416,
+      "checks": {
+        "pass": 3,
+        "warning": 2,
+        "unverified": 15
+      },
+      "exportBytes": {
+        "stl": 666966,
+        "3mf": 568886
+      }
+    },
+    {
+      "id": "gill-25",
+      "mode": "separate",
+      "buildMs": 1406.1235779999988,
+      "contextMs": 102.24460899998667,
+      "reportRefreshMs": 11.263383999990765,
+      "screenMs": 1036.3949959999882,
+      "legacySTLMs": 77.8262649999815,
+      "stlMs": 7.672173999948427,
+      "oldCheckBytes": 1708272,
+      "checkBytes": 1359504,
+      "triangles": 37764,
+      "solidFraction": 0.4546097904994847,
+      "checks": {
+        "pass": 5,
+        "warning": 3,
+        "unverified": 20
+      },
+      "exportBytes": {
+        "stl": 674946,
+        "3mf": 578921
+      }
+    }
+  ]
+}

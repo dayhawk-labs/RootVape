@@ -1,0 +1,10 @@
+import fs from 'node:fs';import path from 'node:path';import Module from 'manifold-3d';
+import {loadPrintPreset,PRINT_PRESETS} from '../src/model/presetCatalog';
+import {geometryKey} from '../src/model/design';
+import {buildGeometry} from '../src/geometry/build';import {analyzeAirflow} from '../src/airflow/analyze';
+const api=await Module();api.setup();const args=process.argv.slice(2),output=path.resolve(args.find(a=>!a.startsWith('--'))??'.local-renders/airflow-0160');fs.mkdirSync(output,{recursive:true});
+const ids=args.includes('--all')?PRINT_PRESETS.map(p=>p.id):['head-16-injector','head-20-injector','head-25-diffuser-injector','screened-gyroid-core'];
+const rows=[];const catalogue:Record<string,unknown>={};
+for(const id of ids){const design=loadPrintPreset(id),start=performance.now(),result=buildGeometry(api,design,'fine'),flow=analyzeAirflow(api,design,result);const resolution=args.includes('--resolution')?analyzeAirflow(api,design,result,{budget:440000,pitch:.3,confirmClearance:false}):undefined;rows.push({id,design,flow,...(resolution?{resolution}:{})});catalogue[id]={geometryKey:geometryKey(design),quality:flow.quality,density:result.coreMetrics!.solidFraction,exposedArea:flow.area.exposed,connectedArea:flow.area.through,unresolvedArea:flow.area.unresolved,pitch:flow.pitch,hasRoute:flow.hasRoute,clearanceTarget:flow.clearanceTarget,hasClearanceRoute:flow.hasClearanceRoute,clearanceStatus:flow.clearanceStatus,scope:flow.scope,straightSight:flow.sight.fraction};fs.writeFileSync(path.join(output,'measurements.json'),JSON.stringify(rows,null,2)+'\n');console.log(JSON.stringify({id,density:result.coreMetrics?.solidFraction,elapsed:performance.now()-start,pitch:flow.pitch,route:flow.hasRoute,wide:flow.hasClearanceRoute,area:flow.area,volumes:flow.volume,sight:flow.sight,ambiguous:flow.ambiguousColumns}));}
+
+if(args.includes('--catalog')){if(ids.length!==PRINT_PRESETS.length)throw Error('Use --all with --catalog to refresh every offered preset.');fs.writeFileSync('src/model/presetAirflow.json',JSON.stringify(catalogue,null,2)+'\n');}

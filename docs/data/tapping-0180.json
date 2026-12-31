@@ -1,0 +1,1731 @@
+{
+  "version": "0.18.0",
+  "units": "mm",
+  "threadStandards": [
+    {
+      "id": "10-24",
+      "design": {
+        "schemaVersion": 18,
+        "goals": {
+          "areaBasis": "connected",
+          "exploreTwist": true,
+          "densityMin": 0.45,
+          "densityMax": 0.55,
+          "areaMode": "maximize",
+          "areaTarget": 3000,
+          "minWall": 1.5,
+          "minPassage": 2,
+          "patterns": [
+            "gyroid",
+            "diamond"
+          ]
+        },
+        "evaluation": {
+          "flow": 8,
+          "inlet": 22,
+          "coreTemperature": 300,
+          "h": 40,
+          "lengthFactor": 1
+        },
+        "manufacturing": {
+          "profile": "jlc-316l",
+          "buildAxis": "+Z",
+          "powderTarget": 2,
+          "matingTolerance": 0.1,
+          "supportAngle": 45
+        },
+        "name": "20 / Injector study",
+        "units": "mm",
+        "heating": {
+          "mode": "wireless",
+          "coilDiameter": 20,
+          "coilHeight": 20,
+          "clearance": 0.2,
+          "installation": "bottom",
+          "form": "barrel",
+          "baseOpening": 0,
+          "baseThickness": 3
+        },
+        "body": {
+          "outerDiameter": 19.8,
+          "length": 20,
+          "wall": 1.6,
+          "baseThickness": 1.6
+        },
+        "outlet": {
+          "kind": "injector",
+          "diameter": 18.8,
+          "tipDiameter": 17.8,
+          "length": 10,
+          "boreDiameter": 14.8,
+          "clearance": 0,
+          "socketStyle": "thin-wall"
+        },
+        "topOutlet": {
+          "enabled": false,
+          "kind": "injector",
+          "diameter": 14.5,
+          "tipDiameter": 13.5,
+          "length": 10,
+          "boreDiameter": 10.5,
+          "seatThickness": 1.6,
+          "plenum": 3.6,
+          "clearance": 0,
+          "socketStyle": "body-width"
+        },
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 13,
+          "density": 0.75,
+          "inset": 2.9,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "assembly": {
+          "mode": "fused",
+          "clearance": 0.3,
+          "sleeveWall": 1.5,
+          "housingDiameter": 16.6,
+          "coreLength": 22
+        },
+        "handle": {
+          "prep": "tap-ready",
+          "tapDrill": 3.7973,
+          "threadDepth": 6.1,
+          "tapRunout": 2.645833,
+          "pointAngle": 118,
+          "wallTarget": 2,
+          "collarWidth": 2.6,
+          "enabled": true,
+          "end": "auto",
+          "mount": "collar",
+          "rimHeight": 10.1,
+          "diameter": 10.1,
+          "projection": 10.9,
+          "axialPosition": 10,
+          "azimuth": 0,
+          "holeDiameter": 3.0973,
+          "holeDepth": 9.9,
+          "threadMajor": 4.826,
+          "threadPitch": 1.0583333333333333
+        },
+        "retention": {
+          "kind": "none",
+          "position": "above-coil",
+          "height": 1.2,
+          "width": 0.7
+        }
+      },
+      "plan": {
+        "active": true,
+        "mode": "tap-ready",
+        "callout": "#10-24 UNC-2B RH",
+        "standard": "10-24",
+        "material": "316L stainless steel",
+        "allowance": 0.3,
+        "reserve": 0.6,
+        "required": 2,
+        "back": 2.5999999999999996,
+        "side": 2.637,
+        "axial": 2.637,
+        "remaining": 1.9999999999999996,
+        "stock": 0.39999999999999974,
+        "point": 1.140824014316678,
+        "fullDrillDepth": 8.745833,
+        "tipDepth": 9.886657014316677,
+        "engagementRatio": 1.2639867384997927,
+        "issues": [],
+        "notes": [
+          "Cutting tap only. Drill after printing; do not tap the rough printed pilot directly. Confirm tap-drill diameter with the actual tool maker.",
+          "Runout starts at two pitches for a bottoming tap. Longer lead tools need more space. The drill-point model uses the entered included angle.",
+          "Default full-thread engagement is 1.25 \u00d7 diameter, an editable planning start, not a verified strength requirement.",
+          "Published size allowances are applied twice as a conservative surrounding-stock reserve. Hole distortion, tool alignment and positional error still need inspection.",
+          "Confirm heat treatment, machinability, fixturing, screw protrusion, shoulder seating and hot handle strength with the fabricator. Deburr and remove chips before assembly."
+        ]
+      },
+      "valid": true,
+      "issues": [],
+      "quality": "fine"
+    },
+    {
+      "id": "m4",
+      "design": {
+        "schemaVersion": 18,
+        "goals": {
+          "areaBasis": "connected",
+          "exploreTwist": true,
+          "densityMin": 0.45,
+          "densityMax": 0.55,
+          "areaMode": "maximize",
+          "areaTarget": 3000,
+          "minWall": 1.5,
+          "minPassage": 2,
+          "patterns": [
+            "gyroid",
+            "diamond"
+          ]
+        },
+        "evaluation": {
+          "flow": 8,
+          "inlet": 22,
+          "coreTemperature": 300,
+          "h": 40,
+          "lengthFactor": 1
+        },
+        "manufacturing": {
+          "profile": "jlc-316l",
+          "buildAxis": "+Z",
+          "powderTarget": 2,
+          "matingTolerance": 0.1,
+          "supportAngle": 45
+        },
+        "name": "20 / Injector study",
+        "units": "mm",
+        "heating": {
+          "mode": "wireless",
+          "coilDiameter": 20,
+          "coilHeight": 20,
+          "clearance": 0.2,
+          "installation": "bottom",
+          "form": "barrel",
+          "baseOpening": 0,
+          "baseThickness": 3
+        },
+        "body": {
+          "outerDiameter": 19.8,
+          "length": 20,
+          "wall": 1.6,
+          "baseThickness": 1.6
+        },
+        "outlet": {
+          "kind": "injector",
+          "diameter": 18.8,
+          "tipDiameter": 17.8,
+          "length": 10,
+          "boreDiameter": 14.8,
+          "clearance": 0,
+          "socketStyle": "thin-wall"
+        },
+        "topOutlet": {
+          "enabled": false,
+          "kind": "injector",
+          "diameter": 14.5,
+          "tipDiameter": 13.5,
+          "length": 10,
+          "boreDiameter": 10.5,
+          "seatThickness": 1.6,
+          "plenum": 3.6,
+          "clearance": 0,
+          "socketStyle": "body-width"
+        },
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 13,
+          "density": 0.75,
+          "inset": 2.9,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "assembly": {
+          "mode": "fused",
+          "clearance": 0.3,
+          "sleeveWall": 1.5,
+          "housingDiameter": 16.6,
+          "coreLength": 22
+        },
+        "handle": {
+          "prep": "tap-ready",
+          "tapDrill": 3.3,
+          "threadDepth": 5,
+          "tapRunout": 1.75,
+          "pointAngle": 118,
+          "wallTarget": 2,
+          "collarWidth": 2.6,
+          "enabled": true,
+          "end": "auto",
+          "mount": "collar",
+          "rimHeight": 10.1,
+          "diameter": 9.2,
+          "projection": 10.9,
+          "axialPosition": 10,
+          "azimuth": 0,
+          "holeDiameter": 2.6,
+          "holeDepth": 7.8,
+          "threadMajor": 4,
+          "threadPitch": 0.7
+        },
+        "retention": {
+          "kind": "none",
+          "position": "above-coil",
+          "height": 1.2,
+          "width": 0.7
+        }
+      },
+      "plan": {
+        "active": true,
+        "mode": "tap-ready",
+        "callout": "M4 \u00d7 0.7-6H RH",
+        "standard": "m4",
+        "material": "316L stainless steel",
+        "allowance": 0.3,
+        "reserve": 0.6,
+        "required": 2,
+        "back": 4.7,
+        "side": 2.5999999999999996,
+        "axial": 3.05,
+        "remaining": 1.9999999999999996,
+        "stock": 0.39999999999999974,
+        "point": 0.9914200213954749,
+        "fullDrillDepth": 6.75,
+        "tipDepth": 7.741420021395475,
+        "engagementRatio": 1.25,
+        "issues": [],
+        "notes": [
+          "Cutting tap only. Drill after printing; do not tap the rough printed pilot directly. Confirm tap-drill diameter with the actual tool maker.",
+          "Runout starts at two pitches for a bottoming tap. Longer lead tools need more space. The drill-point model uses the entered included angle.",
+          "Default full-thread engagement is 1.25 \u00d7 diameter, an editable planning start, not a verified strength requirement.",
+          "Published size allowances are applied twice as a conservative surrounding-stock reserve. Hole distortion, tool alignment and positional error still need inspection.",
+          "Confirm heat treatment, machinability, fixturing, screw protrusion, shoulder seating and hot handle strength with the fabricator. Deburr and remove chips before assembly."
+        ]
+      },
+      "valid": true,
+      "issues": [],
+      "quality": "fine"
+    },
+    {
+      "id": "m5",
+      "design": {
+        "schemaVersion": 18,
+        "goals": {
+          "areaBasis": "connected",
+          "exploreTwist": true,
+          "densityMin": 0.45,
+          "densityMax": 0.55,
+          "areaMode": "maximize",
+          "areaTarget": 3000,
+          "minWall": 1.5,
+          "minPassage": 2,
+          "patterns": [
+            "gyroid",
+            "diamond"
+          ]
+        },
+        "evaluation": {
+          "flow": 8,
+          "inlet": 22,
+          "coreTemperature": 300,
+          "h": 40,
+          "lengthFactor": 1
+        },
+        "manufacturing": {
+          "profile": "jlc-316l",
+          "buildAxis": "+Z",
+          "powderTarget": 2,
+          "matingTolerance": 0.1,
+          "supportAngle": 45
+        },
+        "name": "20 / Injector study",
+        "units": "mm",
+        "heating": {
+          "mode": "wireless",
+          "coilDiameter": 20,
+          "coilHeight": 20,
+          "clearance": 0.2,
+          "installation": "bottom",
+          "form": "barrel",
+          "baseOpening": 0,
+          "baseThickness": 3
+        },
+        "body": {
+          "outerDiameter": 19.8,
+          "length": 20,
+          "wall": 1.6,
+          "baseThickness": 1.6
+        },
+        "outlet": {
+          "kind": "injector",
+          "diameter": 18.8,
+          "tipDiameter": 17.8,
+          "length": 10,
+          "boreDiameter": 14.8,
+          "clearance": 0,
+          "socketStyle": "thin-wall"
+        },
+        "topOutlet": {
+          "enabled": false,
+          "kind": "injector",
+          "diameter": 14.5,
+          "tipDiameter": 13.5,
+          "length": 10,
+          "boreDiameter": 10.5,
+          "seatThickness": 1.6,
+          "plenum": 3.6,
+          "clearance": 0,
+          "socketStyle": "body-width"
+        },
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 13,
+          "density": 0.75,
+          "inset": 3,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "assembly": {
+          "mode": "fused",
+          "clearance": 0.3,
+          "sleeveWall": 1.5,
+          "housingDiameter": 16.6,
+          "coreLength": 22
+        },
+        "handle": {
+          "prep": "tap-ready",
+          "tapDrill": 4.2,
+          "threadDepth": 6.3,
+          "tapRunout": 2,
+          "pointAngle": 118,
+          "wallTarget": 2,
+          "collarWidth": 2.6,
+          "enabled": true,
+          "end": "auto",
+          "mount": "collar",
+          "rimHeight": 10.2,
+          "diameter": 10.2,
+          "projection": 10.9,
+          "axialPosition": 10,
+          "azimuth": 0,
+          "holeDiameter": 3.5,
+          "holeDepth": 9.6,
+          "threadMajor": 5,
+          "threadPitch": 0.8
+        },
+        "retention": {
+          "kind": "none",
+          "position": "above-coil",
+          "height": 1.2,
+          "width": 0.7
+        }
+      },
+      "plan": {
+        "active": true,
+        "mode": "tap-ready",
+        "callout": "M5 \u00d7 0.8-6H RH",
+        "standard": "m5",
+        "material": "316L stainless steel",
+        "allowance": 0.3,
+        "reserve": 0.6,
+        "required": 2,
+        "back": 2.9000000000000004,
+        "side": 2.5999999999999996,
+        "axial": 2.5999999999999996,
+        "remaining": 1.9999999999999996,
+        "stock": 0.4000000000000002,
+        "point": 1.2618072999578773,
+        "fullDrillDepth": 8.3,
+        "tipDepth": 9.561807299957877,
+        "engagementRatio": 1.26,
+        "issues": [],
+        "notes": [
+          "Cutting tap only. Drill after printing; do not tap the rough printed pilot directly. Confirm tap-drill diameter with the actual tool maker.",
+          "Runout starts at two pitches for a bottoming tap. Longer lead tools need more space. The drill-point model uses the entered included angle.",
+          "Default full-thread engagement is 1.25 \u00d7 diameter, an editable planning start, not a verified strength requirement.",
+          "Published size allowances are applied twice as a conservative surrounding-stock reserve. Hole distortion, tool alignment and positional error still need inspection.",
+          "Confirm heat treatment, machinability, fixturing, screw protrusion, shoulder seating and hot handle strength with the fabricator. Deburr and remove chips before assembly."
+        ]
+      },
+      "valid": true,
+      "issues": [],
+      "quality": "fine"
+    },
+    {
+      "id": "m6",
+      "design": {
+        "schemaVersion": 18,
+        "goals": {
+          "areaBasis": "connected",
+          "exploreTwist": true,
+          "densityMin": 0.45,
+          "densityMax": 0.55,
+          "areaMode": "maximize",
+          "areaTarget": 3000,
+          "minWall": 1.5,
+          "minPassage": 2,
+          "patterns": [
+            "gyroid",
+            "diamond"
+          ]
+        },
+        "evaluation": {
+          "flow": 8,
+          "inlet": 22,
+          "coreTemperature": 300,
+          "h": 40,
+          "lengthFactor": 1
+        },
+        "manufacturing": {
+          "profile": "jlc-316l",
+          "buildAxis": "+Z",
+          "powderTarget": 2,
+          "matingTolerance": 0.1,
+          "supportAngle": 45
+        },
+        "name": "20 / Injector study",
+        "units": "mm",
+        "heating": {
+          "mode": "wireless",
+          "coilDiameter": 20,
+          "coilHeight": 20,
+          "clearance": 0.2,
+          "installation": "bottom",
+          "form": "barrel",
+          "baseOpening": 0,
+          "baseThickness": 3
+        },
+        "body": {
+          "outerDiameter": 19.8,
+          "length": 20,
+          "wall": 1.6,
+          "baseThickness": 1.6
+        },
+        "outlet": {
+          "kind": "injector",
+          "diameter": 18.8,
+          "tipDiameter": 17.8,
+          "length": 10,
+          "boreDiameter": 14.8,
+          "clearance": 0,
+          "socketStyle": "thin-wall"
+        },
+        "topOutlet": {
+          "enabled": false,
+          "kind": "injector",
+          "diameter": 14.5,
+          "tipDiameter": 13.5,
+          "length": 10,
+          "boreDiameter": 10.5,
+          "seatThickness": 1.6,
+          "plenum": 3.6,
+          "clearance": 0,
+          "socketStyle": "body-width"
+        },
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 13,
+          "density": 0.75,
+          "inset": 4,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "assembly": {
+          "mode": "fused",
+          "clearance": 0.3,
+          "sleeveWall": 1.5,
+          "housingDiameter": 16.6,
+          "coreLength": 22
+        },
+        "handle": {
+          "prep": "tap-ready",
+          "tapDrill": 5,
+          "threadDepth": 7.5,
+          "tapRunout": 2.5,
+          "pointAngle": 118,
+          "wallTarget": 2,
+          "collarWidth": 2.6,
+          "enabled": true,
+          "end": "auto",
+          "mount": "collar",
+          "rimHeight": 11.2,
+          "diameter": 11.2,
+          "projection": 12.6,
+          "axialPosition": 10,
+          "azimuth": 0,
+          "holeDiameter": 4.3,
+          "holeDepth": 11.6,
+          "threadMajor": 6,
+          "threadPitch": 1
+        },
+        "retention": {
+          "kind": "none",
+          "position": "above-coil",
+          "height": 1.2,
+          "width": 0.7
+        }
+      },
+      "plan": {
+        "active": true,
+        "mode": "tap-ready",
+        "callout": "M6 \u00d7 1.0-6H RH",
+        "standard": "m6",
+        "material": "316L stainless steel",
+        "allowance": 0.3,
+        "reserve": 0.6,
+        "required": 2,
+        "back": 2.5999999999999996,
+        "side": 2.5999999999999996,
+        "axial": 2.5999999999999996,
+        "remaining": 1.9999999999999996,
+        "stock": 0.4000000000000002,
+        "point": 1.5021515475689016,
+        "fullDrillDepth": 10,
+        "tipDepth": 11.502151547568902,
+        "engagementRatio": 1.25,
+        "issues": [],
+        "notes": [
+          "Cutting tap only. Drill after printing; do not tap the rough printed pilot directly. Confirm tap-drill diameter with the actual tool maker.",
+          "Runout starts at two pitches for a bottoming tap. Longer lead tools need more space. The drill-point model uses the entered included angle.",
+          "Default full-thread engagement is 1.25 \u00d7 diameter, an editable planning start, not a verified strength requirement.",
+          "Published size allowances are applied twice as a conservative surrounding-stock reserve. Hole distortion, tool alignment and positional error still need inspection.",
+          "Confirm heat treatment, machinability, fixturing, screw protrusion, shoulder seating and hot handle strength with the fabricator. Deburr and remove chips before assembly."
+        ]
+      },
+      "valid": true,
+      "issues": [],
+      "quality": "fine"
+    },
+    {
+      "id": "10-32",
+      "design": {
+        "schemaVersion": 18,
+        "goals": {
+          "areaBasis": "connected",
+          "exploreTwist": true,
+          "densityMin": 0.45,
+          "densityMax": 0.55,
+          "areaMode": "maximize",
+          "areaTarget": 3000,
+          "minWall": 1.5,
+          "minPassage": 2,
+          "patterns": [
+            "gyroid",
+            "diamond"
+          ]
+        },
+        "evaluation": {
+          "flow": 8,
+          "inlet": 22,
+          "coreTemperature": 300,
+          "h": 40,
+          "lengthFactor": 1
+        },
+        "manufacturing": {
+          "profile": "jlc-316l",
+          "buildAxis": "+Z",
+          "powderTarget": 2,
+          "matingTolerance": 0.1,
+          "supportAngle": 45
+        },
+        "name": "20 / Injector study",
+        "units": "mm",
+        "heating": {
+          "mode": "wireless",
+          "coilDiameter": 20,
+          "coilHeight": 20,
+          "clearance": 0.2,
+          "installation": "bottom",
+          "form": "barrel",
+          "baseOpening": 0,
+          "baseThickness": 3
+        },
+        "body": {
+          "outerDiameter": 19.8,
+          "length": 20,
+          "wall": 1.6,
+          "baseThickness": 1.6
+        },
+        "outlet": {
+          "kind": "injector",
+          "diameter": 18.8,
+          "tipDiameter": 17.8,
+          "length": 10,
+          "boreDiameter": 14.8,
+          "clearance": 0,
+          "socketStyle": "thin-wall"
+        },
+        "topOutlet": {
+          "enabled": false,
+          "kind": "injector",
+          "diameter": 14.5,
+          "tipDiameter": 13.5,
+          "length": 10,
+          "boreDiameter": 10.5,
+          "seatThickness": 1.6,
+          "plenum": 3.6,
+          "clearance": 0,
+          "socketStyle": "body-width"
+        },
+        "core": {
+          "pineconeDetail": "fine",
+          "patternVersion": "revised",
+          "profile": "gyroid",
+          "seed": 1,
+          "featureSize": 1.8,
+          "variation": 0.5,
+          "closePockets": true,
+          "twist": 0,
+          "layerHeight": 5,
+          "layerThickness": 3,
+          "layerMode": "joined",
+          "minPassage": 2,
+          "hubDiameter": 5.2,
+          "boreDiameter": 0,
+          "cellSize": 13,
+          "density": 0.75,
+          "inset": 2.9,
+          "outletGap": 3.6,
+          "extensionDepth": 0,
+          "extensionDiameter": 8
+        },
+        "assembly": {
+          "mode": "fused",
+          "clearance": 0.3,
+          "sleeveWall": 1.5,
+          "housingDiameter": 16.6,
+          "coreLength": 22
+        },
+        "handle": {
+          "prep": "tap-ready",
+          "tapDrill": 4.0386,
+          "threadDepth": 6.1,
+          "tapRunout": 1.984375,
+          "pointAngle": 118,
+          "wallTarget": 2,
+          "collarWidth": 2.6,
+          "enabled": true,
+          "end": "auto",
+          "mount": "collar",
+          "rimHeight": 10.1,
+          "diameter": 10.1,
+          "projection": 10.9,
+          "axialPosition": 10,
+          "azimuth": 0,
+          "holeDiameter": 3.3386,
+          "holeDepth": 9.3,
+          "threadMajor": 4.826,
+          "threadPitch": 0.79375
+        },
+        "retention": {
+          "kind": "none",
+          "position": "above-coil",
+          "height": 1.2,
+          "width": 0.7
+        }
+      },
+      "plan": {
+        "active": true,
+        "mode": "tap-ready",
+        "callout": "#10-32 UNF-2B RH",
+        "standard": "10-32",
+        "material": "316L stainless steel",
+        "allowance": 0.3,
+        "reserve": 0.6,
+        "required": 2,
+        "back": 3.1999999999999993,
+        "side": 2.637,
+        "axial": 2.637,
+        "remaining": 2.037,
+        "stock": 0.39999999999999974,
+        "point": 1.213317848002353,
+        "fullDrillDepth": 8.084375,
+        "tipDepth": 9.297692848002352,
+        "engagementRatio": 1.2639867384997927,
+        "issues": [],
+        "notes": [
+          "Cutting tap only. Drill after printing; do not tap the rough printed pilot directly. Confirm tap-drill diameter with the actual tool maker.",
+          "Runout starts at two pitches for a bottoming tap. Longer lead tools need more space. The drill-point model uses the entered included angle.",
+          "Default full-thread engagement is 1.25 \u00d7 diameter, an editable planning start, not a verified strength requirement.",
+          "Published size allowances are applied twice as a conservative surrounding-stock reserve. Hole distortion, tool alignment and positional error still need inspection.",
+          "Confirm heat treatment, machinability, fixturing, screw protrusion, shoulder seating and hot handle strength with the fabricator. Deburr and remove chips before assembly."
+        ]
+      },
+      "valid": true,
+      "issues": [],
+      "quality": "fine"
+    }
+  ],
+  "offeredPresets": [
+    {
+      "id": "screened-gyroid-core",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.5016196768608336,
+      "exposedAreaMm2": 4112.176204249401,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "helical-hex-core",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.5317883133943211,
+      "exposedAreaMm2": 6218.4350297612655,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-16-injector",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4892847098952663,
+      "exposedAreaMm2": 1456.500730322345,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-16-diffuser",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4892847098952663,
+      "exposedAreaMm2": 1456.5007302382962,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-16-diffuser-injector",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4926060261117142,
+      "exposedAreaMm2": 1125.9761880484575,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-16-injector-diffuser",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4926060261117142,
+      "exposedAreaMm2": 1125.9761880481533,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-20-injector",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.49087455499119215,
+      "exposedAreaMm2": 2119.000954721781,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-20-diffuser",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.49087455499119215,
+      "exposedAreaMm2": 2119.000942438424,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-20-diffuser-injector",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4874295269976684,
+      "exposedAreaMm2": 1682.248591185889,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-20-injector-diffuser",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4874295269976684,
+      "exposedAreaMm2": 1682.2482438150096,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-25-injector",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4987827577278985,
+      "exposedAreaMm2": 3637.2824885065493,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-25-diffuser",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4987827577278985,
+      "exposedAreaMm2": 3637.2824884008924,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-25-diffuser-injector",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4779534130761087,
+      "exposedAreaMm2": 2356.3499898400028,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-25-injector-diffuser",
+      "handle": {
+        "prep": "tap-ready",
+        "tapDrill": 3.7973,
+        "threadDepth": 6.1,
+        "tapRunout": 2.645833,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2.6,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 10.1,
+        "diameter": 10.1,
+        "projection": 10.9,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.0973,
+        "holeDepth": 9.9,
+        "threadMajor": 4.826,
+        "threadPitch": 1.0583333333333333
+      },
+      "density": 0.4779534130761087,
+      "exposedAreaMm2": 2356.3499898726677,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-30-injector",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.49404546006152433,
+      "exposedAreaMm2": 4667.282940058292,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-30-diffuser",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.49404546006152433,
+      "exposedAreaMm2": 4667.282940058292,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-30-diffuser-injector",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.4959003582507389,
+      "exposedAreaMm2": 3124.3389259266714,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "head-30-injector-diffuser",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.4959003582507389,
+      "exposedAreaMm2": 3124.3389257446825,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "pinecone-petals-25",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.5037794867047352,
+      "exposedAreaMm2": 4182.250653495441,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "vascular-25",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.5021240796770415,
+      "exposedAreaMm2": 4408.185261834648,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    },
+    {
+      "id": "diamond-25-screened",
+      "handle": {
+        "prep": "legacy",
+        "tapDrill": 3.3,
+        "threadDepth": 3,
+        "tapRunout": 1.4,
+        "pointAngle": 118,
+        "wallTarget": 2,
+        "collarWidth": 2,
+        "enabled": true,
+        "end": "auto",
+        "mount": "collar",
+        "rimHeight": 7.2,
+        "diameter": 6,
+        "projection": 3,
+        "axialPosition": 10,
+        "azimuth": 0,
+        "holeDiameter": 3.3,
+        "holeDepth": 3,
+        "threadMajor": 4,
+        "threadPitch": 0.7
+      },
+      "density": 0.48859383944516915,
+      "exposedAreaMm2": 4150.955443788193,
+      "automaticIssues": [],
+      "automaticState": "clear"
+    }
+  ],
+  "withheld30mmStudies": {
+    "cell": [
+      {
+        "id": "head-30-injector",
+        "cell": 16.8,
+        "density": 0.4921471580377343,
+        "area": 4407.507397223899,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1156670,
+          "trapped": 45,
+          "bottleneck": 2,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996908553368687,
+        "sight": {
+          "openFraction": 0.01335113484646195,
+          "open": 10,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-injector",
+        "cell": 17.6,
+        "density": 0.5004985261309028,
+        "area": 4184.798106519195,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1156670,
+          "trapped": 12,
+          "bottleneck": 0,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.599690899324948,
+        "sight": {
+          "openFraction": 0.010680907877169559,
+          "open": 8,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-injector",
+        "cell": 18.4,
+        "density": 0.49697880421691837,
+        "area": 4031.8453324235147,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1156670,
+          "trapped": 6,
+          "bottleneck": 9,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996909075355943,
+        "sight": {
+          "openFraction": 0.01602136181575434,
+          "open": 12,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-diffuser",
+        "cell": 16.8,
+        "density": 0.4921471580377343,
+        "area": 4407.507397223899,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1102620,
+          "trapped": 45,
+          "bottleneck": 2,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996909109822253,
+        "sight": {
+          "openFraction": 0.01335113484646195,
+          "open": 10,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-diffuser",
+        "cell": 17.6,
+        "density": 0.5004985261309028,
+        "area": 4184.798106519195,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1102620,
+          "trapped": 12,
+          "bottleneck": 0,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996908141850232,
+        "sight": {
+          "openFraction": 0.010680907877169559,
+          "open": 8,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-diffuser",
+        "cell": 18.4,
+        "density": 0.49697880421691837,
+        "area": 4031.8453324235147,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1102620,
+          "trapped": 6,
+          "bottleneck": 9,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996908230516573,
+        "sight": {
+          "openFraction": 0.01602136181575434,
+          "open": 12,
+          "rays": 749,
+          "grid": 31
+        }
+      }
+    ],
+    "density": [
+      {
+        "id": "head-30-injector",
+        "threshold": 0.7,
+        "density": 0.45969460239464216,
+        "area": 4703.150438605047,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1156670,
+          "trapped": 0,
+          "bottleneck": 69,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996910891602132,
+        "sight": {
+          "openFraction": 0.02403204272363151,
+          "open": 18,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-injector",
+        "threshold": 0.72,
+        "density": 0.4734459900365688,
+        "area": 4689.791698200339,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1156670,
+          "trapped": 0,
+          "bottleneck": 112,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996909425925496,
+        "sight": {
+          "openFraction": 0.01335113484646195,
+          "open": 10,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-diffuser",
+        "threshold": 0.7,
+        "density": 0.45969460239464216,
+        "area": 4703.150438605047,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1102620,
+          "trapped": 0,
+          "bottleneck": 69,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.599690956102139,
+        "sight": {
+          "openFraction": 0.02403204272363151,
+          "open": 18,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-diffuser",
+        "threshold": 0.72,
+        "density": 0.4734459900365688,
+        "area": 4689.791698200339,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.4,
+          "cells": 1102620,
+          "trapped": 0,
+          "bottleneck": 112,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996907638729292,
+        "sight": {
+          "openFraction": 0.01335113484646195,
+          "open": 10,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-diffuser-injector",
+        "threshold": 0.7,
+        "density": 0.4625215623500466,
+        "area": 3133.88871464723,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.43200000000000005,
+          "cells": 1111088,
+          "trapped": 0,
+          "bottleneck": 2,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996907415330965,
+        "sight": {
+          "openFraction": 0.01602136181575434,
+          "open": 12,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-diffuser-injector",
+        "threshold": 0.72,
+        "density": 0.47588537869585634,
+        "area": 3131.6495367756506,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.43200000000000005,
+          "cells": 1111088,
+          "trapped": 0,
+          "bottleneck": 2,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996907971973042,
+        "sight": {
+          "openFraction": 0.01602136181575434,
+          "open": 12,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-injector-diffuser",
+        "threshold": 0.7,
+        "density": 0.4625215623500466,
+        "area": 3133.8887146869392,
+        "issues": [],
+        "extraPowder": {
+          "pitch": 0.43200000000000005,
+          "cells": 1111088,
+          "trapped": 0,
+          "bottleneck": 2,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996909136497792,
+        "sight": {
+          "openFraction": 0.01602136181575434,
+          "open": 12,
+          "rays": 749,
+          "grid": 31
+        }
+      },
+      {
+        "id": "head-30-injector-diffuser",
+        "threshold": 0.72,
+        "density": 0.47588537869585634,
+        "area": 3131.64953681536,
+        "issues": [
+          "powder"
+        ],
+        "extraPowder": {
+          "pitch": 0.43200000000000005,
+          "cells": 1111088,
+          "trapped": 0,
+          "bottleneck": 0,
+          "ambiguousColumns": 0,
+          "target": 2
+        },
+        "extraWall": 1.5996909147533023,
+        "sight": {
+          "openFraction": 0.01602136181575434,
+          "open": 12,
+          "rays": 749,
+          "grid": 31
+        }
+      }
+    ]
+  }
+}

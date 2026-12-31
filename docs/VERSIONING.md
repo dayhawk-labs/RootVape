@@ -1,0 +1,10 @@
+# Release numbering
+
+Application versions use three integer components: `major.minor.patch`. Thus `0.9.0`, `0.10.0` and `0.11.0` are consecutive minor versions, not decimals.
+
+- Ordinary commits do not automatically become releases.
+- `0.11.x` stabilizes the current designer: geometry corrections, checks, performance and supporting inspection usability.
+- A new minor version marks a completed, meaningful user-facing milestone. 0.12.0 is the completed beginner hardware-selection and dual-interface milestone requested after 0.11.x. 0.13.0 is the completed core-pattern revision milestone: new vascular and petal construction, extended twist, and a curved-flow preset catalog. 0.14.0 adds the common-coil example matrix, automatic/end-selectable handle rings, finer pinecone louvers and reorganized controls. 0.15.0 adds optional joint density/surface-area exploration while retaining detailed manual controls. 0.16.0 adds bounded assembled-airflow evidence, connected-area comparison, optional twist exploration and measured starting-point annotations. 0.17.0 unifies the EntExchange-facing interface: sans-serif type, shared vector assets, consistent controls and clearer mobile typography. 0.18.0 adds standard cutting-tap plans, reinforced local mounting pads, machining exports and a new filled root/leaf logo. 0.19.0 replaces the default cylindrical handle boss with a compact integrated flat face, supplier-finished blind thread specifications and an explicit retained drill/tap stock workflow. Positive core retention/assembly support remains a future feature milestone.
+- `1.0.0` requires agreed stable-release acceptance criteria and verified supported workflows. Prototype version numbers do not imply physical qualification.
+
+Project-recipe and report schemas are independent from the application version. Increment a schema when its stored contract requires it; preserve older saved dimensions through explicit migrations. Keep the application package, lock root and shared version constant synchronized. Published history is not renumbered.

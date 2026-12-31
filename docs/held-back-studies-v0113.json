@@ -1,0 +1,1968 @@
+[
+  {
+    "id": "pinecone-20",
+    "automaticIssues": [
+      {
+        "id": "center-bore",
+        "title": "Can powder leave the center hole?",
+        "status": "warning",
+        "detail": "Center bore 1.800 mm; powder-route target 2.000 mm. Zero bore fills the center and removes this narrow passage. Surrounding passages still need scanning.",
+        "summary": "The center hole is narrower than your powder-route target.",
+        "action": "Increase Central bore diameter, or set it to zero to fill the center. Keep enough hub metal around a larger bore, then rerun checks.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "chord",
+        "title": "Thin spots (sampled)",
+        "status": "warning",
+        "detail": "Shortest sampled chord 0.628 mm at [-1.06, -2.81, 25.12] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+        "summary": "Shortest sampled spot: 0.63 mm; the supplier guideline is 1.50 mm.",
+        "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+        "method": "sampled"
+      },
+      {
+        "id": "powder",
+        "title": "Can leftover printing powder escape?",
+        "status": "warning",
+        "detail": "17 raster free-space cells without a sampled exterior route; 656 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 125550 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+        "summary": "The coarse scan found possible sealed space or a restricted escape route.",
+        "action": "Filling is already enabled. Try wider passages and rerun Fine checks. A coarse-grid finding can be an artifact; guessed grid cells are not automatically filled.",
+        "method": "sampled",
+        "reviewSection": "core"
+      }
+    ],
+    "requiredReviews": [
+      {
+        "id": "review",
+        "title": "Supplier approval",
+        "status": "unverified",
+        "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+        "summary": "A printing service has not approved this exact part.",
+        "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+        "method": "manual"
+      },
+      {
+        "id": "material",
+        "title": "Material and finished airpath",
+        "status": "unverified",
+        "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+        "summary": "A material name does not qualify the finished part for heated-air use.",
+        "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+        "method": "manual"
+      },
+      {
+        "id": "handle-strength",
+        "title": "Handle strength and access",
+        "status": "unverified",
+        "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+        "summary": "The app places a pilot hole but does not prove the handle will hold.",
+        "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+        "method": "manual",
+        "reviewSection": "handle"
+      },
+      {
+        "id": "plenum",
+        "title": "Space for air below the core",
+        "status": "unverified",
+        "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+        "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+        "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "airpath",
+        "title": "Air route to the bowl",
+        "status": "unverified",
+        "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+        "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+        "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "pinecone-flow",
+        "title": "Staggered scale passages",
+        "status": "unverified",
+        "detail": "Curved scales flare 55° in staggered rows at 4 mm pitch. Clipped tips, support access, finite passage clearance and through-flow distribution require evaluation.",
+        "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+        "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "overhang",
+        "title": "Surfaces that may need supports",
+        "status": "warning",
+        "detail": "437.42 mm² (5.3% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+        "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+        "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+        "method": "sampled"
+      },
+      {
+        "id": "bridges",
+        "title": "Can internal supports be removed?",
+        "status": "unverified",
+        "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+        "summary": "The app does not calculate unsupported spans or support-removal access.",
+        "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+        "method": "manual"
+      }
+    ],
+    "report": {
+      "version": 2,
+      "recipeKey": "{\"schemaVersion\":10,\"evaluation\":{\"flow\":8,\"inlet\":22,\"coreTemperature\":300,\"h\":40,\"lengthFactor\":1},\"manufacturing\":{\"profile\":\"jlc-316l\",\"buildAxis\":\"+Z\",\"powderTarget\":2,\"matingTolerance\":0.1,\"supportAngle\":45},\"name\":\"20 / Pinecone · flared rows study\",\"units\":\"mm\",\"heating\":{\"mode\":\"wireless\",\"coilDiameter\":20.5,\"coilHeight\":20,\"clearance\":0.2,\"installation\":\"bottom\"},\"body\":{\"outerDiameter\":20,\"length\":20,\"wall\":1.6,\"baseThickness\":1.6},\"outlet\":{\"kind\":\"injector\",\"diameter\":18,\"tipDiameter\":16.6,\"length\":10,\"boreDiameter\":12},\"core\":{\"profile\":\"pinecone\",\"seed\":1,\"featureSize\":1.8,\"variation\":1,\"closePockets\":true,\"twist\":45,\"layerHeight\":4,\"layerThickness\":3,\"minPassage\":2,\"hubDiameter\":5.7,\"boreDiameter\":1.8,\"cellSize\":6,\"density\":0.75,\"inset\":0,\"outletGap\":2,\"extensionDepth\":0,\"extensionDiameter\":8},\"assembly\":{\"mode\":\"fused\",\"clearance\":0.3,\"sleeveWall\":1.5,\"housingDiameter\":16.8,\"coreLength\":23.599999999999998},\"handle\":{\"enabled\":true,\"mount\":\"collar\",\"rimHeight\":7.2,\"diameter\":6,\"projection\":3,\"axialPosition\":10,\"azimuth\":0,\"holeDiameter\":3.3,\"holeDepth\":3,\"threadMajor\":4,\"threadPitch\":0.7},\"retention\":{\"kind\":\"none\",\"position\":\"above-coil\",\"height\":1.2,\"width\":0.7}}",
+      "meshKey": "fe0bfcb1",
+      "quality": "fine",
+      "profile": {
+        "id": "jlc-316l",
+        "label": "JLC3DP · 316L · SLM",
+        "material": "316L stainless steel",
+        "process": "SLM",
+        "reviewed": "2026-10-20",
+        "sources": [
+          {
+            "title": "JLC3DP 316L material guide",
+            "url": "https://jlc3dp.com/help/article/316l-stainless-steel"
+          }
+        ],
+        "minFeature": 1.5,
+        "thresholdKind": "published minimum wall",
+        "buildSize": [
+          390,
+          390,
+          290
+        ],
+        "xyTolerance": 0.3,
+        "zTolerance": 0.3,
+        "relativeTolerance": 0.004,
+        "toleranceRule": "max",
+        "note": "The material guide recommends 2 mm walls, with 1.5 mm minimum. Complex lattices require review. Tolerance screen uses the larger published absolute/relative allowance."
+      },
+      "settings": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "counts": {
+        "pass": 12,
+        "warning": 4,
+        "unverified": 7
+      },
+      "checks": [
+        {
+          "id": "review",
+          "title": "Supplier approval",
+          "status": "unverified",
+          "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+          "summary": "A printing service has not approved this exact part.",
+          "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+          "method": "manual"
+        },
+        {
+          "id": "material",
+          "title": "Material and finished airpath",
+          "status": "unverified",
+          "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+          "summary": "A material name does not qualify the finished part for heated-air use.",
+          "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+          "method": "manual"
+        },
+        {
+          "id": "pocket-repair",
+          "title": "Fill fully sealed powder pockets",
+          "status": "pass",
+          "detail": "0 exact closed cavity boundary shells filled; 0.000 mm³ metal added. Open passages are preserved. Narrow open routes and sub-resolution raster findings still require review.",
+          "summary": "Sealed cavity filling is enabled; the model records how much metal it added.",
+          "action": "Run the powder scan for narrow open routes. Filling sealed cavities does not widen or clean an open passage.",
+          "method": "geometry"
+        },
+        {
+          "id": "coil-zone",
+          "title": "Can the coil slide onto the head?",
+          "status": "pass",
+          "detail": "Coil ID 20.500 mm; heated length 20.000 mm; usable body span 20.000 mm; route bottom with envelope Ø20.000 mm. Coil values are editable nominal inputs, not measured compatibility. Coil turns/leads, hot expansion, print tolerance and real sliding/contact fit require physical checks.",
+          "summary": "The ideal coil clears the entered dimensions and installation route.",
+          "action": "Check the real coil, its leads and hot/cold fit. The app tests a rigid cylinder, not the actual coil turns.",
+          "method": "dimensions",
+          "reviewSection": "body"
+        },
+        {
+          "id": "handle-strength",
+          "title": "Handle strength and access",
+          "status": "unverified",
+          "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+          "summary": "The app places a pilot hole but does not prove the handle will hold.",
+          "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+          "method": "manual",
+          "reviewSection": "handle"
+        },
+        {
+          "id": "open-sections",
+          "title": "Is there air space through the core?",
+          "status": "pass",
+          "detail": "Smallest sampled open section 57.426 mm². Nonzero area at sampled heights does not prove that passages join, or that a finite-width route can be cleaned.",
+          "summary": "Every sampled height has some open area; connections between them remain unproven.",
+          "action": "Review full inlet-to-outlet paths with the supplier; open sections alone do not prove usable flow.",
+          "method": "sampled",
+          "reviewSection": "core"
+        },
+        {
+          "id": "plenum",
+          "title": "Space for air below the core",
+          "status": "unverified",
+          "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+          "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+          "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+          "method": "dimensions",
+          "reviewSection": "core"
+        },
+        {
+          "id": "airpath",
+          "title": "Air route to the bowl",
+          "status": "unverified",
+          "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+          "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+          "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+          "method": "manual",
+          "reviewSection": "core"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Fused head",
+          "checks": [
+            {
+              "id": "topology",
+              "title": "Closed mesh with no loose pieces",
+              "status": "pass",
+              "detail": "1 connected surface component(s); 0 invalid edges; 0 zero-area triangles. Native CAD reports 1 solid(s). Geometry validity does not establish printability.",
+              "summary": "The selected print body is one closed, consistently oriented piece.",
+              "action": "This geometry check does not prove the part can be manufactured or cleaned. Review the remaining checks.",
+              "method": "geometry"
+            },
+            {
+              "id": "shell-wall",
+              "title": "Shell wall (entered size)",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "base-web",
+              "title": "Bottom ledge thickness",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and have the supplier review the complete ledge and its junctions.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "outlet-wall",
+              "title": "Injector tip wall",
+              "status": "pass",
+              "detail": "Nominal 2.300 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "outlet"
+            },
+            {
+              "id": "collar-backing",
+              "title": "Metal behind the handle hole",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "collar-thread",
+              "title": "Metal above and below the handle thread",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "hub-wall",
+              "title": "Metal around the center bore",
+              "status": "pass",
+              "detail": "Nominal 1.950 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "center-bore",
+              "title": "Can powder leave the center hole?",
+              "status": "warning",
+              "detail": "Center bore 1.800 mm; powder-route target 2.000 mm. Zero bore fills the center and removes this narrow passage. Surrounding passages still need scanning.",
+              "summary": "The center hole is narrower than your powder-route target.",
+              "action": "Increase Central bore diameter, or set it to zero to fill the center. Keep enough hub metal around a larger bore, then rerun checks.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "pinecone-scale",
+              "title": "Pinecone scale (entered thickness)",
+              "status": "pass",
+              "detail": "Nominal 1.800 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "pinecone-flow",
+              "title": "Staggered scale passages",
+              "status": "unverified",
+              "detail": "Curved scales flare 55° in staggered rows at 4 mm pitch. Clipped tips, support access, finite passage clearance and through-flow distribution require evaluation.",
+              "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+              "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+              "method": "manual",
+              "reviewSection": "core"
+            },
+            {
+              "id": "build-box",
+              "title": "Part fits the printer size limit",
+              "status": "pass",
+              "detail": "Screening dimensions 26.00 × 26.00 × 37.20 mm; supplier envelope 390 × 390 × 290 mm. Supports and spacing are excluded. Export arrangement is not a validated build layout.",
+              "summary": "This part fits the advertised size limit before supports.",
+              "action": "Confirm space for supports and all parts with the supplier. Separate parts are checked individually, not as a finished build layout.",
+              "method": "dimensions"
+            },
+            {
+              "id": "chord",
+              "title": "Thin spots (sampled)",
+              "status": "warning",
+              "detail": "Shortest sampled chord 0.628 mm at [-1.06, -2.81, 25.12] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+              "summary": "Shortest sampled spot: 0.63 mm; the supplier guideline is 1.50 mm.",
+              "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+              "method": "sampled"
+            },
+            {
+              "id": "overhang",
+              "title": "Surfaces that may need supports",
+              "status": "warning",
+              "detail": "437.42 mm² (5.3% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+              "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+              "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+              "method": "sampled"
+            },
+            {
+              "id": "bridges",
+              "title": "Can internal supports be removed?",
+              "status": "unverified",
+              "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+              "summary": "The app does not calculate unsupported spans or support-removal access.",
+              "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+              "method": "manual"
+            },
+            {
+              "id": "powder",
+              "title": "Can leftover printing powder escape?",
+              "status": "warning",
+              "detail": "17 raster free-space cells without a sampled exterior route; 656 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 125550 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+              "summary": "The coarse scan found possible sealed space or a restricted escape route.",
+              "action": "Filling is already enabled. Try wider passages and rerun Fine checks. A coarse-grid finding can be an artifact; guessed grid cells are not automatically filled.",
+              "method": "sampled",
+              "reviewSection": "core"
+            }
+          ],
+          "evidence": {
+            "meshKey": "77059328",
+            "buildAxis": "+Z",
+            "samples": 384,
+            "missed": 0,
+            "minChord": 0.6279797609559716,
+            "minLocation": [
+              -1.0624278783798218,
+              -2.8059545358022056,
+              25.122474670410156
+            ],
+            "shallowArea": 437.42128188052135,
+            "totalArea": 8292.700986458565,
+            "angle": 45,
+            "powder": {
+              "pitch": 0.6666666666666666,
+              "cells": 125550,
+              "trapped": 17,
+              "bottleneck": 656,
+              "ambiguousColumns": 0,
+              "target": 2
+            }
+          }
+        }
+      ],
+      "repairs": [],
+      "limitations": [
+        "Screening only, not manufacturer approval or certification. No price or acceptance is promised.",
+        "Build direction +Z is used for screening only. Export coordinates are not rotated; agree the final build orientation with the supplier.",
+        "Thickness sampling and powder rasterization are bounded approximations. Minimum wall thickness and actual depowdering remain unverified.",
+        "Hot fit, thermal/flow performance, airpath cleanliness, material suitability and post-processing require physical evaluation."
+      ]
+    }
+  },
+  {
+    "id": "pinecone-25",
+    "automaticIssues": [
+      {
+        "id": "center-bore",
+        "title": "Can powder leave the center hole?",
+        "status": "warning",
+        "detail": "Center bore 1.800 mm; powder-route target 2.000 mm. Zero bore fills the center and removes this narrow passage. Surrounding passages still need scanning.",
+        "summary": "The center hole is narrower than your powder-route target.",
+        "action": "Increase Central bore diameter, or set it to zero to fill the center. Keep enough hub metal around a larger bore, then rerun checks.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "chord",
+        "title": "Thin spots (sampled)",
+        "status": "warning",
+        "detail": "Shortest sampled chord 0.975 mm at [-3.82, 1.63, 23.82] mm; 384 area-stratified samples, 1 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+        "summary": "Shortest sampled spot: 0.98 mm; the supplier guideline is 1.50 mm.",
+        "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+        "method": "sampled"
+      },
+      {
+        "id": "powder",
+        "title": "Can leftover printing powder escape?",
+        "status": "warning",
+        "detail": "3 raster free-space cells without a sampled exterior route; 1472 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.720 mm, 145000 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+        "summary": "The coarse scan found possible sealed space or a restricted escape route.",
+        "action": "Filling is already enabled. Try wider passages and rerun Fine checks. A coarse-grid finding can be an artifact; guessed grid cells are not automatically filled.",
+        "method": "sampled",
+        "reviewSection": "core"
+      }
+    ],
+    "requiredReviews": [
+      {
+        "id": "review",
+        "title": "Supplier approval",
+        "status": "unverified",
+        "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+        "summary": "A printing service has not approved this exact part.",
+        "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+        "method": "manual"
+      },
+      {
+        "id": "material",
+        "title": "Material and finished airpath",
+        "status": "unverified",
+        "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+        "summary": "A material name does not qualify the finished part for heated-air use.",
+        "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+        "method": "manual"
+      },
+      {
+        "id": "handle-strength",
+        "title": "Handle strength and access",
+        "status": "unverified",
+        "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+        "summary": "The app places a pilot hole but does not prove the handle will hold.",
+        "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+        "method": "manual",
+        "reviewSection": "handle"
+      },
+      {
+        "id": "plenum",
+        "title": "Space for air below the core",
+        "status": "unverified",
+        "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+        "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+        "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "airpath",
+        "title": "Air route to the bowl",
+        "status": "unverified",
+        "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+        "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+        "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "pinecone-flow",
+        "title": "Staggered scale passages",
+        "status": "unverified",
+        "detail": "Curved scales flare 55° in staggered rows at 6 mm pitch. Clipped tips, support access, finite passage clearance and through-flow distribution require evaluation.",
+        "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+        "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "overhang",
+        "title": "Surfaces that may need supports",
+        "status": "warning",
+        "detail": "754.30 mm² (7.2% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+        "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+        "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+        "method": "sampled"
+      },
+      {
+        "id": "bridges",
+        "title": "Can internal supports be removed?",
+        "status": "unverified",
+        "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+        "summary": "The app does not calculate unsupported spans or support-removal access.",
+        "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+        "method": "manual"
+      }
+    ],
+    "report": {
+      "version": 2,
+      "recipeKey": "{\"schemaVersion\":10,\"evaluation\":{\"flow\":8,\"inlet\":22,\"coreTemperature\":300,\"h\":40,\"lengthFactor\":1},\"manufacturing\":{\"profile\":\"jlc-316l\",\"buildAxis\":\"+Z\",\"powderTarget\":2,\"matingTolerance\":0.1,\"supportAngle\":45},\"name\":\"25 / Pinecone · diffuser study\",\"units\":\"mm\",\"heating\":{\"mode\":\"wireless\",\"coilDiameter\":25.5,\"coilHeight\":20,\"clearance\":0.2,\"installation\":\"bottom\"},\"body\":{\"outerDiameter\":25,\"length\":21.6,\"wall\":1.6,\"baseThickness\":1.6},\"outlet\":{\"kind\":\"diffuser\",\"diameter\":22,\"tipDiameter\":16.6,\"length\":8,\"boreDiameter\":12},\"core\":{\"profile\":\"pinecone\",\"seed\":1,\"featureSize\":2.7,\"variation\":1,\"closePockets\":true,\"twist\":72,\"layerHeight\":6,\"layerThickness\":3,\"minPassage\":2,\"hubDiameter\":8.1,\"boreDiameter\":1.8,\"cellSize\":8,\"density\":0.75,\"inset\":0,\"outletGap\":2,\"extensionDepth\":0,\"extensionDiameter\":8},\"assembly\":{\"mode\":\"fused\",\"clearance\":0.3,\"sleeveWall\":1.5,\"housingDiameter\":21.8,\"coreLength\":25.2},\"handle\":{\"enabled\":true,\"mount\":\"collar\",\"rimHeight\":7.2,\"diameter\":6,\"projection\":3,\"axialPosition\":10,\"azimuth\":0,\"holeDiameter\":3.3,\"holeDepth\":3,\"threadMajor\":4,\"threadPitch\":0.7},\"retention\":{\"kind\":\"none\",\"position\":\"above-coil\",\"height\":1.2,\"width\":0.7}}",
+      "meshKey": "04d261ba",
+      "quality": "fine",
+      "profile": {
+        "id": "jlc-316l",
+        "label": "JLC3DP · 316L · SLM",
+        "material": "316L stainless steel",
+        "process": "SLM",
+        "reviewed": "2026-10-20",
+        "sources": [
+          {
+            "title": "JLC3DP 316L material guide",
+            "url": "https://jlc3dp.com/help/article/316l-stainless-steel"
+          }
+        ],
+        "minFeature": 1.5,
+        "thresholdKind": "published minimum wall",
+        "buildSize": [
+          390,
+          390,
+          290
+        ],
+        "xyTolerance": 0.3,
+        "zTolerance": 0.3,
+        "relativeTolerance": 0.004,
+        "toleranceRule": "max",
+        "note": "The material guide recommends 2 mm walls, with 1.5 mm minimum. Complex lattices require review. Tolerance screen uses the larger published absolute/relative allowance."
+      },
+      "settings": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "counts": {
+        "pass": 11,
+        "warning": 4,
+        "unverified": 7
+      },
+      "checks": [
+        {
+          "id": "review",
+          "title": "Supplier approval",
+          "status": "unverified",
+          "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+          "summary": "A printing service has not approved this exact part.",
+          "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+          "method": "manual"
+        },
+        {
+          "id": "material",
+          "title": "Material and finished airpath",
+          "status": "unverified",
+          "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+          "summary": "A material name does not qualify the finished part for heated-air use.",
+          "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+          "method": "manual"
+        },
+        {
+          "id": "pocket-repair",
+          "title": "Fill fully sealed powder pockets",
+          "status": "pass",
+          "detail": "0 exact closed cavity boundary shells filled; 0.000 mm³ metal added. Open passages are preserved. Narrow open routes and sub-resolution raster findings still require review.",
+          "summary": "Sealed cavity filling is enabled; the model records how much metal it added.",
+          "action": "Run the powder scan for narrow open routes. Filling sealed cavities does not widen or clean an open passage.",
+          "method": "geometry"
+        },
+        {
+          "id": "coil-zone",
+          "title": "Can the coil slide onto the head?",
+          "status": "pass",
+          "detail": "Coil ID 25.500 mm; heated length 20.000 mm; usable body span 20.000 mm; route bottom with envelope Ø25.200 mm. The outlet flange occupies the first 1.6 mm of body height; it is excluded from the contact span. Coil values are editable nominal inputs, not measured compatibility. Coil turns/leads, hot expansion, print tolerance and real sliding/contact fit require physical checks.",
+          "summary": "The ideal coil clears the entered dimensions and installation route.",
+          "action": "Check the real coil, its leads and hot/cold fit. The app tests a rigid cylinder, not the actual coil turns.",
+          "method": "dimensions",
+          "reviewSection": "body"
+        },
+        {
+          "id": "handle-strength",
+          "title": "Handle strength and access",
+          "status": "unverified",
+          "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+          "summary": "The app places a pilot hole but does not prove the handle will hold.",
+          "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+          "method": "manual",
+          "reviewSection": "handle"
+        },
+        {
+          "id": "open-sections",
+          "title": "Is there air space through the core?",
+          "status": "pass",
+          "detail": "Smallest sampled open section 82.450 mm². Nonzero area at sampled heights does not prove that passages join, or that a finite-width route can be cleaned.",
+          "summary": "Every sampled height has some open area; connections between them remain unproven.",
+          "action": "Review full inlet-to-outlet paths with the supplier; open sections alone do not prove usable flow.",
+          "method": "sampled",
+          "reviewSection": "core"
+        },
+        {
+          "id": "plenum",
+          "title": "Space for air below the core",
+          "status": "unverified",
+          "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+          "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+          "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+          "method": "dimensions",
+          "reviewSection": "core"
+        },
+        {
+          "id": "airpath",
+          "title": "Air route to the bowl",
+          "status": "unverified",
+          "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+          "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+          "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+          "method": "manual",
+          "reviewSection": "core"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Fused head",
+          "checks": [
+            {
+              "id": "topology",
+              "title": "Closed mesh with no loose pieces",
+              "status": "pass",
+              "detail": "1 connected surface component(s); 0 invalid edges; 0 zero-area triangles. Native CAD reports 1 solid(s). Geometry validity does not establish printability.",
+              "summary": "The selected print body is one closed, consistently oriented piece.",
+              "action": "This geometry check does not prove the part can be manufactured or cleaned. Review the remaining checks.",
+              "method": "geometry"
+            },
+            {
+              "id": "shell-wall",
+              "title": "Shell wall (entered size)",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "base-web",
+              "title": "Bottom ledge thickness",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and have the supplier review the complete ledge and its junctions.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "collar-backing",
+              "title": "Metal behind the handle hole",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "collar-thread",
+              "title": "Metal above and below the handle thread",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "hub-wall",
+              "title": "Metal around the center bore",
+              "status": "pass",
+              "detail": "Nominal 3.150 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "center-bore",
+              "title": "Can powder leave the center hole?",
+              "status": "warning",
+              "detail": "Center bore 1.800 mm; powder-route target 2.000 mm. Zero bore fills the center and removes this narrow passage. Surrounding passages still need scanning.",
+              "summary": "The center hole is narrower than your powder-route target.",
+              "action": "Increase Central bore diameter, or set it to zero to fill the center. Keep enough hub metal around a larger bore, then rerun checks.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "pinecone-scale",
+              "title": "Pinecone scale (entered thickness)",
+              "status": "pass",
+              "detail": "Nominal 2.700 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "pinecone-flow",
+              "title": "Staggered scale passages",
+              "status": "unverified",
+              "detail": "Curved scales flare 55° in staggered rows at 6 mm pitch. Clipped tips, support access, finite passage clearance and through-flow distribution require evaluation.",
+              "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+              "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+              "method": "manual",
+              "reviewSection": "core"
+            },
+            {
+              "id": "build-box",
+              "title": "Part fits the printer size limit",
+              "status": "pass",
+              "detail": "Screening dimensions 31.00 × 31.00 × 36.80 mm; supplier envelope 390 × 390 × 290 mm. Supports and spacing are excluded. Export arrangement is not a validated build layout.",
+              "summary": "This part fits the advertised size limit before supports.",
+              "action": "Confirm space for supports and all parts with the supplier. Separate parts are checked individually, not as a finished build layout.",
+              "method": "dimensions"
+            },
+            {
+              "id": "chord",
+              "title": "Thin spots (sampled)",
+              "status": "warning",
+              "detail": "Shortest sampled chord 0.975 mm at [-3.82, 1.63, 23.82] mm; 384 area-stratified samples, 1 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+              "summary": "Shortest sampled spot: 0.98 mm; the supplier guideline is 1.50 mm.",
+              "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+              "method": "sampled"
+            },
+            {
+              "id": "overhang",
+              "title": "Surfaces that may need supports",
+              "status": "warning",
+              "detail": "754.30 mm² (7.2% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+              "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+              "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+              "method": "sampled"
+            },
+            {
+              "id": "bridges",
+              "title": "Can internal supports be removed?",
+              "status": "unverified",
+              "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+              "summary": "The app does not calculate unsupported spans or support-removal access.",
+              "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+              "method": "manual"
+            },
+            {
+              "id": "powder",
+              "title": "Can leftover printing powder escape?",
+              "status": "warning",
+              "detail": "3 raster free-space cells without a sampled exterior route; 1472 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.720 mm, 145000 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+              "summary": "The coarse scan found possible sealed space or a restricted escape route.",
+              "action": "Filling is already enabled. Try wider passages and rerun Fine checks. A coarse-grid finding can be an artifact; guessed grid cells are not automatically filled.",
+              "method": "sampled",
+              "reviewSection": "core"
+            }
+          ],
+          "evidence": {
+            "meshKey": "2198d5b0",
+            "buildAxis": "+Z",
+            "samples": 384,
+            "missed": 1,
+            "minChord": 0.9754899868112629,
+            "minLocation": [
+              -3.819118022918701,
+              1.6315131584803264,
+              23.8237247467041
+            ],
+            "shallowArea": 754.2963563553952,
+            "totalArea": 10494.70088519532,
+            "angle": 45,
+            "powder": {
+              "pitch": 0.72,
+              "cells": 145000,
+              "trapped": 3,
+              "bottleneck": 1472,
+              "ambiguousColumns": 0,
+              "target": 2
+            }
+          }
+        }
+      ],
+      "repairs": [],
+      "limitations": [
+        "Screening only, not manufacturer approval or certification. No price or acceptance is promised.",
+        "Build direction +Z is used for screening only. Export coordinates are not rotated; agree the final build orientation with the supplier.",
+        "Thickness sampling and powder rasterization are bounded approximations. Minimum wall thickness and actual depowdering remain unverified.",
+        "Hot fit, thermal/flow performance, airpath cleanliness, material suitability and post-processing require physical evaluation."
+      ]
+    }
+  },
+  {
+    "id": "crossflow-wired",
+    "automaticIssues": [
+      {
+        "id": "chord",
+        "title": "Thin spots (sampled)",
+        "status": "warning",
+        "detail": "Shortest sampled chord 0.692 mm at [-3.16, 7.44, 20.00] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+        "summary": "Shortest sampled spot: 0.69 mm; the supplier guideline is 1.50 mm.",
+        "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+        "method": "sampled"
+      }
+    ],
+    "requiredReviews": [
+      {
+        "id": "review",
+        "title": "Supplier approval",
+        "status": "unverified",
+        "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+        "summary": "A printing service has not approved this exact part.",
+        "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+        "method": "manual"
+      },
+      {
+        "id": "material",
+        "title": "Material and finished airpath",
+        "status": "unverified",
+        "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+        "summary": "A material name does not qualify the finished part for heated-air use.",
+        "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+        "method": "manual"
+      },
+      {
+        "id": "plenum",
+        "title": "Space for air below the core",
+        "status": "unverified",
+        "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+        "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+        "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "airpath",
+        "title": "Air route to the bowl",
+        "status": "unverified",
+        "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+        "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+        "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "honeycomb-windows",
+        "title": "Staggered lateral windows",
+        "status": "unverified",
+        "detail": "18 nominal window cutters, 1.97 mm diameter; cell twist 30°. Windows connect neighboring cells where they intersect walls. Clipping, finite clearance, powder removal and pressure drop need evaluation.",
+        "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+        "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "overhang",
+        "title": "Surfaces that may need supports",
+        "status": "warning",
+        "detail": "229.86 mm² (4.4% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+        "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+        "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+        "method": "sampled"
+      },
+      {
+        "id": "bridges",
+        "title": "Can internal supports be removed?",
+        "status": "unverified",
+        "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+        "summary": "The app does not calculate unsupported spans or support-removal access.",
+        "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+        "method": "manual"
+      },
+      {
+        "id": "powder",
+        "title": "Can leftover printing powder escape?",
+        "status": "unverified",
+        "detail": "0 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 66096 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+        "summary": "The coarse scan found no flagged spaces; physical powder removal remains unproven.",
+        "action": "Agree a powder-removal and inspection method with the supplier. No findings in a coarse scan is not a cleaning certificate.",
+        "method": "sampled"
+      }
+    ],
+    "report": {
+      "version": 2,
+      "recipeKey": "{\"schemaVersion\":10,\"evaluation\":{\"flow\":8,\"inlet\":22,\"coreTemperature\":300,\"h\":40,\"lengthFactor\":1},\"manufacturing\":{\"profile\":\"jlc-316l\",\"buildAxis\":\"+Z\",\"powderTarget\":2,\"matingTolerance\":0.1,\"supportAngle\":45},\"name\":\"20 / Crossflow honeycomb · wired study\",\"units\":\"mm\",\"heating\":{\"mode\":\"wired\",\"coilDiameter\":20.5,\"coilHeight\":20,\"clearance\":0.2,\"installation\":\"top\"},\"body\":{\"outerDiameter\":20,\"length\":20,\"wall\":1.6,\"baseThickness\":1.6},\"outlet\":{\"kind\":\"injector\",\"diameter\":18,\"tipDiameter\":16.6,\"length\":10,\"boreDiameter\":12},\"core\":{\"profile\":\"honeycomb\",\"seed\":1,\"featureSize\":1.8,\"variation\":0.6,\"closePockets\":true,\"twist\":30,\"layerHeight\":5,\"layerThickness\":3,\"minPassage\":2,\"hubDiameter\":5.2,\"boreDiameter\":1.8,\"cellSize\":5.5,\"density\":0.75,\"inset\":0,\"outletGap\":2,\"extensionDepth\":0,\"extensionDiameter\":8},\"assembly\":{\"mode\":\"fused\",\"clearance\":0.3,\"sleeveWall\":1.5,\"housingDiameter\":16.8,\"coreLength\":23.599999999999998},\"handle\":{\"enabled\":false,\"mount\":\"collar\",\"rimHeight\":7.2,\"diameter\":6,\"projection\":3,\"axialPosition\":10,\"azimuth\":0,\"holeDiameter\":3.3,\"holeDepth\":3,\"threadMajor\":4,\"threadPitch\":0.7},\"retention\":{\"kind\":\"none\",\"position\":\"above-coil\",\"height\":1.2,\"width\":0.7}}",
+      "meshKey": "aef37812",
+      "quality": "fine",
+      "profile": {
+        "id": "jlc-316l",
+        "label": "JLC3DP · 316L · SLM",
+        "material": "316L stainless steel",
+        "process": "SLM",
+        "reviewed": "2026-10-20",
+        "sources": [
+          {
+            "title": "JLC3DP 316L material guide",
+            "url": "https://jlc3dp.com/help/article/316l-stainless-steel"
+          }
+        ],
+        "minFeature": 1.5,
+        "thresholdKind": "published minimum wall",
+        "buildSize": [
+          390,
+          390,
+          290
+        ],
+        "xyTolerance": 0.3,
+        "zTolerance": 0.3,
+        "relativeTolerance": 0.004,
+        "toleranceRule": "max",
+        "note": "The material guide recommends 2 mm walls, with 1.5 mm minimum. Complex lattices require review. Tolerance screen uses the larger published absolute/relative allowance."
+      },
+      "settings": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "counts": {
+        "pass": 9,
+        "warning": 2,
+        "unverified": 7
+      },
+      "checks": [
+        {
+          "id": "review",
+          "title": "Supplier approval",
+          "status": "unverified",
+          "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+          "summary": "A printing service has not approved this exact part.",
+          "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+          "method": "manual"
+        },
+        {
+          "id": "material",
+          "title": "Material and finished airpath",
+          "status": "unverified",
+          "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+          "summary": "A material name does not qualify the finished part for heated-air use.",
+          "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+          "method": "manual"
+        },
+        {
+          "id": "pocket-repair",
+          "title": "Fill fully sealed powder pockets",
+          "status": "pass",
+          "detail": "0 exact closed cavity boundary shells filled; 0.000 mm³ metal added. Open passages are preserved. Narrow open routes and sub-resolution raster findings still require review.",
+          "summary": "Sealed cavity filling is enabled; the model records how much metal it added.",
+          "action": "Run the powder scan for narrow open routes. Filling sealed cavities does not widen or clean an open passage.",
+          "method": "geometry"
+        },
+        {
+          "id": "coil-zone",
+          "title": "Can the coil slide onto the head?",
+          "status": "pass",
+          "detail": "Coil ID 20.500 mm; heated length 20.000 mm; usable body span 20.000 mm; route top with envelope Ø20.000 mm. Coil values are editable nominal inputs, not measured compatibility. Coil turns/leads, hot expansion, print tolerance and real sliding/contact fit require physical checks.",
+          "summary": "The ideal coil clears the entered dimensions and installation route.",
+          "action": "Check the real coil, its leads and hot/cold fit. The app tests a rigid cylinder, not the actual coil turns.",
+          "method": "dimensions",
+          "reviewSection": "body"
+        },
+        {
+          "id": "open-sections",
+          "title": "Is there air space through the core?",
+          "status": "pass",
+          "detail": "Smallest sampled open section 101.629 mm². Nonzero area at sampled heights does not prove that passages join, or that a finite-width route can be cleaned.",
+          "summary": "Every sampled height has some open area; connections between them remain unproven.",
+          "action": "Review full inlet-to-outlet paths with the supplier; open sections alone do not prove usable flow.",
+          "method": "sampled",
+          "reviewSection": "core"
+        },
+        {
+          "id": "plenum",
+          "title": "Space for air below the core",
+          "status": "unverified",
+          "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+          "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+          "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+          "method": "dimensions",
+          "reviewSection": "core"
+        },
+        {
+          "id": "airpath",
+          "title": "Air route to the bowl",
+          "status": "unverified",
+          "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+          "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+          "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+          "method": "manual",
+          "reviewSection": "core"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Fused head",
+          "checks": [
+            {
+              "id": "topology",
+              "title": "Closed mesh with no loose pieces",
+              "status": "pass",
+              "detail": "1 connected surface component(s); 0 invalid edges; 0 zero-area triangles. Native CAD reports 1 solid(s). Geometry validity does not establish printability.",
+              "summary": "The selected print body is one closed, consistently oriented piece.",
+              "action": "This geometry check does not prove the part can be manufactured or cleaned. Review the remaining checks.",
+              "method": "geometry"
+            },
+            {
+              "id": "shell-wall",
+              "title": "Shell wall (entered size)",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "base-web",
+              "title": "Bottom ledge thickness",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and have the supplier review the complete ledge and its junctions.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "outlet-wall",
+              "title": "Injector tip wall",
+              "status": "pass",
+              "detail": "Nominal 2.300 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "outlet"
+            },
+            {
+              "id": "honeycomb-wall",
+              "title": "Honeycomb wall (entered size)",
+              "status": "pass",
+              "detail": "Nominal 1.800 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "honeycomb-windows",
+              "title": "Staggered lateral windows",
+              "status": "unverified",
+              "detail": "18 nominal window cutters, 1.97 mm diameter; cell twist 30°. Windows connect neighboring cells where they intersect walls. Clipping, finite clearance, powder removal and pressure drop need evaluation.",
+              "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+              "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+              "method": "manual",
+              "reviewSection": "core"
+            },
+            {
+              "id": "build-box",
+              "title": "Part fits the printer size limit",
+              "status": "pass",
+              "detail": "Screening dimensions 20.00 × 20.00 × 30.00 mm; supplier envelope 390 × 390 × 290 mm. Supports and spacing are excluded. Export arrangement is not a validated build layout.",
+              "summary": "This part fits the advertised size limit before supports.",
+              "action": "Confirm space for supports and all parts with the supplier. Separate parts are checked individually, not as a finished build layout.",
+              "method": "dimensions"
+            },
+            {
+              "id": "chord",
+              "title": "Thin spots (sampled)",
+              "status": "warning",
+              "detail": "Shortest sampled chord 0.692 mm at [-3.16, 7.44, 20.00] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+              "summary": "Shortest sampled spot: 0.69 mm; the supplier guideline is 1.50 mm.",
+              "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+              "method": "sampled"
+            },
+            {
+              "id": "overhang",
+              "title": "Surfaces that may need supports",
+              "status": "warning",
+              "detail": "229.86 mm² (4.4% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+              "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+              "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+              "method": "sampled"
+            },
+            {
+              "id": "bridges",
+              "title": "Can internal supports be removed?",
+              "status": "unverified",
+              "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+              "summary": "The app does not calculate unsupported spans or support-removal access.",
+              "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+              "method": "manual"
+            },
+            {
+              "id": "powder",
+              "title": "Can leftover printing powder escape?",
+              "status": "unverified",
+              "detail": "0 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 66096 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+              "summary": "The coarse scan found no flagged spaces; physical powder removal remains unproven.",
+              "action": "Agree a powder-removal and inspection method with the supplier. No findings in a coarse scan is not a cleaning certificate.",
+              "method": "sampled"
+            }
+          ],
+          "evidence": {
+            "meshKey": "4af2f3f2",
+            "buildAxis": "+Z",
+            "samples": 384,
+            "missed": 0,
+            "minChord": 0.6919353031676643,
+            "minLocation": [
+              -3.1573983828226724,
+              7.442980130513509,
+              20
+            ],
+            "shallowArea": 229.86182994118795,
+            "totalArea": 5177.2115435403175,
+            "angle": 45,
+            "powder": {
+              "pitch": 0.6666666666666666,
+              "cells": 66096,
+              "trapped": 0,
+              "bottleneck": 0,
+              "ambiguousColumns": 0,
+              "target": 2
+            }
+          }
+        }
+      ],
+      "repairs": [],
+      "limitations": [
+        "Screening only, not manufacturer approval or certification. No price or acceptance is promised.",
+        "Build direction +Z is used for screening only. Export coordinates are not rotated; agree the final build orientation with the supplier.",
+        "Thickness sampling and powder rasterization are bounded approximations. Minimum wall thickness and actual depowdering remain unverified.",
+        "Hot fit, thermal/flow performance, airpath cleanliness, material suitability and post-processing require physical evaluation."
+      ]
+    }
+  },
+  {
+    "id": "diamond-25",
+    "automaticIssues": [
+      {
+        "id": "chord",
+        "title": "Thin spots (sampled)",
+        "status": "warning",
+        "detail": "Shortest sampled chord 0.174 mm at [-10.13, 1.81, 27.08] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+        "summary": "Shortest sampled spot: 0.17 mm; the supplier guideline is 1.50 mm.",
+        "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+        "method": "sampled"
+      }
+    ],
+    "requiredReviews": [
+      {
+        "id": "review",
+        "title": "Supplier approval",
+        "status": "unverified",
+        "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+        "summary": "A printing service has not approved this exact part.",
+        "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+        "method": "manual"
+      },
+      {
+        "id": "material",
+        "title": "Material and finished airpath",
+        "status": "unverified",
+        "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+        "summary": "A material name does not qualify the finished part for heated-air use.",
+        "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+        "method": "manual"
+      },
+      {
+        "id": "handle-strength",
+        "title": "Handle strength and access",
+        "status": "unverified",
+        "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+        "summary": "The app places a pilot hole but does not prove the handle will hold.",
+        "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+        "method": "manual",
+        "reviewSection": "handle"
+      },
+      {
+        "id": "plenum",
+        "title": "Space for air below the core",
+        "status": "unverified",
+        "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+        "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+        "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "airpath",
+        "title": "Air route to the bowl",
+        "status": "unverified",
+        "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+        "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+        "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "diamond-wall",
+        "title": "Schwarz diamond wall thickness",
+        "status": "unverified",
+        "detail": "Cell size and density are implicit field parameters. Neither is a guaranteed minimum wall thickness.",
+        "summary": "The pattern controls do not guarantee a minimum local wall thickness.",
+        "action": "Run the thin-spot scan in Fine detail, adjust the density or feature thickness, and ask the supplier to review the detailed mesh.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "overhang",
+        "title": "Surfaces that may need supports",
+        "status": "warning",
+        "detail": "1873.24 mm² (11.7% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+        "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+        "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+        "method": "sampled"
+      },
+      {
+        "id": "bridges",
+        "title": "Can internal supports be removed?",
+        "status": "unverified",
+        "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+        "summary": "The app does not calculate unsupported spans or support-removal access.",
+        "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+        "method": "manual"
+      },
+      {
+        "id": "powder",
+        "title": "Can leftover printing powder escape?",
+        "status": "unverified",
+        "detail": "0 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.720 mm, 145000 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+        "summary": "The coarse scan found no flagged spaces; physical powder removal remains unproven.",
+        "action": "Agree a powder-removal and inspection method with the supplier. No findings in a coarse scan is not a cleaning certificate.",
+        "method": "sampled"
+      }
+    ],
+    "report": {
+      "version": 2,
+      "recipeKey": "{\"schemaVersion\":10,\"evaluation\":{\"flow\":8,\"inlet\":22,\"coreTemperature\":300,\"h\":40,\"lengthFactor\":1},\"manufacturing\":{\"profile\":\"jlc-316l\",\"buildAxis\":\"+Z\",\"powderTarget\":2,\"matingTolerance\":0.1,\"supportAngle\":45},\"name\":\"25 / Schwarz diamond study\",\"units\":\"mm\",\"heating\":{\"mode\":\"wireless\",\"coilDiameter\":25.5,\"coilHeight\":20,\"clearance\":0.2,\"installation\":\"bottom\"},\"body\":{\"outerDiameter\":25,\"length\":20,\"wall\":1.6,\"baseThickness\":1.6},\"outlet\":{\"kind\":\"injector\",\"diameter\":18,\"tipDiameter\":16.6,\"length\":10,\"boreDiameter\":12},\"core\":{\"profile\":\"diamond\",\"seed\":1,\"featureSize\":1.2,\"variation\":0.5,\"closePockets\":true,\"twist\":0,\"layerHeight\":5,\"layerThickness\":3,\"minPassage\":2,\"hubDiameter\":5.2,\"boreDiameter\":1.8,\"cellSize\":6,\"density\":0.55,\"inset\":0,\"outletGap\":2,\"extensionDepth\":0,\"extensionDiameter\":8},\"assembly\":{\"mode\":\"fused\",\"clearance\":0.3,\"sleeveWall\":1.5,\"housingDiameter\":21.8,\"coreLength\":23.599999999999998},\"handle\":{\"enabled\":true,\"mount\":\"collar\",\"rimHeight\":7.2,\"diameter\":6,\"projection\":3,\"axialPosition\":10,\"azimuth\":0,\"holeDiameter\":3.3,\"holeDepth\":3,\"threadMajor\":4,\"threadPitch\":0.7},\"retention\":{\"kind\":\"none\",\"position\":\"above-coil\",\"height\":1.2,\"width\":0.7}}",
+      "meshKey": "b663fb43",
+      "quality": "fine",
+      "profile": {
+        "id": "jlc-316l",
+        "label": "JLC3DP · 316L · SLM",
+        "material": "316L stainless steel",
+        "process": "SLM",
+        "reviewed": "2026-10-20",
+        "sources": [
+          {
+            "title": "JLC3DP 316L material guide",
+            "url": "https://jlc3dp.com/help/article/316l-stainless-steel"
+          }
+        ],
+        "minFeature": 1.5,
+        "thresholdKind": "published minimum wall",
+        "buildSize": [
+          390,
+          390,
+          290
+        ],
+        "xyTolerance": 0.3,
+        "zTolerance": 0.3,
+        "relativeTolerance": 0.004,
+        "toleranceRule": "max",
+        "note": "The material guide recommends 2 mm walls, with 1.5 mm minimum. Complex lattices require review. Tolerance screen uses the larger published absolute/relative allowance."
+      },
+      "settings": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "counts": {
+        "pass": 10,
+        "warning": 2,
+        "unverified": 8
+      },
+      "checks": [
+        {
+          "id": "review",
+          "title": "Supplier approval",
+          "status": "unverified",
+          "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+          "summary": "A printing service has not approved this exact part.",
+          "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+          "method": "manual"
+        },
+        {
+          "id": "material",
+          "title": "Material and finished airpath",
+          "status": "unverified",
+          "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+          "summary": "A material name does not qualify the finished part for heated-air use.",
+          "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+          "method": "manual"
+        },
+        {
+          "id": "pocket-repair",
+          "title": "Fill fully sealed powder pockets",
+          "status": "pass",
+          "detail": "0 exact closed cavity boundary shells filled; 0.000 mm³ metal added. Open passages are preserved. Narrow open routes and sub-resolution raster findings still require review.",
+          "summary": "Sealed cavity filling is enabled; the model records how much metal it added.",
+          "action": "Run the powder scan for narrow open routes. Filling sealed cavities does not widen or clean an open passage.",
+          "method": "geometry"
+        },
+        {
+          "id": "coil-zone",
+          "title": "Can the coil slide onto the head?",
+          "status": "pass",
+          "detail": "Coil ID 25.500 mm; heated length 20.000 mm; usable body span 20.000 mm; route bottom with envelope Ø25.000 mm. Coil values are editable nominal inputs, not measured compatibility. Coil turns/leads, hot expansion, print tolerance and real sliding/contact fit require physical checks.",
+          "summary": "The ideal coil clears the entered dimensions and installation route.",
+          "action": "Check the real coil, its leads and hot/cold fit. The app tests a rigid cylinder, not the actual coil turns.",
+          "method": "dimensions",
+          "reviewSection": "body"
+        },
+        {
+          "id": "handle-strength",
+          "title": "Handle strength and access",
+          "status": "unverified",
+          "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+          "summary": "The app places a pilot hole but does not prove the handle will hold.",
+          "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+          "method": "manual",
+          "reviewSection": "handle"
+        },
+        {
+          "id": "open-sections",
+          "title": "Is there air space through the core?",
+          "status": "pass",
+          "detail": "Smallest sampled open section 172.640 mm². Nonzero area at sampled heights does not prove that passages join, or that a finite-width route can be cleaned.",
+          "summary": "Every sampled height has some open area; connections between them remain unproven.",
+          "action": "Review full inlet-to-outlet paths with the supplier; open sections alone do not prove usable flow.",
+          "method": "sampled",
+          "reviewSection": "core"
+        },
+        {
+          "id": "plenum",
+          "title": "Space for air below the core",
+          "status": "unverified",
+          "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+          "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+          "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+          "method": "dimensions",
+          "reviewSection": "core"
+        },
+        {
+          "id": "airpath",
+          "title": "Air route to the bowl",
+          "status": "unverified",
+          "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+          "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+          "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+          "method": "manual",
+          "reviewSection": "core"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Fused head",
+          "checks": [
+            {
+              "id": "topology",
+              "title": "Closed mesh with no loose pieces",
+              "status": "pass",
+              "detail": "1 connected surface component(s); 0 invalid edges; 0 zero-area triangles. Native CAD reports 1 solid(s). Geometry validity does not establish printability.",
+              "summary": "The selected print body is one closed, consistently oriented piece.",
+              "action": "This geometry check does not prove the part can be manufactured or cleaned. Review the remaining checks.",
+              "method": "geometry"
+            },
+            {
+              "id": "shell-wall",
+              "title": "Shell wall (entered size)",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "base-web",
+              "title": "Bottom ledge thickness",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and have the supplier review the complete ledge and its junctions.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "outlet-wall",
+              "title": "Injector tip wall",
+              "status": "pass",
+              "detail": "Nominal 2.300 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "outlet"
+            },
+            {
+              "id": "collar-backing",
+              "title": "Metal behind the handle hole",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "collar-thread",
+              "title": "Metal above and below the handle thread",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "diamond-wall",
+              "title": "Schwarz diamond wall thickness",
+              "status": "unverified",
+              "detail": "Cell size and density are implicit field parameters. Neither is a guaranteed minimum wall thickness.",
+              "summary": "The pattern controls do not guarantee a minimum local wall thickness.",
+              "action": "Run the thin-spot scan in Fine detail, adjust the density or feature thickness, and ask the supplier to review the detailed mesh.",
+              "method": "manual",
+              "reviewSection": "core"
+            },
+            {
+              "id": "build-box",
+              "title": "Part fits the printer size limit",
+              "status": "pass",
+              "detail": "Screening dimensions 31.00 × 31.00 × 37.20 mm; supplier envelope 390 × 390 × 290 mm. Supports and spacing are excluded. Export arrangement is not a validated build layout.",
+              "summary": "This part fits the advertised size limit before supports.",
+              "action": "Confirm space for supports and all parts with the supplier. Separate parts are checked individually, not as a finished build layout.",
+              "method": "dimensions"
+            },
+            {
+              "id": "chord",
+              "title": "Thin spots (sampled)",
+              "status": "warning",
+              "detail": "Shortest sampled chord 0.174 mm at [-10.13, 1.81, 27.08] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+              "summary": "Shortest sampled spot: 0.17 mm; the supplier guideline is 1.50 mm.",
+              "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+              "method": "sampled"
+            },
+            {
+              "id": "overhang",
+              "title": "Surfaces that may need supports",
+              "status": "warning",
+              "detail": "1873.24 mm² (11.7% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+              "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+              "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+              "method": "sampled"
+            },
+            {
+              "id": "bridges",
+              "title": "Can internal supports be removed?",
+              "status": "unverified",
+              "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+              "summary": "The app does not calculate unsupported spans or support-removal access.",
+              "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+              "method": "manual"
+            },
+            {
+              "id": "powder",
+              "title": "Can leftover printing powder escape?",
+              "status": "unverified",
+              "detail": "0 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.720 mm, 145000 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+              "summary": "The coarse scan found no flagged spaces; physical powder removal remains unproven.",
+              "action": "Agree a powder-removal and inspection method with the supplier. No findings in a coarse scan is not a cleaning certificate.",
+              "method": "sampled"
+            }
+          ],
+          "evidence": {
+            "meshKey": "436e4ec4",
+            "buildAxis": "+Z",
+            "samples": 384,
+            "missed": 0,
+            "minChord": 0.174360768297532,
+            "minLocation": [
+              -10.130873998006185,
+              1.8116085926691692,
+              27.080332438151043
+            ],
+            "shallowArea": 1873.2406755013121,
+            "totalArea": 16018.27945082922,
+            "angle": 45,
+            "powder": {
+              "pitch": 0.72,
+              "cells": 145000,
+              "trapped": 0,
+              "bottleneck": 0,
+              "ambiguousColumns": 0,
+              "target": 2
+            }
+          }
+        }
+      ],
+      "repairs": [],
+      "limitations": [
+        "Screening only, not manufacturer approval or certification. No price or acceptance is promised.",
+        "Build direction +Z is used for screening only. Export coordinates are not rotated; agree the final build orientation with the supplier.",
+        "Thickness sampling and powder rasterization are bounded approximations. Minimum wall thickness and actual depowdering remain unverified.",
+        "Hot fit, thermal/flow performance, airpath cleanliness, material suitability and post-processing require physical evaluation."
+      ]
+    }
+  },
+  {
+    "id": "coral-20",
+    "automaticIssues": [
+      {
+        "id": "center-bore",
+        "title": "Can powder leave the center hole?",
+        "status": "warning",
+        "detail": "Center bore 1.800 mm; powder-route target 2.000 mm. Zero bore fills the center and removes this narrow passage. Surrounding passages still need scanning.",
+        "summary": "The center hole is narrower than your powder-route target.",
+        "action": "Increase Central bore diameter, or set it to zero to fill the center. Keep enough hub metal around a larger bore, then rerun checks.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "profile-feature",
+        "title": "Fin tips and branches",
+        "status": "warning",
+        "detail": "Nominal 0.480 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+        "summary": "This construction size is below the supplier’s 1.50 mm guideline.",
+        "action": "Increase the relevant wall or feature size, then rerun checks. Ask the supplier to confirm the smallest local features.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "chord",
+        "title": "Thin spots (sampled)",
+        "status": "warning",
+        "detail": "Shortest sampled chord 0.479 mm at [-3.11, -3.98, 19.01] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+        "summary": "Shortest sampled spot: 0.48 mm; the supplier guideline is 1.50 mm.",
+        "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+        "method": "sampled"
+      },
+      {
+        "id": "powder",
+        "title": "Can leftover printing powder escape?",
+        "status": "warning",
+        "detail": "64 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 125550 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+        "summary": "The coarse scan found possible sealed space or a restricted escape route.",
+        "action": "Filling is already enabled. Try wider passages and rerun Fine checks. A coarse-grid finding can be an artifact; guessed grid cells are not automatically filled.",
+        "method": "sampled",
+        "reviewSection": "core"
+      }
+    ],
+    "requiredReviews": [
+      {
+        "id": "review",
+        "title": "Supplier approval",
+        "status": "unverified",
+        "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+        "summary": "A printing service has not approved this exact part.",
+        "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+        "method": "manual"
+      },
+      {
+        "id": "material",
+        "title": "Material and finished airpath",
+        "status": "unverified",
+        "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+        "summary": "A material name does not qualify the finished part for heated-air use.",
+        "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+        "method": "manual"
+      },
+      {
+        "id": "handle-strength",
+        "title": "Handle strength and access",
+        "status": "unverified",
+        "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+        "summary": "The app places a pilot hole but does not prove the handle will hold.",
+        "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+        "method": "manual",
+        "reviewSection": "handle"
+      },
+      {
+        "id": "plenum",
+        "title": "Space for air below the core",
+        "status": "unverified",
+        "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+        "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+        "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+        "method": "dimensions",
+        "reviewSection": "core"
+      },
+      {
+        "id": "airpath",
+        "title": "Air route to the bowl",
+        "status": "unverified",
+        "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+        "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+        "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "fin-flow",
+        "title": "Open fin passages",
+        "status": "unverified",
+        "detail": "Fin outlines leave open gaps. The hub and bore are independently adjustable. Total axial twist 60°. Finite-width route clearance, deposits and pressure drop are not qualified.",
+        "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+        "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+        "method": "manual",
+        "reviewSection": "core"
+      },
+      {
+        "id": "overhang",
+        "title": "Surfaces that may need supports",
+        "status": "warning",
+        "detail": "397.19 mm² (4.5% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+        "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+        "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+        "method": "sampled"
+      },
+      {
+        "id": "bridges",
+        "title": "Can internal supports be removed?",
+        "status": "unverified",
+        "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+        "summary": "The app does not calculate unsupported spans or support-removal access.",
+        "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+        "method": "manual"
+      }
+    ],
+    "report": {
+      "version": 2,
+      "recipeKey": "{\"schemaVersion\":10,\"evaluation\":{\"flow\":8,\"inlet\":22,\"coreTemperature\":300,\"h\":40,\"lengthFactor\":1},\"manufacturing\":{\"profile\":\"jlc-316l\",\"buildAxis\":\"+Z\",\"powderTarget\":2,\"matingTolerance\":0.1,\"supportAngle\":45},\"name\":\"20 / Coral fins · twisted study\",\"units\":\"mm\",\"heating\":{\"mode\":\"wireless\",\"coilDiameter\":20.5,\"coilHeight\":20,\"clearance\":0.2,\"installation\":\"bottom\"},\"body\":{\"outerDiameter\":20,\"length\":20,\"wall\":1.6,\"baseThickness\":1.6},\"outlet\":{\"kind\":\"injector\",\"diameter\":18,\"tipDiameter\":16.6,\"length\":10,\"boreDiameter\":12},\"core\":{\"profile\":\"coral\",\"seed\":1,\"featureSize\":1.2,\"variation\":0.6,\"closePockets\":true,\"twist\":60,\"layerHeight\":5,\"layerThickness\":3,\"minPassage\":2,\"hubDiameter\":5.2,\"boreDiameter\":1.8,\"cellSize\":6,\"density\":0.75,\"inset\":0,\"outletGap\":2,\"extensionDepth\":0,\"extensionDiameter\":8},\"assembly\":{\"mode\":\"fused\",\"clearance\":0.3,\"sleeveWall\":1.5,\"housingDiameter\":16.8,\"coreLength\":23.599999999999998},\"handle\":{\"enabled\":true,\"mount\":\"collar\",\"rimHeight\":7.2,\"diameter\":6,\"projection\":3,\"axialPosition\":10,\"azimuth\":0,\"holeDiameter\":3.3,\"holeDepth\":3,\"threadMajor\":4,\"threadPitch\":0.7},\"retention\":{\"kind\":\"none\",\"position\":\"above-coil\",\"height\":1.2,\"width\":0.7}}",
+      "meshKey": "d9e54e90",
+      "quality": "fine",
+      "profile": {
+        "id": "jlc-316l",
+        "label": "JLC3DP · 316L · SLM",
+        "material": "316L stainless steel",
+        "process": "SLM",
+        "reviewed": "2026-10-20",
+        "sources": [
+          {
+            "title": "JLC3DP 316L material guide",
+            "url": "https://jlc3dp.com/help/article/316l-stainless-steel"
+          }
+        ],
+        "minFeature": 1.5,
+        "thresholdKind": "published minimum wall",
+        "buildSize": [
+          390,
+          390,
+          290
+        ],
+        "xyTolerance": 0.3,
+        "zTolerance": 0.3,
+        "relativeTolerance": 0.004,
+        "toleranceRule": "max",
+        "note": "The material guide recommends 2 mm walls, with 1.5 mm minimum. Complex lattices require review. Tolerance screen uses the larger published absolute/relative allowance."
+      },
+      "settings": {
+        "profile": "jlc-316l",
+        "buildAxis": "+Z",
+        "powderTarget": 2,
+        "matingTolerance": 0.1,
+        "supportAngle": 45
+      },
+      "counts": {
+        "pass": 11,
+        "warning": 5,
+        "unverified": 7
+      },
+      "checks": [
+        {
+          "id": "review",
+          "title": "Supplier approval",
+          "status": "unverified",
+          "detail": "Published limits are screening references. Quote acceptance, material/process choice, internal surface cleaning and final inspection require supplier review.",
+          "summary": "A printing service has not approved this exact part.",
+          "action": "Send the complete STL or 3MF and this report to the supplier. Ask about internal features, support removal, powder removal and finishing.",
+          "method": "manual"
+        },
+        {
+          "id": "material",
+          "title": "Material and finished airpath",
+          "status": "unverified",
+          "detail": "Supplier material names and printing guidelines do not establish suitability of a finished part for heated-air use. Alloy/process records, loose-powder/support removal, finishing and physical evaluation are still required.",
+          "summary": "A material name does not qualify the finished part for heated-air use.",
+          "action": "Obtain the alloy/process record and a cleaning/inspection plan from the supplier. Material suitability and absence of loose powder or supports still need physical evaluation.",
+          "method": "manual"
+        },
+        {
+          "id": "pocket-repair",
+          "title": "Fill fully sealed powder pockets",
+          "status": "pass",
+          "detail": "0 exact closed cavity boundary shells filled; 0.000 mm³ metal added. Open passages are preserved. Narrow open routes and sub-resolution raster findings still require review.",
+          "summary": "Sealed cavity filling is enabled; the model records how much metal it added.",
+          "action": "Run the powder scan for narrow open routes. Filling sealed cavities does not widen or clean an open passage.",
+          "method": "geometry"
+        },
+        {
+          "id": "coil-zone",
+          "title": "Can the coil slide onto the head?",
+          "status": "pass",
+          "detail": "Coil ID 20.500 mm; heated length 20.000 mm; usable body span 20.000 mm; route bottom with envelope Ø20.000 mm. Coil values are editable nominal inputs, not measured compatibility. Coil turns/leads, hot expansion, print tolerance and real sliding/contact fit require physical checks.",
+          "summary": "The ideal coil clears the entered dimensions and installation route.",
+          "action": "Check the real coil, its leads and hot/cold fit. The app tests a rigid cylinder, not the actual coil turns.",
+          "method": "dimensions",
+          "reviewSection": "body"
+        },
+        {
+          "id": "handle-strength",
+          "title": "Handle strength and access",
+          "status": "unverified",
+          "detail": "Pilot hole is in a radially thick mounting collar above the coil zone; the core reaches the inlet unless a setback is selected. Thread machining, strength and hot handling require evaluation.",
+          "summary": "The app places a pilot hole but does not prove the handle will hold.",
+          "action": "Confirm screw size, thread engagement, machining access and attachment strength with the fabricator. Test hot handling on the finished prototype.",
+          "method": "manual",
+          "reviewSection": "handle"
+        },
+        {
+          "id": "open-sections",
+          "title": "Is there air space through the core?",
+          "status": "pass",
+          "detail": "Smallest sampled open section 108.754 mm². Nonzero area at sampled heights does not prove that passages join, or that a finite-width route can be cleaned.",
+          "summary": "Every sampled height has some open area; connections between them remain unproven.",
+          "action": "Review full inlet-to-outlet paths with the supplier; open sections alone do not prove usable flow.",
+          "method": "sampled",
+          "reviewSection": "core"
+        },
+        {
+          "id": "plenum",
+          "title": "Space for air below the core",
+          "status": "unverified",
+          "detail": "Clear axial height 2.000 mm beneath the core. Outer openings feed sideways above the shoulder into the bowl bore. This chamber is not a retention feature. Cleaning access, deposits and pressure drop require evaluation.",
+          "summary": "There is a gap below the core, but its flow and cleaning access are untested.",
+          "action": "Have the supplier review access into this chamber. It is an airflow space, not a core retainer.",
+          "method": "dimensions",
+          "reviewSection": "core"
+        },
+        {
+          "id": "airpath",
+          "title": "Air route to the bowl",
+          "status": "unverified",
+          "detail": "The outlet plenum connects to the central bore. The profile construction provides passages, but every generated branch has not been verified at a finite usable width through the assembled mesh. Powder connectivity to any exterior surface is not a through-flow check.",
+          "summary": "A usable inlet-to-bowl route has not been proven for this assembly.",
+          "action": "Confirm a usable-width route through the assembled head. Powder escape to any outside surface and open section area do not prove through-flow.",
+          "method": "manual",
+          "reviewSection": "core"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Fused head",
+          "checks": [
+            {
+              "id": "topology",
+              "title": "Closed mesh with no loose pieces",
+              "status": "pass",
+              "detail": "1 connected surface component(s); 0 invalid edges; 0 zero-area triangles. Native CAD reports 1 solid(s). Geometry validity does not establish printability.",
+              "summary": "The selected print body is one closed, consistently oriented piece.",
+              "action": "This geometry check does not prove the part can be manufactured or cleaned. Review the remaining checks.",
+              "method": "geometry"
+            },
+            {
+              "id": "shell-wall",
+              "title": "Shell wall (entered size)",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "base-web",
+              "title": "Bottom ledge thickness",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and have the supplier review the complete ledge and its junctions.",
+              "method": "dimensions",
+              "reviewSection": "body"
+            },
+            {
+              "id": "outlet-wall",
+              "title": "Injector tip wall",
+              "status": "pass",
+              "detail": "Nominal 2.300 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "outlet"
+            },
+            {
+              "id": "collar-backing",
+              "title": "Metal behind the handle hole",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "collar-thread",
+              "title": "Metal above and below the handle thread",
+              "status": "pass",
+              "detail": "Nominal 1.600 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "handle"
+            },
+            {
+              "id": "hub-wall",
+              "title": "Metal around the center bore",
+              "status": "pass",
+              "detail": "Nominal 1.700 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size meets the selected guide; thinner local spots may still exist.",
+              "action": "Run the thin-spot scan and ask the supplier to review the complete part.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "center-bore",
+              "title": "Can powder leave the center hole?",
+              "status": "warning",
+              "detail": "Center bore 1.800 mm; powder-route target 2.000 mm. Zero bore fills the center and removes this narrow passage. Surrounding passages still need scanning.",
+              "summary": "The center hole is narrower than your powder-route target.",
+              "action": "Increase Central bore diameter, or set it to zero to fill the center. Keep enough hub metal around a larger bore, then rerun checks.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "profile-feature",
+              "title": "Fin tips and branches",
+              "status": "warning",
+              "detail": "Nominal 0.480 mm; published minimum wall ≥ 1.500 mm. This compares a construction dimension only; local junctions and the full wall minimum are not verified.",
+              "summary": "This construction size is below the supplier’s 1.50 mm guideline.",
+              "action": "Increase the relevant wall or feature size, then rerun checks. Ask the supplier to confirm the smallest local features.",
+              "method": "dimensions",
+              "reviewSection": "core"
+            },
+            {
+              "id": "fin-flow",
+              "title": "Open fin passages",
+              "status": "unverified",
+              "detail": "Fin outlines leave open gaps. The hub and bore are independently adjustable. Total axial twist 60°. Finite-width route clearance, deposits and pressure drop are not qualified.",
+              "summary": "This pattern’s open passages have not been qualified for usable flow or cleaning.",
+              "action": "Inspect Fine geometry and ask the supplier about support and powder access. Heating and draw still require bench measurements.",
+              "method": "manual",
+              "reviewSection": "core"
+            },
+            {
+              "id": "build-box",
+              "title": "Part fits the printer size limit",
+              "status": "pass",
+              "detail": "Screening dimensions 26.00 × 26.00 × 37.20 mm; supplier envelope 390 × 390 × 290 mm. Supports and spacing are excluded. Export arrangement is not a validated build layout.",
+              "summary": "This part fits the advertised size limit before supports.",
+              "action": "Confirm space for supports and all parts with the supplier. Separate parts are checked individually, not as a finished build layout.",
+              "method": "dimensions"
+            },
+            {
+              "id": "chord",
+              "title": "Thin spots (sampled)",
+              "status": "warning",
+              "detail": "Shortest sampled chord 0.479 mm at [-3.11, -3.98, 19.01] mm; 384 area-stratified samples, 0 misses. Normal chords can overestimate thickness and miss small features. A long sample does not prove a minimum wall.",
+              "summary": "Shortest sampled spot: 0.48 mm; the supplier guideline is 1.50 mm.",
+              "action": "Inspect the recorded location, or select “Show thin spot” when the scanned mesh is displayed. Increase the relevant thickness and rerun Fine checks; ask the supplier to review it.",
+              "method": "sampled"
+            },
+            {
+              "id": "overhang",
+              "title": "Surfaces that may need supports",
+              "status": "warning",
+              "detail": "397.19 mm² (4.5% of surface) below 45° from the build plane, excluding the bottom 0.05 mm. Uses your screening angle; no supplier angle is set. This angular test does not calculate support placement or removability.",
+              "summary": "Some downward-facing surfaces are too shallow for the selected angle.",
+              "action": "Try a different build direction and rerun checks. Ask how internal supports would be removed; this test does not design supports.",
+              "method": "sampled"
+            },
+            {
+              "id": "bridges",
+              "title": "Can internal supports be removed?",
+              "status": "unverified",
+              "detail": "Unsupported bridge spans and support accessibility are not measured. Internal supports may be inaccessible.",
+              "summary": "The app does not calculate unsupported spans or support-removal access.",
+              "action": "Ask the supplier to inspect internal bridges and confirm a removable support strategy. A separate core may improve access, but then needs mechanical retention.",
+              "method": "manual"
+            },
+            {
+              "id": "powder",
+              "title": "Can leftover printing powder escape?",
+              "status": "warning",
+              "detail": "64 raster free-space cells without a sampled exterior route; 0 open cells behind a restricted route for target Ø2.000 mm. Grid pitch 0.667 mm, 125550 cells; 0 ambiguous ray columns. Coarse raster connectivity can miss sub-grid walls and passages. Zero findings do not prove physical powder removal.",
+              "summary": "The coarse scan found possible sealed space or a restricted escape route.",
+              "action": "Filling is already enabled. Try wider passages and rerun Fine checks. A coarse-grid finding can be an artifact; guessed grid cells are not automatically filled.",
+              "method": "sampled",
+              "reviewSection": "core"
+            }
+          ],
+          "evidence": {
+            "meshKey": "5a57bc30",
+            "buildAxis": "+Z",
+            "samples": 384,
+            "missed": 0,
+            "minChord": 0.47910299000181095,
+            "minLocation": [
+              -3.110030174255371,
+              -3.9829103151957193,
+              19.005556106567383
+            ],
+            "shallowArea": 397.18827746418344,
+            "totalArea": 8853.460715799105,
+            "angle": 45,
+            "powder": {
+              "pitch": 0.6666666666666666,
+              "cells": 125550,
+              "trapped": 64,
+              "bottleneck": 0,
+              "ambiguousColumns": 0,
+              "target": 2
+            }
+          }
+        }
+      ],
+      "repairs": [],
+      "limitations": [
+        "Screening only, not manufacturer approval or certification. No price or acceptance is promised.",
+        "Build direction +Z is used for screening only. Export coordinates are not rotated; agree the final build orientation with the supplier.",
+        "Thickness sampling and powder rasterization are bounded approximations. Minimum wall thickness and actual depowdering remain unverified.",
+        "Hot fit, thermal/flow performance, airpath cleanliness, material suitability and post-processing require physical evaluation."
+      ]
+    }
+  }
+]
